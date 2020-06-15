@@ -1,1 +1,11 @@
-migrating now
+# etrobo all-in-one installer/builder/launcher environment
+[ETロボコン](https://etrobo.jp/)のEV3/シミュレータ双方に対応する開発環境です。
+
+注：ここでは、`startetrobo`によってインストールされるファイル群を「**etroboパッケージ**」、`startetrobo`によって起動する開発環境を「**etrobo環境**」と呼びます。
+
+## etroboパッケージインストール前の動作環境構築手順
+- [[Windows 10|sim_win]]
+    - [[Remote - WSL|sim_win_wsl_vscode]]
+- [[macOS|sim_mac]]
+-Linux
+
