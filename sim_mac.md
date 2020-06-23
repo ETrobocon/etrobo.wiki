@@ -14,6 +14,8 @@ BeerHall上では、`/usr/local`にも`/usr/opt`にもパスを通さず、ま�
 既にインストールされている場合は不要です。
 インストールされていない方は、[こちら](https://code.visualstudio.com/)の`Download for Mac`ボタンを押してダウンロードし、起動するインストーラの指示に従ってください。
 
+## インストール後の設定（インストール済みの人も）
+
 VSCodeを起動した後、 `Shift` + `Command` + `P` キーでコマンドパレットが開くので、そこに `>install code` （>は最初から入ってる）ぐらい入力すると、 `シェル コマンド: PATH 内に 'code' コマンドをインストールします` が出てくるので、それを選択してください。
 
 インストール直後は英語環境で起動しますので、`Ctrl`+`Shift`+`X`キーで「拡張機能」を開き、一番上の検索窓へ`Japanese`ぐらい入力すると、`Japanese Language Pack for Visual Studio Code`と表示されているっぽいものが一番上に表示されますので、その`Install`ボタンを押します。
