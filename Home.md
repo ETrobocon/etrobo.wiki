@@ -7,5 +7,7 @@
 - [[Windows 10|sim_win]]
     - [[Remote - WSL|sim_win_wsl_vscode]]
 - [[macOS|sim_mac]]
--Linux
+- Linux
 
+## シミュレータと実機との差異による実装上の注意
+- [[ETロボコンシミュレータにおけるEV3RTのAPI対応|api_ev3rt_on_athrill]]
