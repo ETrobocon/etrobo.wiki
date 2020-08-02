@@ -12,3 +12,7 @@
 
 ## シミュレータと実機との差異による実装上の注意
 - [[ETロボコンシミュレータにおけるEV3RTのAPI対応|api_ev3rt_on_athrill]]
+
+## コマンドリファレンス
+- [[etrobo環境固有のコマンド、スクリプトについて|sim_command_reference]]
+
