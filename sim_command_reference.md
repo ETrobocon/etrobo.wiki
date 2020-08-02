@@ -5,7 +5,7 @@ etrobo環境ディレクトリ(`~/etrobo`)で実行可能なコマンドうち�
 
 | コマンド      |    概要説明     |
 |:---------|:--------|
-| [make](sim_command_make.md)       |プログラムを管理するユーティリティです。etrobo環境専用オプションが用意されています。|
-| [sim](sim_command_sim.md)        |ETロボコンシミュレータを操作するためのコマンドです。  |
-| [startetrobo](sim_command_startetrobo.md)|インストーラー兼開発環境起動スクリプトです。 |
+| [make](sim_command_make)       |プログラムを管理するユーティリティです。etrobo環境専用オプションが用意されています。|
+| [sim](sim_command_sim)        |ETロボコンシミュレータを操作するためのコマンドです。  |
+| [startetrobo](sim_command_startetrobo)|インストーラー兼開発環境起動スクリプトです。 |
 | [update](sim_command_update)     |etrobo環境を更新するためのコマンドです。|
