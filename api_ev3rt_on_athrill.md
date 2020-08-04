@@ -212,10 +212,9 @@ ev3rt-1.0-release/hrp3/sdk/common/library/libcpp-ev3/include/Clock.h
     }
 ```
 
-他にも、アプリケーション（チームのプログラムファイル）内で、実装を切り分けるなどが考えられます。
+他にも、アプリケーション（チームのプログラムファイル）内で、実装を切り分けることが出来ます。
 ```
 ~etrobo/hrp3/sdk/workspace/sample_c4/app.c
-
 /**
  * シミュレータかどうかの定数を定義します
  */
@@ -227,5 +226,12 @@ ev3rt-1.0-release/hrp3/sdk/common/library/libcpp-ev3/include/Clock.h
     static const int _SIM = 0; /* 例外です。EV3用ビルドとして処理を継続します */
 #endif
 ```
-
+定数を基に、例えばこんな風に引数を切り替えます。
+```
+/**
+ * 2秒間スリープします。
+ */
+    if (_SIM)   sleep(2000); /* シミュレータビルドはミリ秒 */
+    else        sleep(2000 * 1000); /* EV3ビルドはマイクロ秒 */
+```
 それぞれ利点がありますので、検討の上ご対応願います。
