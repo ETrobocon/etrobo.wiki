@@ -14,5 +14,6 @@ etrobo環境を更新するためのコマンド。
 
 ## 更新のお知らせについて
 VSCode画面左下の更新マーク右側に数字↓が表示されている場合は、etrobo環境が更新されています。
-`update`を実行してください。
 ![](images/sim_command_update/update.png)
+
+`update`を実行してください。
