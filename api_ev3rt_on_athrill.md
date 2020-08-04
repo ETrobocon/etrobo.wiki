@@ -17,6 +17,7 @@
 |            | タッチセンサ | ○      | 通信接続時に``Enterキー``がタッチセンサーの代わりとなります|
 |            | ジャイロセンサ | ○     |            |
 |            | カラーセンサ | ○      |             |
+|Clock       | - | △      |Clockクラスに仕様上の差異があります。[Clockクラス](#Clockクラス)に関する説明を参照してください |
 
 ## バッテリ
 
@@ -193,3 +194,27 @@ ETロボコンでは使用しないため、下記のAPIには**対応してい�
 - ht_nxt_color_sensor_measure_color
 - ht_nxt_color_sensor_measure_rgb
 - nxt_temp_sensor_measure
+
+## Clockクラス
+
+Clockクラスで扱う時間の単位に差異があります。実機(EV3)の方がマイクロ秒(usec)、シミュレータの方がミリ秒(msec)です。
+一例を以下に示します。：実機側のAPIを変更し、×1000することでシミュレータの単位時間と一致させています。
+_ev3rt-1.0-release/hrp3/sdk/common/library/libcpp-ev3/include/Clock.h_
+```
+  /**
+     * 自タスクスリープ
+     * @param duration スリープ時間[usec]
+     * @return -
+     */
+    inline void sleep(uint64_t duration)
+    {
+        tslp_tsk(duration * 1000 ); // 1000をかける
+    }
+```
+
+
+
+対処方法はいくつか考えられますが、
+
+
+
