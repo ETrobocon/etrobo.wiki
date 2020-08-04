@@ -212,9 +212,19 @@ _ev3rt-1.0-release/hrp3/sdk/common/library/libcpp-ev3/include/Clock.h_
     }
 ```
 
+他にも、アプリケーション（チームのプログラムファイル）内で、実装を切り分けるなど対処方法はいくつか考えられますが、
+_~etrobo/hrp3/sdk/workspace/sample_c4/app.c_
+```
+/**
+ * シミュレータかどうかの定数を定義します
+ */
+#if defined(MAKE_SIM)
+    static const int _SIM = 1;  /* シミュレータ用ビルドです */
+#elif defined(MAKE_EV3)
+    static const int _SIM = 0; /* EV3用ビルドです */
+#else
+    static const int _SIM = 0; /* 例外です。EV3用ビルドとして処理を継続します */
+#endif
+```
 
-
-対処方法はいくつか考えられますが、
-
-
-
+それぞれ利点がありますので、検討の上ご対応願います。
