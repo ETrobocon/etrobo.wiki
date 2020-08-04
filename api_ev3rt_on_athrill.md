@@ -199,8 +199,8 @@ ETロボコンでは使用しないため、下記のAPIには**対応してい�
 
 Clockクラスで扱う時間の単位に差異があります。実機(EV3)の方がマイクロ秒(usec)、シミュレータの方がミリ秒(msec)です。
 一例を以下に示します。：実機側のAPIを変更し、×1000することでシミュレータの単位時間と一致させています。
-_ev3rt-1.0-release/hrp3/sdk/common/library/libcpp-ev3/include/Clock.h_
 ```
+ev3rt-1.0-release/hrp3/sdk/common/library/libcpp-ev3/include/Clock.h
   /**
      * 自タスクスリープ
      * @param duration スリープ時間[usec]
@@ -213,8 +213,9 @@ _ev3rt-1.0-release/hrp3/sdk/common/library/libcpp-ev3/include/Clock.h_
 ```
 
 他にも、アプリケーション（チームのプログラムファイル）内で、実装を切り分けるなど対処方法はいくつか考えられますが、
-_~etrobo/hrp3/sdk/workspace/sample_c4/app.c_
 ```
+~etrobo/hrp3/sdk/workspace/sample_c4/app.c
+
 /**
  * シミュレータかどうかの定数を定義します
  */
