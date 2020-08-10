@@ -17,3 +17,5 @@
 ## コマンドリファレンス
 - [[etrobo環境固有のコマンド、スクリプトについて|sim_command_reference]]
 
+## 左右コースの切り替え方の実装例
+- [[ETロボコンにおける左右コースの切り替え方について|sim_ev3_lr_course_change]]
