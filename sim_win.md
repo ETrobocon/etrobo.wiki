@@ -3,15 +3,52 @@
 　etrobo環境を動作させるためには、WSL（Windows Subsystem for Linux）のインストールが必要です。一般的にWSLと言われるものには、「WSL（またはWSL1）」と「WSL2」の2種類あり、「設定」→「アプリ」→「アプリと機能」→「プログラムと機能」→「Windows の機能の有効化または無効化」での表示ベースでは
 
 - WSL1 … Windows Subsystem for Linux
-- WSL2 … Virtual Machine Platform
+- WSL2 … Virtual Machine Platform（仮想マシンプラットフォーム）
 
 に相当します。ETロボコンシミュレータ環境は現状WSL2上で動作しませんので、WSL(1)がインストールされている必要があります。
 
 ※インストールには管理者権限が必要です。自分に管理権限のないPCにインストールする際には、必ず管理者と相談してください。
-
 ## WSL＋Ubuntuのインストール
-　既にセットアップされている方は不要です。なお、Ubuntuは18.04で動作確認しています（20.04での動作は、可能になり次第お知らせします）。
+既にセットアップされている方は不要です。なお、Ubuntuは18.04で動作確認しています（20.04での動作は、可能になり次第お知らせします）。
+### WSL1のセットアップ
+Windows10 version1709(Fall Creatrs Update)以降が必要です。
+#### 1. [スタート]メニューから、[設定]をクリックします。
+![](images/sim_win/wsl_setup1.png)
+#### 2. [設定]から、[アプリ]をクリックします。
+![](images/sim_win/wsl_setup2.png)
+#### 3. [アプリと機能]を下方にスクロールして[プログラムと機能]をクリックします。
+![](images/sim_win/wsl_setup3.png)
+#### 4. [プログラムと機能]の左側、[Windowsの機能の有効化または無効化]をクリックします。
+![](images/sim_win/wsl_setup4.png)
+#### 5. [Windowsの機能]から、[Windows Subsystem for Linux]にチェックを入れてOKをクリックします。
+![](images/sim_win/wsl_setup5.png)
+#### 6. OKをクリックしたら、下記画面が表示されるまで少しお待ちます。表示されたら指示通り[今すぐ再起動]をクリックして、Windowsを再起動します。
+![](images/sim_win/wsl_setup6.png)
+#### 以上で、WSL1のセットアップは終了です。
+### Ubuntuのインストール
+Microsoft StoreからUbuntu 18.04をインストールします。
+#### 1. タスクバーから、[Microsoft Store]アプリアイコンをクリックします。
+※Microsoft Storeが使えない環境の場合は、後述のPowerShellによるセットアップで紹介しているサイトを参照してください。
+![](images/sim_win/Ubuntu_inst1.png)
+#### 2. 起動したストアアプリで[検索]をクリックし、Ubuntuを検索します。
+![](images/sim_win/Ubuntu_inst2.png)
+#### 3. 検索結果の中から、Ubuntu 18.04 LTS を選択します。
+![](images/sim_win/Ubuntu_inst3.png)
+#### 4. [入手]をクリックしてインストールします。
+必要に応じてMicrosoftアカウントへのサインインを行ってください。サインインしなくても操作を続けることが出来ます。
+![](images/sim_win/Ubuntu_inst4.png)
+#### 5. ダウンロードが始まるので、完了までしばらく待ちます。
+![](images/sim_win/Ubuntu_inst5.png)
+#### 6. インストール済みになったら、[起動]をクリックし、Ubuntuのセットアップを続けます。
+![](images/sim_win/Ubuntu_inst6.png)
+#### 7. Ubuntuが起動するとターミナル画面が表示され、インストールが続けられます。
+![](images/sim_win/Ubuntu_inst7.png)
+#### 8. Ubuntuを使用するユーザ名とパスワードを設定します。
+![](images/sim_win/Ubuntu_inst8.png)
+#### 以上で、Ubuntu 18.04 LTSをWSLで使用する準備は終了です。
 
+
+## WSL＋Ubuntuのインストール（PowerShellによるセットアップ）
 　開発用PCにインストールされているOSが「Windows 10 Enterprise LTSC」の場合、Microsoft Storeアプリを利用したUbuntuのインストールができませんので、下記サイトの手順に従ってセットアップを行ってください（Microsoft Storeが使える方も、こちらの手法の方が楽かもしれません）。
 
 @serlys 「[Windows Subsystem for LinuxでUbuntu](https://qiita.com/serlys/items/30f1b43deba257033342)」 2020/05/02閲覧
@@ -49,4 +86,3 @@
 ## EV3RT/HRP3・Athrill/ASP3開発環境のインストール
 
 [こちら](https://github.com/ETrobocon/etrobo)をご覧ください。
-
