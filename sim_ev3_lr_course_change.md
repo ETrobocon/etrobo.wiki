@@ -60,3 +60,5 @@ _**【ビルド方法】**_
 |:--------:|:--------|
 | 右コース| ```make right app=sample_c4 sim```  | 
 | 左コース| ```make left app=sample_c4 sim``` | 
+
+> `make`コマンドに指定するオプションの詳細については、[`makeコマンドリファレンス`](sim_command_make)を参照ください。
