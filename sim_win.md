@@ -10,7 +10,7 @@
 ※インストールには管理者権限が必要です。自分に管理権限のないPCにインストールする際には、必ず管理者と相談してください。
 ## WSL＋Ubuntuのインストール
 既にセットアップされている方は不要です。なお、Ubuntuは18.04で動作確認しています（20.04での動作は、可能になり次第お知らせします）。
-### WSL1のセットアップ
+### １）WSL1のセットアップ
 Windows10 version1709(Fall Creatrs Update)以降が必要です。
 #### 1. [スタート]メニューから、[設定]をクリックします。
 ![](images/sim_win/wsl_setup1.png)
@@ -25,7 +25,7 @@ Windows10 version1709(Fall Creatrs Update)以降が必要です。
 #### 6. OKをクリックしたら、下記画面が表示されるまで少しお待ちます。表示されたら指示通り[今すぐ再起動]をクリックして、Windowsを再起動します。
 ![](images/sim_win/wsl_setup6.png)
 #### 以上で、WSL1のセットアップは終了です。
-### Ubuntuのインストール
+### ２）Ubuntuのインストール
 Microsoft StoreからUbuntu 18.04をインストールします。
 #### 1. タスクバーから、[Microsoft Store]アプリアイコンをクリックします。
 ※Microsoft Storeが使えない環境の場合は、後述のPowerShellによるセットアップで紹介しているサイトを参照してください。
@@ -72,11 +72,33 @@ Microsoft StoreからUbuntu 18.04をインストールします。
 ## Visual Studio Codeのインストール
 
 既にインストールされている場合は不要です。
-インストールされていない方は、[こちら](https://code.visualstudio.com/)の`Download for Windows`ボタンを押してダウンロードし、起動するインストーラの指示に従ってください。
+インストールされていない方は、[こちら](https://code.visualstudio.com/)の`Download for Windows`ボタンを押してダウンロードし、起動したインストーラの指示に従ってください。
 
+#### 1. [Download for Windows]をクリックし、インストーラをダウンロードします。
+![](images/sim_win/VSCode_inst1m.png)
+#### 2. ダウンロードが完了したら、インストーラを起動します。
+![](images/sim_win/VSCode_inst2m.png)
+#### 3. 使用許諾契約書の内容を確認してください。
+![](images/sim_win/VSCode_inst3.png)
+#### 4. 確認が終わったら、[同意する]にチェックを入れて次へをクリックします。
+![](images/sim_win/VSCode_inst4m.png)
+#### 5. インストール先を確認し、問題なければ次へをクリックします。※通常は初期値から変更する必要はありません。
+![](images/sim_win/VSCode_inst5m.png)
+#### 6. プログラムグループの場所を確認し、問題なければ次へをクリックします。※通常は初期値から変更する必要はありません。
+![](images/sim_win/VSCode_inst6m.png)
+#### 7. 追加タスクを選択し、問題なければ次へをクリックします。
+![](images/sim_win/VSCode_inst7m.png)
+#### 8. ここまでの設定を確認し、問題なければインストールをクリックします。
+![](images/sim_win/VSCode_inst8m.png)
+#### 9. インストールが開始され、状況が表示されますのでしばらく待ちます。
+![](images/sim_win/VSCode_inst9.png)
+#### 10. インストールが終了すると以下のように表示が変わりますので完了をクリックします。
+![](images/sim_win/VSCode_inst10.png)
+#### 11. 日本語環境設定
 インストール直後は英語環境で起動しますので、`Ctrl`+`Shift`+`X`キーで「拡張機能」を開き、一番上の検索窓へ`Japanese`ぐらい入力すると、`Japanese Language Pack for Visual Studio Code`と表示されているっぽいものが一番上に表示されますので、その`Install`ボタンを押します。
 
-その他、`C/C++`など、お好みで必要な拡張機能をインストールしましょう。
+#### 12. その他
+`C/C++`など、お好みで必要な拡張機能をインストールしましょう。
 このドキュメントの作成には、`Github Markdown Preview`と`Paste Image`を使用しています。GitHubのプライベートリポジトリでプロジェクト開発をする際に便利です。
 
 ## Visual Studio CodeでWSLを利用する
@@ -86,3 +108,21 @@ Microsoft StoreからUbuntu 18.04をインストールします。
 ## EV3RT/HRP3・Athrill/ASP3開発環境のインストール
 
 [こちら](https://github.com/ETrobocon/etrobo)をご覧ください。
+
+#### 1. 記載された指示に従い、コマンドをコピーします。
+![](images/sim_win/etrobo_env_inst01.png)
+#### 2. コマンドプロンプトを起動します。
+![](images/sim_win/etrobo_env_inst02.png)
+#### 3. コピーしたコマンドを貼り付けます。
+![](images/sim_win/etrobo_env_inst03.png)
+#### 4. Enterキーを押下して、コマンドを実行すると、デスクトップに`Start Etrobo.cmd`が出来ます。`Start Etrobo.cmd`が出来たらコマンドプロンプトは閉じてください。
+![](images/sim_win/etrobo_env_inst04.png)
+#### 5. デスクトップ上の`Start Etrobo.cmd`をダブルクリックして起動します。
+![](images/sim_win/etrobo_env_inst05.png)
+#### 6. `[sudo] password ～ :` にUbuntuのインストール時に設定したパスワードを入力し、しばらく待ちます。
+![](images/sim_win/etrobo_env_inst06.png)
+#### 7. ETロボコンシミュレータをインストールする際、UserName,Passwordが聞かれますので、参加者の方はチームに配布された情報を入力してください。
+![](images/sim_win/etrobo_env_inst07.png)
+#### 8. 後で更新する場合や、お試しの場合は空のまま、Enterキーを押下して処理を継続してください。
+![](images/sim_win/etrobo_env_inst08.png)
+#### 9. しばらく待つと`Install etrobo Environment: finish` と表示され、VSCodeが起動します。
