@@ -11,7 +11,7 @@ workspaceディレクトリ内の ___etroboc_common/etroboc_ext.h___ で定義�
 使用したいソースファイル,ヘッダーファイルで上記ヘッダーファイルをインクルードしてください。  
 
 ``#include "etroboc_ext.h"``でインクルードするために、
-Makefile.incに1行 `COPTS += -I$(ETROBO_HRP3_WORKSPACE)/etroboc_common` を追加してください。
+Makefile.incに1行 `INCLUDES += -I$(ETROBO_HRP3_WORKSPACE)/etroboc_common` を追加してください。
 最終行に追加した際には改行も必要です。
 
 ## ETRoboc_notifyCompletedToSimulator - 競技終了通知
@@ -83,7 +83,7 @@ E  F  G  H
 J  K  L  M
 P  Q  R  S
 ~~~
-__カラーサークルの場合: _'1'〜'8'の文字コード___  
+__ブロックサークルの場合: _'1'〜'8'の文字コード___  
 ~~~
 1  2  3
 4     5
