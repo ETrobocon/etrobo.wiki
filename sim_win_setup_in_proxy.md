@@ -1,0 +1,49 @@
+# Proxy環境下でのセットアップ　（Windows版)  Ver.2020.08.21
+## 1.Ubuntu(WSL) の apt, git, wget コマンド及び ~/.profile ファイルにProxy 用の設定を行う。
+### [apt]
+/etc/apt/apt.conf に以下を記述する。
+```
+Acquire::http::Proxy "http://proxy_server:port";
+Acquire::https::Proxy "http://proxy_server:port";
+```
+### [git]
+以下のコマンドを実行する。
+```
+$git config --global http.proxy http://proxy_server:port
+$git config --global https.proxy http://proxy_server:port
+```
+### [wget]
+~/.wgetrc に以下を記述する。
+```
+http_proxy=http://proxy_server:port/
+https_proxy=http://proxy_server:port/
+```
+### [~/.profile]
+~/.profile に以下を記述する。
+```
+HTTP_PROXY=http://proxy_server:port/
+HTTPS_PROXY=http://proxy_server:port/
+```
+`proxy_server`, `port` は組織で指定されたものを記述する。  
+
+## 2.Start ETrobo.cmd を起動する。
+Start ETrobo.cmdについては、[こちら](https://github.com/ETrobocon/etrobo)をご覧ください。  
+
+- __注1.__ WSLのホームに空の startetrobo ファイルがある場合は，消してからStart ETrobo.cmd を再度実行する。  
+- __注2.__ セットアップの途中で etrobocon.cybozu.com のユーザ名，パスワードの入力を求められたら Enter だけで進める。  
+(ETロボコンシミュレータ2020 Ver.0.992がインストールされます。)
+
+`Install etrobo Environment: finish` と表示され、VSCodeが起動したら、シミュレータのアップデートを実行する。  
+
+## 3.最新版シミュレータのインストール
+セットアップ完了時に起動している VSCode でターミナルを開いて以下のコマンドを実行する。
+```
+~/etrobo$ update sim
+```
+途中、以下のようにメッセージが表示されたらetrobocon.cybozu.com の`ユーザ名`，`パスワード`を入力する。
+```
+Download etrobosim2020_X.Y_win.tar.gz from cybozu kintone app
+Log in to etrobocon.cybozu.com ... or hit ENTER key simply if you don't have such account
+UserName: ユーザ名
+Password: パスワード(※表示されません)
+```

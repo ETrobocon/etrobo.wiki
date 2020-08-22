@@ -6,6 +6,7 @@
 ## etroboパッケージインストール前の動作環境構築手順
 - [[Windows 10|sim_win]]
     - [[Remote - WSL|sim_win_wsl_vscode]]
+    - [[Proxy環境下でのセットアップ|sim_win_setup_in_proxy]]
 - [[macOS|sim_mac]]
 - Linux
 - ChromeOS/ChromiumOS
@@ -21,4 +22,4 @@
 - [[ETロボコンにおける左右コースの切り替え方について|sim_ev3_lr_course_change]]
 
 ## シミュレータ用拡張API
-- [[ETロボコン2020 シミュレータ用拡張APIについて|sim_extended_api]]
+- [[競技終了通知、アドバンストクラス向けのコース情報取得方法について|sim_extended_api]]
