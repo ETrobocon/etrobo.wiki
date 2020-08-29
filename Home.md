@@ -12,7 +12,9 @@
 - ChromeOS/ChromiumOS
 
 ## etroboパッケージインストール
-- [[etroboパッケージインストール対応|etrobo_pkg_install]]
+- [[Windows 10|etrobo_pkg_install_win]]
+- [[macOS|etrobo_pkg_install_mac]]
+- [[Linux|etrobo_pkg_install_linux]]
 
 ## シミュレータと実機との差異による実装上の注意
 - [[ETロボコンシミュレータにおけるEV3RTのAPI対応|api_ev3rt_on_athrill]]
