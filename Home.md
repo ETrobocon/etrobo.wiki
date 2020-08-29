@@ -4,7 +4,7 @@
 注：ここでは、`startetrobo`によってインストールされるファイル群を「**etroboパッケージ**」、`startetrobo`によって起動する開発環境を「**etrobo環境**」と呼びます。
 
 ## etroboパッケージ
-### インストール前の動作環境構築手順
+> ### インストール前の動作環境構築手順
 - [[Windows 10|sim_win]]
     - [[Remote - WSL|sim_win_wsl_vscode]]
     - [[Proxy環境下でのセットアップ|sim_win_setup_in_proxy]]
@@ -12,12 +12,12 @@
 - Linux
 - ChromeOS/ChromiumOS
 
-### インストール手順
+> ### インストール手順
 - [[Windows 10|etrobo_pkg_install_win]]
 - [[macOS|etrobo_pkg_install_mac]]
 - [[Linux|etrobo_pkg_install_linux]]
 
-### バージョンアップなど
+> ### バージョンアップなど
 - [[バージョン手順等|etrobo_pkg_update_etc]]
 
 
