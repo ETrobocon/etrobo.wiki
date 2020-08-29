@@ -11,7 +11,7 @@
 - Linux
 - ChromeOS/ChromiumOS
 
-## etroboパッケージインストール
+## etroboパッケージインストール手順
 - [[Windows 10|etrobo_pkg_install_win]]
 - [[macOS|etrobo_pkg_install_mac]]
 - [[Linux|etrobo_pkg_install_linux]]
