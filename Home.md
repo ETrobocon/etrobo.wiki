@@ -18,7 +18,7 @@
 - [[Linux|etrobo_pkg_install_linux]]
 
 ### アップロード
-- [[アップロード手順等|etrobo_pkg_update]]
+- [[アップロード手順等|etrobo_pkg_update_etc]]
 
 
 ## シミュレータと実機との差異による実装上の注意
