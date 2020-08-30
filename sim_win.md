@@ -107,7 +107,7 @@ Microsoft StoreからUbuntu 18.04をインストールします。
 
 ## EV3RT/HRP3・Athrill/ASP3開発環境のインストール
 
-[こちら](https://github.com/ETrobocon/etrobo)をご覧ください。
+[こちら](https://github.com/ETrobocon/etrobo/wiki/etrobo_pkg_install_win)をご覧ください。
 
 #### 1. 記載された指示に従い、コマンドをコピーします。
 ![](images/sim_win/etrobo_env_inst01.png)

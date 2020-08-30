@@ -1,4 +1,7 @@
 # Proxy環境下でのセットアップ　（Windows版)  Ver.2020.08.21
+Windows(WSL) は Start ETrobo.cmd 内で wsl コマンドを直接起動しているため、  
+プロキシ用環境変数が反映されません。そのため wget, git は個別にプロキシの設定が必要です。
+
 ## 1.Ubuntu(WSL) の apt, git, wget コマンド及び ~/.profile ファイルにProxy 用の設定を行う。
 ### [apt]
 /etc/apt/apt.conf に以下を記述する。
@@ -27,13 +30,15 @@ HTTPS_PROXY=http://proxy_server:port/
 `proxy_server`, `port` は組織で指定されたものを記述する。  
 
 ## 2.Start ETrobo.cmd を起動する。
-Start ETrobo.cmdについては、[こちら](https://github.com/ETrobocon/etrobo)をご覧ください。  
+Start ETrobo.cmdについては、[こちら](https://github.com/ETrobocon/etrobo/wiki/etrobo_pkg_install_win)をご覧ください。  
 
-- __注1.__ WSLのホームに空の startetrobo ファイルがある場合は，消してからStart ETrobo.cmd を再度実行する。  
-- __注2.__ セットアップの途中で etrobocon.cybozu.com のユーザ名，パスワードの入力を求められたら Enter だけで進める。  
-(ETロボコンシミュレータ2020 Ver.0.992がインストールされます。)
+- __注1.__ WSLのホームに空の startetrobo ファイルがある場合は，消してからStart ETrobo.cmd を再度実行します。  
+- __注2.__ セットアップの途中で etrobocon.cybozu.com のユーザ名，パスワードの入力を求められたら Enter だけで進めてください。  
+(ETロボコンシミュレータ2020 Ver.0.992がインストールされます。)  
 
 `Install etrobo Environment: finish` と表示され、VSCodeが起動したら、シミュレータのアップデートを実行する。  
+( セットアップ完了後 VScode内では環境変数が有効になるので cli-kintone が使用可能になります。)
+
 
 ## 3.最新版シミュレータのインストール
 セットアップ完了時に起動している VSCode でターミナルを開いて以下のコマンドを実行する。
