@@ -19,8 +19,8 @@
 - [[macOS|etrobo_pkg_install_mac]]
 - [[Linux|etrobo_pkg_install_linux]]
 
-> ### バージョンアップなど
-- [[バージョン手順等|etrobo_pkg_update_etc]]
+> ### バージョンアップ・再インストール・アンインストール
+- [[バージョンアップ手順等|etrobo_pkg_update_etc]]
 
 
 ## シミュレータと実機との差異による実装上の注意
