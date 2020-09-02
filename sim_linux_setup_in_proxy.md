@@ -1,6 +1,8 @@
 # Proxy環境下でのセットアップ　（Linux版:Ubuntu 18.04 LTS)
 ## 1.システムの設定－ネットワークでプロキシの設定を行う。
+![](images/sim_linux/network_proxy_settings.png)
 環境変数(http_proxy, https_proxy, HTTP_PROXY, HTTPS_PROXY)がセットされます。
+
 (上記の代わりに，~/.bash_profile でプロキシの環境変数を設定することも可能です。)
 
 ## 2.apt.confにProxy 用の設定を行う。
