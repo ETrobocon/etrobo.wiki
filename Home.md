@@ -19,8 +19,8 @@
 - [[macOS|etrobo_pkg_install_mac]]
 - [[Linux|etrobo_pkg_install_linux]]
 
-> ### バージョンアップなど
-- [[バージョン手順等|etrobo_pkg_update_etc]]
+> ### バージョンアップ・再インストール・アンインストール
+- [[バージョンアップ手順等|etrobo_pkg_update_etc]]
 
 
 ## シミュレータと実機との差異による実装上の注意
@@ -31,7 +31,7 @@
 - [[etrobo環境固有のコマンド、スクリプトについて|sim_command_reference]]
 
 ## 左右コースの切り替え方の実装例
-- [[ETロボコンにおける左右コースの切り替え方について|sim_ev3_lr_course_change]]
+- [[ETロボコンシミュレータにおける左右コースの切り替え方について|sim_ev3_lr_course_change]]
 
 ## シミュレータ用拡張API
 - [[競技終了通知、アドバンストクラス向けのコース情報取得方法について|sim_extended_api]]

@@ -15,7 +15,7 @@ rm ./startetrobo
 exit
 ```
 
-再インストールは、アンインストールしてから、再び上記のインストールコマンドを実行します。
+再インストールは、アンインストールしてから、再び[[インストールコマンド|etrobo_pkg_install_win]]を実行します。
 
 ### Mac
 
@@ -32,9 +32,10 @@ exit
 ```
 その後、`Command`+`W`キーで一度ターミナルを閉じ、再度新規ターミナルウィンドウを開いて、以下のコマンドを実行します。
 ```
-cd "$BEERHALL"
-./BeerHall "./startetrobo"
+./startetrobo_mac.command update
 ```
+
+※BeerHallのバージョンが5.0c以前の場合は、startetrobo_mac.commandを最新のものと入れ替えるか、またはBeerHallごと再インストールしてください。
 
 #### BeerHallも含めた全体のアンインストール/再インストール
 etrobo環境を（VSCode）を閉じ、ターミナルを開いて、以下のコマンドを順に実行します。
@@ -45,4 +46,4 @@ exit
 ```
 その後、`Command`+`W`キーでターミナルを閉じます。
 
-再インストールするには、再び上記のインストールコマンドを実行します。
+再インストールするには、再び[[インストールコマンド|etrobo_pkg_install_win]]を実行します。
