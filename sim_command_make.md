@@ -1,7 +1,7 @@
 # makeコマンドの説明
 
 ## 書式
-### *make [sample] [import] [left|right] [manual] [noset|unprefd] [app=<projName>] [sim|start] [up]*
+### *make [sample] [import] [left|right] [manual] [noset|unprefd] [app=＜projName＞] [sim|start] [up]*
 
 ## 説明
 ETロボコンシミュレータで実行するプログラムを操作するためのコマンド。
@@ -11,7 +11,7 @@ ETロボコンシミュレータで実行するプログラムを操作するた
 
 ### [import]
 - sim upと併せて使用します。
-- $ETROBO_HRP3_WORKSPACE/simdist/<projName>にシミュレーションの環境設定ファイルsettings.jsonファイルを出力します。
+- $ETROBO_HRP3_WORKSPACE/simdist/＜projName＞にシミュレーションの環境設定ファイルsettings.jsonファイルを出力します。
 
 ### [left|right]
 - **l** or **left**　・・・　LEFTコースを選択します。
@@ -22,7 +22,7 @@ ETロボコンシミュレータで実行するプログラムを操作するた
 - 計測モードを使わず、手動で動作します。（以前の動作と同じ）
 - 例） `make manual app=sample01 sim up`
 
-### [app=<projName>]
+### [app=＜projName＞]
 ビルドするプロジェクトを指定します。
 省略した場合、現在選択されているプロジェクトを対象とします。
 
