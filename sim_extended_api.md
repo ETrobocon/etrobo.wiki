@@ -17,7 +17,7 @@ Makefile.incに1行 `INCLUDES += -I$(ETROBO_HRP3_WORKSPACE)/etroboc_common` を�
 ## ETRoboc_notifyCompletedToSimulator - 競技終了通知
 ___inline static void ETRoboc_notifyCompletedToSimulator(void)___
 
-__【全クラス共通】__ シミュレータに競技が終了したことを通知する。これまでの大会における「リタイヤ宣言」に相当。  
+__【全クラス共通】__ シミュレータに競技が終了したことを通知する。これまでの大会における **「リタイヤ宣言」** に相当。  
 必須ではないが、競技の進行を素早くするために、走行が終わったら呼び出すことを推奨する。  
 実機構成では空関数となる。  
 
