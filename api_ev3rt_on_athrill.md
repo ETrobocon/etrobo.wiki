@@ -155,10 +155,10 @@ etrobo環境では、以下のようにも呼び出せます。
 ### カラーセンサ
 
 注釈のないものは対応しています。
-- ev3_color_sensor_get_ambient() : 対応はしていますが、使用は推奨されません
-- ev3_color_sensor_get_color()
-- ev3_color_sensor_get_reflect
-- ev3_color_sensor_get_rgb_raw
+- ev3_color_sensor_get_ambient() : 未対応です。
+- ev3_color_sensor_get_color()　: 未対応です。v3.2では固定値の4が返ります。色判定は get_rgb_raw を用いて自分で判定してください。
+- ev3_color_sensor_get_reflect()
+- ev3_color_sensor_get_rgb_raw()
 
 カラーセンサはシミュレータではUnity上のカメラを使用して取得した画像から返す値を判定しています。そのため、画像切り替えの解像度(fps)が低い場合には精度が低くなります。そのため、ETロボコンの正式な動作環境は60fps固定モード（つまりシミュレータ時間に対して実時間が長くなる）を使用し、大会や試走会も60fps固定で走行させます。fps可変モードではCPUの性能によってカラーセンサの性能が大きく異なる場合がありますので、注意してください。
 
