@@ -1,3 +1,26 @@
+## 昨年度（2020年）のetrobo環境からアップデートする場合
+
+以下の手順でetrobo環境コア周りのアップデートが必要です：
+
+- etrobo環境を起動し、 `update` する。FATAL ERRORが出るはず。
+- etrobo環境を閉じる
+- Ubuntuターミナル(Win)・ターミナル(Mac)・端末(Linux)を開く
+- Win/Linuxの場合、`./startetrobo update` を実行する。
+- Macの場合、 `./startetrobo_mac.command update BeerHall` を実行する
+- ターミナルを閉じ、etrobo環境を起動する
+- `update`する
+- etrobo環境を閉じる
+- ネイティブUbuntuの場合、OSを再起動する
+
+#### ご注意
+![](images/etrobo_pkg_update_etc/VSCode_SrcMng.png)  
+VSCode左端の「ソース管理」アイコンに丸数字が付いているときは、  
+ `git checkout .`を実行し、変更を破棄してから `update`を実行してください。
+
+#### アップデートが成功すると．
+`make sample mruby` と打ち込むと、mruby版のサンプルコードでシミュレータが起動します。
+
+
 ## etroboパッケージのバージョンアップ
 
 etrobo環境のターミナルで、etrobo環境ディレクトリから`update`コマンドを実行します。
