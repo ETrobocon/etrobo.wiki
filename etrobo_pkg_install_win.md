@@ -12,10 +12,12 @@
 cd /d "%USERPROFILE%\Desktop" & echo wsl if [ ! -f ~/startetrobo ]; then wget https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo > "Start ETrobo.cmd"
 ```
 
-※デスクトップの場所がWindows標準設定とは別の場所に設定されている場合、上記コマンドはエラーになります。この時は、 `%USERPROFILE%\Desktop` の部分をお使いのPCでのデスクトップの場所に書き換えてください。例えばデスクトップに何かファイルを作成し、右クリックから「プロパティ」でデスクトップの実際の場所を確認できます。
+>※デスクトップの場所がWindows標準設定とは別の場所に設定されている場合、上記コマンドはエラーになります。この時は、 `%USERPROFILE%\Desktop` の部分をお使いのPCでのデスクトップの場所に書き換えてください。例えばデスクトップに何かファイルを作成し、右クリックから「プロパティ」でデスクトップの実際の場所を確認できます。
 
 デスクトップに`Start ETrobo.cmd`が作成されるので、それをダブルクリックすると、インストールを開始します。
 所要時間は10分程度です。
+
+>※カスペルスキー等、アンチウイルスソフトによっては上記コマンドの実行に失敗します。この場合、Ubuntuターミナルから `rm startetrobo` を実行し、アンチウイルスソフトを一時的に無効にしてから実行してください。
 
 インストール中、`[sudo] password ～ :`と入力を求めれますが、そこにはUbuntuのログインパスワードを入力してください。
 cybozuの`UserName`と`Password`を求められた際には、ETロボコン参加者の方は参加者専用ページのユーザ名とパスワードを、参加者以外の方は両方空エンターで入力してください。
