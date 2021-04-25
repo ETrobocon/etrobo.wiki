@@ -1,10 +1,13 @@
 # makeコマンドの説明
 
 ## 書式
-### *make [sample] [import] [left|right] [manual] [noset|unprefd] [app=＜projName＞] [sim|start] [up]*
+### *make [skiphrp3] [sample] [import] [left|right] [manual] [noset|unprefd] [app=＜projName＞] [sim|start] [up]*
 
 ## 説明
 ETロボコンシミュレータで実行するプログラムを操作するためのコマンド。
+
+### [skiphrp3]
+- シミュレータ向けのコンパイルのみを実施します。（実機用のHRP3向けビルドをスキップ）  
 
 ### [sample]
 - sample_c4プログラムをコンパイルして、ETロボコンシミュレータ上で実行します。
