@@ -209,8 +209,8 @@ etrobo環境では、以下のようにも呼び出せます。
 #### C API
 | 関数  | 対応状況   | 備考     |
 |:--------|:--------:|:--------|
-| ev3_color_sensor_get_ambient()  | ×        | 未対応です。 |
-| ev3_color_sensor_get_color()  | ×        | 未対応です。色判定は get_rgb_raw を用いて自分で判定してください。 |
+| ev3_color_sensor_get_ambient()  | △        | 取得できる値の保証が困難なため、実験用以外での利用は非推奨です。 |
+| ev3_color_sensor_get_color()  | △        | 取得できる値の保証が困難なため、実験用以外での利用は非推奨です。色判定は get_rgb_raw を用いて自分で判定してください。 |
 | ev3_color_sensor_get_reflect()  | ○        | - |
 | ev3_color_sensor_get_rgb_raw()  | ○        | - |
 
@@ -219,8 +219,8 @@ etrobo環境では、以下のようにも呼び出せます。
 |:--------|:--------|:--------:|:--------|
 |ColorSensor| ColorSensor()		  | ○        | - |
 |ColorSensor| ~ColorSensor()  | ○        | - |
-|ColorSensor| getAmbient()  |  ×        | 未対応です。 |
-|ColorSensor| getColorNumber()		  |×        | 未対応です。色判定は getRawColor を用いて自分で判定してください。 |
+|ColorSensor| getAmbient()  |  △        | 取得できる値の保証が困難なため、実験用以外での利用は非推奨です。 |
+|ColorSensor| getColorNumber()		  |△        | 取得できる値の保証が困難なため、実験用以外での利用は非推奨です。色判定は getRawColor を用いて自分で判定してください。 |
 |ColorSensor| getBrightness()		  | ○        | - |
 |ColorSensor| getRawColor()		  | ○        | - |
 
