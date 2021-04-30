@@ -9,7 +9,7 @@
 - etrobo環境を閉じる
 - Ubuntuターミナル(Win)・ターミナル(Mac)・端末(Linux/ChromeOS)を開く
 - Win/Linuxの場合、`./startetrobo update`を実行する。Macの場合、`./startetrobo_mac.command update BeerHall`を実行する
-- ターミナルを閉じ、etrobo環境を起動する
-- updateする
+- ターミナル/端末を閉じ、etrobo環境を起動する
+- `update`する
 - etrobo環境を閉じる
 - Linux(Ubuntu)の場合、OSを再起動する
