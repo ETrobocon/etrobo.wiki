@@ -1,8 +1,8 @@
-# ETロボコン2020 シミュレータ用拡張API
+# ETロボコンシミュレータ用拡張API
 
 ## はじめに
-ETロボコン2020シミュレータ向けに用意される拡張APIについて記載します。  
-※シミュレータ対応バージョンにご注意ください。  
+ETロボコンシミュレータ向けに用意されている拡張APIについて記載します。  
+※シミュレータ対応バージョンにご注意ください。  （2021/5/1 現在参加者向けに公開されているバージョンは 5.0.3 です。）
 * 全クラス共通
 * アドバンストクラス向け  
 
@@ -21,7 +21,7 @@ __【全クラス共通】__ シミュレータに競技が終了したことを
 必須ではないが、競技の進行を素早くするために、走行が終わったら呼び出すことを推奨する。  
 実機構成では空関数となる。  
 
-__【対応バージョン】__ ETロボコンシミュレータ ___3.0___ 以降
+__【対応バージョン】__ ETロボコンシミュレータVer. ___3.0___ 以降
 
 #### 引数
 - なし
@@ -33,23 +33,23 @@ __【対応バージョン】__ ETロボコンシミュレータ ___3.0___ 以�
 ## enum ETROBOC_COURSE_INFO_ID
 __【アドバンスト】__ コース情報取得関数用ID定義  
 
-| 列挙値      | 説明/取得対象 |
-|--------|--------|
-| ETROBOC_COURSE_INFO_CARD_NUMBER| 数字カードの数字  |
-| ETROBOC_COURSE_INFO_BLOCK_NUMBER| 黒ブロックに書かれた数字 |
-| ETROBOC_COURSE_INFO_BLOCK_POS_START| ブロック位置情報指定の開始 |
-| ETROBOC_COURSE_INFO_BLOCK_POS_BLACK1 | 黒ブロック1の位置情報（ブロック位置情報指定の開始） |
-| ETROBOC_COURSE_INFO_BLOCK_POS_BLACK2 | 黒ブロック2の位置情報 |
-| ETROBOC_COURSE_INFO_BLOCK_POS_RED1|  赤ブロック1の位置情報 |
-| ETROBOC_COURSE_INFO_BLOCK_POS_RED2|  赤ブロック2の位置情報 |
-| ETROBOC_COURSE_INFO_BLOCK_POS_YELLOW1| 黄ブロック1の位置情報 |
-| ETROBOC_COURSE_INFO_BLOCK_POS_YELLOW1| 黄ブロック2の位置情報 |
-| ETROBOC_COURSE_INFO_BLOCK_POS_BLUE1| 青ブロック1の位置情報 |
-| ETROBOC_COURSE_INFO_BLOCK_POS_BLUE2| 青ブロック2の位置情報 |
-| ETROBOC_COURSE_INFO_BLOCK_POS_GREEN1| 緑ブロック1の位置情報 |
-| ETROBOC_COURSE_INFO_BLOCK_POS_GREEN2| 緑ブロック2の位置情報 （ブロック位置情報指定の終了）|
-| ETROBOC_COURSE_INFO_BLOCK_POS_END  | ブロック位置情報指定の終了 |
-| ETROBOC_COURSE_INFO_MAX   | コース情報取得ID最大値（ブロック位置情報指定の終了） |
+| 列挙値      | 説明/取得対象 |備考 |
+|--------|--------|--------|
+| ETROBOC_COURSE_INFO_CARD_NUMBER| 数字カードの数字  |ETロボコンシミュレータ2020コース向け|
+| ETROBOC_COURSE_INFO_BLOCK_NUMBER| 黒ブロックに書かれた数字 |ETロボコンシミュレータ2020コース向け|
+| ETROBOC_COURSE_INFO_BLOCK_POS_START| ブロック位置情報指定の開始 ||
+| ETROBOC_COURSE_INFO_BLOCK_POS_BLACK1 | 黒ブロック1の位置情報（ブロック位置情報指定の開始） ||
+| ETROBOC_COURSE_INFO_BLOCK_POS_BLACK2 | 黒ブロック2の位置情報 ||
+| ETROBOC_COURSE_INFO_BLOCK_POS_RED1|  赤ブロック1の位置情報 ||
+| ETROBOC_COURSE_INFO_BLOCK_POS_RED2|  赤ブロック2の位置情報 ||
+| ETROBOC_COURSE_INFO_BLOCK_POS_YELLOW1| 黄ブロック1の位置情報 ||
+| ETROBOC_COURSE_INFO_BLOCK_POS_YELLOW1| 黄ブロック2の位置情報 ||
+| ETROBOC_COURSE_INFO_BLOCK_POS_BLUE1| 青ブロック1の位置情報 ||
+| ETROBOC_COURSE_INFO_BLOCK_POS_BLUE2| 青ブロック2の位置情報 ||
+| ETROBOC_COURSE_INFO_BLOCK_POS_GREEN1| 緑ブロック1の位置情報 ||
+| ETROBOC_COURSE_INFO_BLOCK_POS_GREEN2| 緑ブロック2の位置情報 （ブロック位置情報指定の終了）||
+| ETROBOC_COURSE_INFO_BLOCK_POS_END  | ブロック位置情報指定の終了 ||
+| ETROBOC_COURSE_INFO_MAX   | コース情報取得ID最大値（ブロック位置情報指定の終了） ||
 
 
 ## ETRoboc_getCourceInfo() - コース情報の取得
@@ -57,13 +57,16 @@ ___inline static int ETRoboc_getCourceInfo(enum ETROBOC_COURSE_INFO_ID info)___
 
 __【アドバンスト】__ 以下の値を使用してコース情報を取得する。  
 - ETROBOC_COURSE_INFO_CARD_NUMBER：数字カードの数字
-- ETROBOC_COURSE_INFO_BLOCK_NUMBER：黒ブロックに書かれた数字 
+- ETROBOC_COURSE_INFO_BLOCK_NUMBER：黒ブロックに書かれた数字
 - ETROBOC_COURSE_INFO_BLOCK_POS_BLACK1〜  
 ETROBOC_COURSE_INFO_BLOCK_POS_GREEN2：各ブロックの位置情報
 
-実機構成では空関数となる。
+実機構成では空関数となります。  
+また、ブロックビンゴ2021において、`数字`は使用しないため、  
+～_CARD_NUMBER、～BLOCK_NUMBERを指定した場合、取得できる値は初期状態から変化しません。
 
-__【対応バージョン】__ ETロボコンシミュレータ ___2.5___ 以降
+
+__【対応バージョン】__ ETロボコンシミュレータVer. ___2.5___ 以降（センターマークの __'9'__ については___5.0.3___ 以降）
 
 #### 引数
 - ___info___  ・・・取得するコース情報のID
@@ -76,16 +79,30 @@ __【対応バージョン】__ ETロボコンシミュレータ ___2.5___ 以�
 
 ##### ブロックの位置情報について
 ETROBOC_COURSE_INFO_BLOCK_POS_XXXを指定した際に返ってくる位置情報は以下のようになります。  
-__交点サークルの場合: _'A'〜'S'の文字コード___  
+__交点サークルの場合: _'A'〜'S'のASCIIコード___  
 ~~~
 A  B  C  D
 E  F  G  H
 J  K  L  M
 P  Q  R  S
 ~~~
-__ブロックサークルの場合: _'1'〜'8'の文字コード___  
+__ブロックサークル、センターマークの場合: _'1'〜'9'のASCIIコード___  
 ~~~
 1  2  3
-4     5
+4  9  5
 6  7  8
 ~~~
+
+__ASCIIコード（一部抜粋）__
+
+|文字| A | B | C | D | E | F | G | H | J | K | L | M | P | Q | R | S |
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|16進|41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 4a | 4b | 4c | 4d | 50 | 51 | 52 | 53 |
+|10進|65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 74 | 75 | 76 | 77 | 80 | 81 | 82 | 83 |
+
+|文字| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|16進|31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 |
+|10進| 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 |57 |
+
+参考：[ASCII](https://ja.wikipedia.org/wiki/ASCII)コード（ウィキペディア（Wikipedia））
