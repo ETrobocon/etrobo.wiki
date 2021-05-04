@@ -28,17 +28,26 @@
 #### １）WSL1のセットアップ
 Windows10 version1709(Fall Creatrs Update)以降が必要です。
 ##### 1. [スタート]メニューから、[設定]をクリックします。
+
 <img src="images/sim_win/wsl_setup1.png" width="70%">
+
 ##### 2. [設定]から、[アプリ]をクリックします。
+
 <img src="images/sim_win/wsl_setup2.png" width="70%">
+
 ##### 3. [アプリと機能]を下方にスクロールして[プログラムと機能]をクリックします。
+
 <img src="images/sim_win/wsl_setup3.png" width="70%">
+
 ##### 4. [プログラムと機能]の左側、[Windowsの機能の有効化または無効化]をクリックします。
 <img src="images/sim_win/wsl_setup4.png" width="70%">
+
 ##### 5. [Windowsの機能]から、[Windows Subsystem for Linux]にチェックを入れてOKをクリックします。
 <img src="images/sim_win/wsl_setup5.png" width="70%">
+
 ##### 6. OKをクリックしたら、下記画面が表示されるまで少しお待ちます。表示されたら指示通り[今すぐ再起動]をクリックして、Windowsを再起動します。
 <img src="images/sim_win/wsl_setup6.png" width="70%">
+
 ##### 以上で、WSL1のセットアップは終了です。
 
 #### ２）Ubuntuのインストール
