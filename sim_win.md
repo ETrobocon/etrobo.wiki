@@ -29,17 +29,15 @@
 Windows10 version1709(Fall Creatrs Update)以降が必要です。
 ##### 1. [スタート]メニューから、[設定]をクリックします。
 
-<div style="position:relative; height:360px; overflow:hidden;">
-<img style="clip:rect(90px 500px 500px 0px); position:absolute; top: -90px" src="images/sim_win/wsl_setup1.png" width="800" height="450">
-</div>
+<img src="images/sim_win/wsl_setup1.png" width="70%">
 
 ##### 2. [設定]から、[アプリ]をクリックします。
 
-<img src="images/sim_win/wsl_setup2.png" width="60%">
+<img src="images/sim_win/wsl_setup2.png" width="65%">
 
 ##### 3. [アプリと機能]を下方にスクロールして[プログラムと機能]をクリックします。
 
-<img src="images/sim_win/wsl_setup3.png" width="65%">
+<img src="images/sim_win/wsl_setup3.png" width="60%">
 
 ##### 4. [プログラムと機能]の左側、[Windowsの機能の有効化または無効化]をクリックします。
 <img src="images/sim_win/wsl_setup4.png" width="70%">
@@ -56,22 +54,30 @@ Windows10 version1709(Fall Creatrs Update)以降が必要です。
 Microsoft StoreからUbuntu 18.04をインストールします。
 ##### 1. タスクバーから、[Microsoft Store]アプリアイコンをクリックします。
 ※Microsoft Storeが使えない環境の場合は、後述のPowerShellによるセットアップで紹介しているサイトを参照してください。
-![](images/sim_win/Ubuntu_inst1.png)
+<img src="images/sim_win/Ubuntu_inst1.png" width="70%">
+
 ##### 2. 起動したストアアプリで[検索]をクリックし、Ubuntuを検索します。
-![](images/sim_win/Ubuntu_inst2.png)
+<img src="images/sim_win/Ubuntu_inst2.png" width="70%">
+
 ##### 3. 検索結果の中から、Ubuntu 18.04 LTS を選択します。
-![](images/sim_win/Ubuntu_inst3.png)
+<img src="images/sim_win/Ubuntu_inst3.png" width="70%">
+
 ##### 4. [入手]をクリックしてインストールします。
 必要に応じてMicrosoftアカウントへのサインインを行ってください。サインインしなくても操作を続けることが出来ます。
-![](images/sim_win/Ubuntu_inst4.png)
+<img src="images/sim_win/Ubuntu_inst4.png" width="70%">
+
 ##### 5. ダウンロードが始まるので、完了までしばらく待ちます。
-![](images/sim_win/Ubuntu_inst5.png)
+<img src="images/sim_win/Ubuntu_inst5.png" width="70%">
+
 ##### 6. インストール済みになったら、[起動]をクリックし、Ubuntuのセットアップを続けます。
-![](images/sim_win/Ubuntu_inst6.png)
+<img src="images/sim_win/Ubuntu_inst6.png" width="70%">
+
 ##### 7. Ubuntuが起動するとターミナル画面が表示され、インストールが続けられます。
-![](images/sim_win/Ubuntu_inst7.png)
+<img src="images/sim_win/Ubuntu_inst7.png" width="70%">
+
 ##### 8. Ubuntuを使用するユーザ名とパスワードを設定します。
-![](images/sim_win/Ubuntu_inst8.png)
+<img src="images/sim_win/Ubuntu_inst8.png" width="70%">
+
 ##### 以上で、Ubuntu 18.04 LTSをWSLで使用する準備は終了です。
 
 ### WSL＋Ubuntuのインストール（PowerShellによるセットアップ）
