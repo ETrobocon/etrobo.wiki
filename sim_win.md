@@ -54,23 +54,25 @@ Windows10 version1709(Fall Creatrs Update)以降が必要です。
 Microsoft StoreからUbuntu 18.04をインストールします。
 ##### 1. タスクバーから、[Microsoft Store]アプリアイコンをクリックします。
 ※Microsoft Storeが使えない環境の場合は、後述のPowerShellによるセットアップで紹介しているサイトを参照してください。
+
 <img src="images/sim_win/Ubuntu_inst1.png" width="70%">
 
 ##### 2. 起動したストアアプリで[検索]をクリックし、Ubuntuを検索します。
 <img src="images/sim_win/Ubuntu_inst2.png" width="70%">
 
 ##### 3. 検索結果の中から、Ubuntu 18.04 LTS を選択します。
-<img src="images/sim_win/Ubuntu_inst3.png" width="70%">
+<img src="images/sim_win/Ubuntu_inst3.png" width="60%">
 
 ##### 4. [入手]をクリックしてインストールします。
 必要に応じてMicrosoftアカウントへのサインインを行ってください。サインインしなくても操作を続けることが出来ます。
-<img src="images/sim_win/Ubuntu_inst4.png" width="70%">
+
+<img src="images/sim_win/Ubuntu_inst4.png" width="60%">
 
 ##### 5. ダウンロードが始まるので、完了までしばらく待ちます。
-<img src="images/sim_win/Ubuntu_inst5.png" width="70%">
+<img src="images/sim_win/Ubuntu_inst5.png" width="60%">
 
 ##### 6. インストール済みになったら、[起動]をクリックし、Ubuntuのセットアップを続けます。
-<img src="images/sim_win/Ubuntu_inst6.png" width="70%">
+<img src="images/sim_win/Ubuntu_inst6.png" width="60%">
 
 ##### 7. Ubuntuが起動するとターミナル画面が表示され、インストールが続けられます。
 <img src="images/sim_win/Ubuntu_inst7.png" width="70%">
@@ -107,25 +109,35 @@ Microsoft StoreからUbuntu 18.04をインストールします。
 インストールされていない方は、[こちら](https://code.visualstudio.com/)の`Download for Windows`ボタンを押してダウンロードし、起動したインストーラの指示に従ってください。
 
 #### 1. [Download for Windows]をクリックし、インストーラをダウンロードします。
-![](images/sim_win/VSCode_inst1m.png)
+<img src="images/sim_win/VSCode_inst1m.png" width="70%">
+
 #### 2. ダウンロードが完了したら、インストーラを起動します。
-![](images/sim_win/VSCode_inst2m.png)
+<img src="images/sim_win/VSCode_inst2m.png" width="70%">
+
 #### 3. 使用許諾契約書の内容を確認してください。
-![](images/sim_win/VSCode_inst3.png)
+<img src="images/sim_win/VSCode_inst3.png" width="90%">
+
 #### 4. 確認が終わったら、[同意する]にチェックを入れて次へをクリックします。
-![](images/sim_win/VSCode_inst4m.png)
+<img src="images/sim_win/VSCode_inst4m.png" width="90%">
+
 #### 5. インストール先を確認し、問題なければ次へをクリックします。※通常は初期値から変更する必要はありません。
-![](images/sim_win/VSCode_inst5m.png)
+<img src="images/sim_win/VSCode_inst5m.png" width="90%">
+
 #### 6. プログラムグループの場所を確認し、問題なければ次へをクリックします。※通常は初期値から変更する必要はありません。
-![](images/sim_win/VSCode_inst6m.png)
+<img src="images/sim_win/VSCode_inst6m.png" width="90%">
+
 #### 7. 追加タスクを選択し、問題なければ次へをクリックします。
-![](images/sim_win/VSCode_inst7m.png)
+<img src="images/sim_win/VSCode_inst7m.png" width="90%">
+
 #### 8. ここまでの設定を確認し、問題なければインストールをクリックします。
-![](images/sim_win/VSCode_inst8m.png)
+<img src="images/sim_win/VSCode_inst8m.png" width="90%">
+
 #### 9. インストールが開始され、状況が表示されますのでしばらく待ちます。
-![](images/sim_win/VSCode_inst9.png)
+<img src="images/sim_win/VSCode_inst9.png" width="90%">
+
 #### 10. インストールが終了すると以下のように表示が変わりますので完了をクリックします。
-![](images/sim_win/VSCode_inst10.png)
+<img src="images/sim_win/VSCode_inst10.png" width="90%">
+
 #### 11. 日本語環境設定
 インストール直後は英語環境で起動しますので、`Ctrl`+`Shift`+`X`キーで「拡張機能」を開き、一番上の検索窓へ`Japanese`ぐらい入力すると、`Japanese Language Pack for Visual Studio Code`と表示されているっぽいものが一番上に表示されますので、その`Install`ボタンを押します。
 
@@ -145,19 +157,27 @@ Microsoft StoreからUbuntu 18.04をインストールします。
 ```
 cd /d "%USERPROFILE%\Desktop" & echo wsl if [ ! -f ~/startetrobo ]; then wget https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo > "Start ETrobo.cmd"
 ```
-![](images/sim_win/etrobo_env_inst01.png)
+<img src="images/sim_win/etrobo_env_inst01.png" width="70%">
+
 #### 2. `Windows`+`R`キーに続いて`cmd`と入力するなどしてコマンドプロンプトを起動します。
-![](images/sim_win/etrobo_env_inst02.png)
+<img src="images/sim_win/etrobo_env_inst02.png" width="70%">
+
 #### 3. 1.でコピーしたコマンドをコマンドプロンプトに貼り付け（「メニューバーで右クリック⇒編集⇒貼り付け」、またはCtrl-V）ます。
-![](images/sim_win/etrobo_env_inst03.png)
+<img src="images/sim_win/etrobo_env_inst03.png" width="70%">
+
 #### 4. Enterキーを押下して、コマンドを実行すると、デスクトップに`Start Etrobo.cmd`が出来ます。`Start Etrobo.cmd`が出来たらコマンドプロンプトは閉じて（exitと入力してEnterキーを押すか、コマンドプロンプト右上の×ボタンを押す）ください。
-![](images/sim_win/etrobo_env_inst04.png)
+<img src="images/sim_win/etrobo_env_inst04.png" width="70%">
+
 #### 5. デスクトップ上の`Start Etrobo.cmd`をダブルクリックして起動します。
-![](images/sim_win/etrobo_env_inst05.png)
+<img src="images/sim_win/etrobo_env_inst05.png" width="70%">
+
 #### 6. `[sudo] password ～ :` にUbuntuのインストール時に設定したパスワードを入力し、しばらく待ちます。
-![](images/sim_win/etrobo_env_inst06.png)
+<img src="images/sim_win/etrobo_env_inst06.png" width="70%">
+
 #### 7. ETロボコンシミュレータをインストールする際、UserName,Passwordが聞かれますので、参加者の方はチームに配布された情報を入力してください。
-![](images/sim_win/etrobo_env_inst07.png)
+<img src="images/sim_win/etrobo_env_inst07.png" width="70%">
+
 #### 8. 後で更新する場合や、お試しの場合は空のまま、Enterキーを押下して処理を継続してください。
-![](images/sim_win/etrobo_env_inst08.png)
+<img src="images/sim_win/etrobo_env_inst08.png" width="70%">
+
 #### 9. しばらく待つと`Install etrobo Environment: finish` と表示され、VSCodeが起動します。
