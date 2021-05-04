@@ -125,7 +125,7 @@ Microsoft StoreからUbuntu 18.04をインストールします。
 
 （※[こちら](https://github.com/ETrobocon/etrobo/wiki/etrobo_pkg_install_win)にも記載があります。）
 
-#### 1. 下記のコマンドをコピー（マウスで選択してから右クリックでコピー（またはCtrl-C））します。
+#### 1. 下記のコマンドをコピー（マウスで全選択（またはトリプル左クリック）してから右クリックメニューでコピー（またはCtrl-C））します。
 ```
 cd /d "%USERPROFILE%\Desktop" & echo wsl if [ ! -f ~/startetrobo ]; then wget https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo > "Start ETrobo.cmd"
 ```
