@@ -3,7 +3,6 @@
 下記の手順に従って下さい。
 
 1. [WSL（Windows Subsystem for Linux）のインストール](#wslwindows-subsystem-for-linuxのインストール)
-1. [Visual Studio CodeでWSLを利用する](#visualstudiocodeでwslを利用する)
 1. [Ubuntuターミナルの起動とディレクトリ構造](#ubuntuターミナルの起動とディレクトリ構造)
 1. [Visual Studio Codeのインストール](#visual-studio-codeのインストール)
 1. [Visual Studio CodeでWSLを利用する](#visual-studio-codeでwslを利用する)
@@ -30,6 +29,7 @@
 Windows10 version1709(Fall Creatrs Update)以降が必要です。
 ##### 1. [スタート]メニューから、[設定]をクリックします。
 ![](images/sim_win/wsl_setup1.png)
+<image src="images/sim_win/wsl_setup1.png" width="80%">
 ##### 2. [設定]から、[アプリ]をクリックします。
 ![](images/sim_win/wsl_setup2.png)
 ##### 3. [アプリと機能]を下方にスクロールして[プログラムと機能]をクリックします。
