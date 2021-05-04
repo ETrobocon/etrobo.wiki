@@ -172,7 +172,7 @@ cd /d "%USERPROFILE%\Desktop" & echo wsl if [ ! -f ~/startetrobo ]; then wget ht
 <img src="images/sim_win/etrobo_env_inst05.png" width="800">
 
 #### 6. `[sudo] password ～ :` にUbuntuのインストール時に設定したパスワードを入力し、しばらく待ちます。
-<img src="images/sim_win/etrobo_env_inst06.png" width="800">
+<img src="images/sim_win/etrobo_env_inst06.png" width="700">
 
 #### 7. ETロボコンシミュレータをインストールする際、UserName,Passwordが聞かれますので、参加者の方はチームに配布された情報を入力してください。
 <img src="images/sim_win/etrobo_env_inst07.png" width="700">
