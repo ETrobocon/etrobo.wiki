@@ -115,28 +115,28 @@ Microsoft StoreからUbuntu 18.04をインストールします。
 <img src="images/sim_win/VSCode_inst2m.png" width="70%">
 
 #### 3. 使用許諾契約書の内容を確認してください。
-<img src="images/sim_win/VSCode_inst3.png" width="90%">
+<img src="images/sim_win/VSCode_inst3.png" width="75%">
 
 #### 4. 確認が終わったら、[同意する]にチェックを入れて次へをクリックします。
-<img src="images/sim_win/VSCode_inst4m.png" width="90%">
+<img src="images/sim_win/VSCode_inst4m.png" width="75%">
 
 #### 5. インストール先を確認し、問題なければ次へをクリックします。※通常は初期値から変更する必要はありません。
-<img src="images/sim_win/VSCode_inst5m.png" width="90%">
+<img src="images/sim_win/VSCode_inst5m.png" width="75%">
 
 #### 6. プログラムグループの場所を確認し、問題なければ次へをクリックします。※通常は初期値から変更する必要はありません。
-<img src="images/sim_win/VSCode_inst6m.png" width="90%">
+<img src="images/sim_win/VSCode_inst6m.png" width="75%">
 
 #### 7. 追加タスクを選択し、問題なければ次へをクリックします。
-<img src="images/sim_win/VSCode_inst7m.png" width="90%">
+<img src="images/sim_win/VSCode_inst7m.png" width="75%">
 
 #### 8. ここまでの設定を確認し、問題なければインストールをクリックします。
-<img src="images/sim_win/VSCode_inst8m.png" width="90%">
+<img src="images/sim_win/VSCode_inst8m.png" width="75%">
 
 #### 9. インストールが開始され、状況が表示されますのでしばらく待ちます。
-<img src="images/sim_win/VSCode_inst9.png" width="90%">
+<img src="images/sim_win/VSCode_inst9.png" width="75%">
 
 #### 10. インストールが終了すると以下のように表示が変わりますので完了をクリックします。
-<img src="images/sim_win/VSCode_inst10.png" width="90%">
+<img src="images/sim_win/VSCode_inst10.png" width="75%">
 
 #### 11. 日本語環境設定
 インストール直後は英語環境で起動しますので、`Ctrl`+`Shift`+`X`キーで「拡張機能」を開き、一番上の検索窓へ`Japanese`ぐらい入力すると、`Japanese Language Pack for Visual Studio Code`と表示されているっぽいものが一番上に表示されますので、その`Install`ボタンを押します。
@@ -160,19 +160,19 @@ cd /d "%USERPROFILE%\Desktop" & echo wsl if [ ! -f ~/startetrobo ]; then wget ht
 <img src="images/sim_win/etrobo_env_inst01.png" width="70%">
 
 #### 2. `Windows`+`R`キーに続いて`cmd`と入力するなどしてコマンドプロンプトを起動します。
-<img src="images/sim_win/etrobo_env_inst02.png" width="70%">
+<img src="images/sim_win/etrobo_env_inst02.png" width="80%">
 
 #### 3. 1.でコピーしたコマンドをコマンドプロンプトに貼り付け（「メニューバーで右クリック⇒編集⇒貼り付け」、またはCtrl-V）ます。
-<img src="images/sim_win/etrobo_env_inst03.png" width="70%">
+<img src="images/sim_win/etrobo_env_inst03.png" width="80%">
 
 #### 4. Enterキーを押下して、コマンドを実行すると、デスクトップに`Start Etrobo.cmd`が出来ます。`Start Etrobo.cmd`が出来たらコマンドプロンプトは閉じて（exitと入力してEnterキーを押すか、コマンドプロンプト右上の×ボタンを押す）ください。
-<img src="images/sim_win/etrobo_env_inst04.png" width="70%">
+<img src="images/sim_win/etrobo_env_inst04.png" width="80%">
 
 #### 5. デスクトップ上の`Start Etrobo.cmd`をダブルクリックして起動します。
-<img src="images/sim_win/etrobo_env_inst05.png" width="70%">
+<img src="images/sim_win/etrobo_env_inst05.png" width="80%">
 
 #### 6. `[sudo] password ～ :` にUbuntuのインストール時に設定したパスワードを入力し、しばらく待ちます。
-<img src="images/sim_win/etrobo_env_inst06.png" width="70%">
+<img src="images/sim_win/etrobo_env_inst06.png" width="80%">
 
 #### 7. ETロボコンシミュレータをインストールする際、UserName,Passwordが聞かれますので、参加者の方はチームに配布された情報を入力してください。
 <img src="images/sim_win/etrobo_env_inst07.png" width="70%">
