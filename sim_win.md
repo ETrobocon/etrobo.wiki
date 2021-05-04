@@ -7,7 +7,7 @@
 1. [Ubuntuターミナルの起動とディレクトリ構造](#ubuntuターミナルの起動とディレクトリ構造)
 1. [Visual Studio Codeのインストール](#visual-studio-codeのインストール)
 1. [Visual Studio CodeでWSLを利用する](#visual-studio-codeでwslを利用する)
-1. [EV3RT/HRP3・Athrill/ASP3開発環境のインストール](#ev3rthrp3athrillasp3開発環境のインストール)
+1. [etroboパッケージ（EV3RT/HRP3・Athrill/ASP3開発環境）のインストール](#etroboパッケージev3rthrp3athrillasp3開発環境のインストール)
 
 ## WSL（Windows Subsystem for Linux）のインストール
 　etrobo環境を動作させるためには、WSL（Windows Subsystem for Linux）のインストールが必要です。一般的にWSLと言われるものには、「WSL（またはWSL1）」と「WSL2」の2種類があり、「設定」→「アプリ」→「アプリと機能」→「プログラムと機能」→「Windows の機能の有効化または無効化」での表示ベースでは
