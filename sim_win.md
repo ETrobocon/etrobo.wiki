@@ -1,54 +1,70 @@
 # etroboパッケージインストール前の動作環境構築手順（Windows 10）
 
-　etrobo環境を動作させるためには、WSL（Windows Subsystem for Linux）のインストールが必要です。一般的にWSLと言われるものには、「WSL（またはWSL1）」と「WSL2」の2種類あり、「設定」→「アプリ」→「アプリと機能」→「プログラムと機能」→「Windows の機能の有効化または無効化」での表示ベースでは
+下記の手順に従って下さい。
+
+1. [WSL（Windows Subsystem for Linux）のインストール](#wslwindows-subsystem-for-linuxのインストール)
+1. [Visual Studio CodeでWSLを利用する](#visualstudiocodeでwslを利用する)
+1. [Ubuntuターミナルの起動とディレクトリ構造](#ubuntuターミナルの起動とディレクトリ構造)
+1. [Visual Studio Codeのインストール](#visual-studio-codeのインストール)
+1. [Visual Studio CodeでWSLを利用する](#visual-studio-codeでwslを利用する)
+1. [EV3RT/HRP3・Athrill/ASP3開発環境のインストール](#ev3rthrp3athrillasp3開発環境のインストール)
+
+## WSL（Windows Subsystem for Linux）のインストール
+　etrobo環境を動作させるためには、WSL（Windows Subsystem for Linux）のインストールが必要です。一般的にWSLと言われるものには、「WSL（またはWSL1）」と「WSL2」の2種類があり、「設定」→「アプリ」→「アプリと機能」→「プログラムと機能」→「Windows の機能の有効化または無効化」での表示ベースでは
 
 - WSL1 … Windows Subsystem for Linux
 - WSL2 … Virtual Machine Platform（仮想マシンプラットフォーム）
 
-に相当します。ETロボコンシミュレータ環境は現状WSL2上で動作しませんので、WSL(1)がインストールされている必要があります。
+に相当します。ETロボコンシミュレータ環境は現状WSL2上で動作しませんので、WSL1がインストールされている必要があります（インストール後にWSL2からWSL1へ切り替えることも可能です）。
 
 ※インストールには管理者権限が必要です。自分に管理権限のないPCにインストールする際には、必ず管理者と相談してください。
-## WSL＋Ubuntuのインストール
+
+インストールには、GUIで手作業で操作する方法とPowerShellを使う方法の以下の２つがあります。いずれか作業しやすい方法で作業して下さい。
+
+1.  [WSL＋Ubuntuのインストール（GUI操作によるセットアップ）](#wslubuntuのインストールgui操作によるセットアップ)
+1.  [WSL＋Ubuntuのインストール（PowerShellによるセットアップ）](#wslubuntuのインストールpowershellによるセットアップ)
+
+### WSL＋Ubuntuのインストール（GUI操作によるセットアップ）
 既にセットアップされている方は不要です。なお、Ubuntuは18.04で動作確認しています（20.04での動作は、可能になり次第お知らせします）。
-### １）WSL1のセットアップ
+#### １）WSL1のセットアップ
 Windows10 version1709(Fall Creatrs Update)以降が必要です。
-#### 1. [スタート]メニューから、[設定]をクリックします。
+##### 1. [スタート]メニューから、[設定]をクリックします。
 ![](images/sim_win/wsl_setup1.png)
-#### 2. [設定]から、[アプリ]をクリックします。
+##### 2. [設定]から、[アプリ]をクリックします。
 ![](images/sim_win/wsl_setup2.png)
-#### 3. [アプリと機能]を下方にスクロールして[プログラムと機能]をクリックします。
+##### 3. [アプリと機能]を下方にスクロールして[プログラムと機能]をクリックします。
 ![](images/sim_win/wsl_setup3.png)
-#### 4. [プログラムと機能]の左側、[Windowsの機能の有効化または無効化]をクリックします。
+##### 4. [プログラムと機能]の左側、[Windowsの機能の有効化または無効化]をクリックします。
 ![](images/sim_win/wsl_setup4.png)
-#### 5. [Windowsの機能]から、[Windows Subsystem for Linux]にチェックを入れてOKをクリックします。
+##### 5. [Windowsの機能]から、[Windows Subsystem for Linux]にチェックを入れてOKをクリックします。
 ![](images/sim_win/wsl_setup5.png)
-#### 6. OKをクリックしたら、下記画面が表示されるまで少しお待ちます。表示されたら指示通り[今すぐ再起動]をクリックして、Windowsを再起動します。
+##### 6. OKをクリックしたら、下記画面が表示されるまで少しお待ちます。表示されたら指示通り[今すぐ再起動]をクリックして、Windowsを再起動します。
 ![](images/sim_win/wsl_setup6.png)
-#### 以上で、WSL1のセットアップは終了です。
-### ２）Ubuntuのインストール
+##### 以上で、WSL1のセットアップは終了です。
+#### ２）Ubuntuのインストール
 Microsoft StoreからUbuntu 18.04をインストールします。
-#### 1. タスクバーから、[Microsoft Store]アプリアイコンをクリックします。
+##### 1. タスクバーから、[Microsoft Store]アプリアイコンをクリックします。
 ※Microsoft Storeが使えない環境の場合は、後述のPowerShellによるセットアップで紹介しているサイトを参照してください。
 ![](images/sim_win/Ubuntu_inst1.png)
-#### 2. 起動したストアアプリで[検索]をクリックし、Ubuntuを検索します。
+##### 2. 起動したストアアプリで[検索]をクリックし、Ubuntuを検索します。
 ![](images/sim_win/Ubuntu_inst2.png)
-#### 3. 検索結果の中から、Ubuntu 18.04 LTS を選択します。
+##### 3. 検索結果の中から、Ubuntu 18.04 LTS を選択します。
 ![](images/sim_win/Ubuntu_inst3.png)
-#### 4. [入手]をクリックしてインストールします。
+##### 4. [入手]をクリックしてインストールします。
 必要に応じてMicrosoftアカウントへのサインインを行ってください。サインインしなくても操作を続けることが出来ます。
 ![](images/sim_win/Ubuntu_inst4.png)
-#### 5. ダウンロードが始まるので、完了までしばらく待ちます。
+##### 5. ダウンロードが始まるので、完了までしばらく待ちます。
 ![](images/sim_win/Ubuntu_inst5.png)
-#### 6. インストール済みになったら、[起動]をクリックし、Ubuntuのセットアップを続けます。
+##### 6. インストール済みになったら、[起動]をクリックし、Ubuntuのセットアップを続けます。
 ![](images/sim_win/Ubuntu_inst6.png)
-#### 7. Ubuntuが起動するとターミナル画面が表示され、インストールが続けられます。
+##### 7. Ubuntuが起動するとターミナル画面が表示され、インストールが続けられます。
 ![](images/sim_win/Ubuntu_inst7.png)
-#### 8. Ubuntuを使用するユーザ名とパスワードを設定します。
+##### 8. Ubuntuを使用するユーザ名とパスワードを設定します。
 ![](images/sim_win/Ubuntu_inst8.png)
-#### 以上で、Ubuntu 18.04 LTSをWSLで使用する準備は終了です。
+##### 以上で、Ubuntu 18.04 LTSをWSLで使用する準備は終了です。
 
 
-## WSL＋Ubuntuのインストール（PowerShellによるセットアップ）
+### WSL＋Ubuntuのインストール（PowerShellによるセットアップ）
 　開発用PCにインストールされているOSが「Windows 10 Enterprise LTSC」の場合、Microsoft Storeアプリを利用したUbuntuのインストールができませんので、下記サイトの手順に従ってセットアップを行ってください（Microsoft Storeが使える方も、こちらの手法の方が楽かもしれません）。
 
 @serlys 「[Windows Subsystem for LinuxでUbuntu](https://qiita.com/serlys/items/30f1b43deba257033342)」 2020/05/02閲覧
@@ -105,17 +121,20 @@ Microsoft StoreからUbuntu 18.04をインストールします。
 
 [[こちら|sim_win_wsl_vscode]]の手順に従ってください。
 
-## EV3RT/HRP3・Athrill/ASP3開発環境のインストール
+## etroboパッケージ（EV3RT/HRP3・Athrill/ASP3開発環境）のインストール
 
-[こちら](https://github.com/ETrobocon/etrobo/wiki/etrobo_pkg_install_win)をご覧ください。
+（※[こちら](https://github.com/ETrobocon/etrobo/wiki/etrobo_pkg_install_win)にも記載があります。）
 
-#### 1. 記載された指示に従い、コマンドをコピーします。
+#### 1. 下記のコマンドをコピー（マウスで選択してから右クリックでコピー（またはCtrl-C））します。
+```
+cd /d "%USERPROFILE%\Desktop" & echo wsl if [ ! -f ~/startetrobo ]; then wget https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo > "Start ETrobo.cmd"
+```
 ![](images/sim_win/etrobo_env_inst01.png)
-#### 2. コマンドプロンプトを起動します。
+#### 2. `Windows`+`R`キーに続いて`cmd`と入力するなどしてコマンドプロンプトを起動します。
 ![](images/sim_win/etrobo_env_inst02.png)
-#### 3. コピーしたコマンドを貼り付けます。
+#### 3. 1.でコピーしたコマンドをコマンドプロンプトに貼り付け（「メニューバーで右クリック⇒編集⇒貼り付け」、またはCtrl-V）ます。
 ![](images/sim_win/etrobo_env_inst03.png)
-#### 4. Enterキーを押下して、コマンドを実行すると、デスクトップに`Start Etrobo.cmd`が出来ます。`Start Etrobo.cmd`が出来たらコマンドプロンプトは閉じてください。
+#### 4. Enterキーを押下して、コマンドを実行すると、デスクトップに`Start Etrobo.cmd`が出来ます。`Start Etrobo.cmd`が出来たらコマンドプロンプトは閉じて（exitと入力してEnterキーを押すか、コマンドプロンプト右上の×ボタンを押す）ください。
 ![](images/sim_win/etrobo_env_inst04.png)
 #### 5. デスクトップ上の`Start Etrobo.cmd`をダブルクリックして起動します。
 ![](images/sim_win/etrobo_env_inst05.png)
