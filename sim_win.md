@@ -30,7 +30,7 @@ Windows10 version1709(Fall Creatrs Update)以降が必要です。
 ##### 1. [スタート]メニューから、[設定]をクリックします。
 
 <div style="position:relative; height:360px; overflow:hidden;">
-<img style="clip:rect(90px 500px 500px 0px); position:absolute; top: -90px" src="wsl_setup1.png" width="800" height="450">
+<img style="clip:rect(90px 500px 500px 0px); position:absolute; top: -90px" src="images/sim_win/wsl_setup1.png" width="800" height="450">
 </div>
 
 ##### 2. [設定]から、[アプリ]をクリックします。
