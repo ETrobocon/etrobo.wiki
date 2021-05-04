@@ -29,7 +29,7 @@
 Windows10 version1709(Fall Creatrs Update)以降が必要です。
 ##### 1. [スタート]メニューから、[設定]をクリックします。
 ![](images/sim_win/wsl_setup1.png)
-<image src="images/sim_win/wsl_setup1.png" width="80%">
+<img src="images/sim_win/wsl_setup1.png" width="80%">
 ##### 2. [設定]から、[アプリ]をクリックします。
 ![](images/sim_win/wsl_setup2.png)
 ##### 3. [アプリと機能]を下方にスクロールして[プログラムと機能]をクリックします。
