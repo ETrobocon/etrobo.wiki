@@ -52,8 +52,8 @@ __【アドバンスト】__ コース情報取得関数用ID定義
 | ETROBOC_COURSE_INFO_MAX   | コース情報取得ID最大値（ブロック位置情報指定の終了） ||
 
 
-## ETRoboc_getCourceInfo() - コース情報の取得
-___inline static int ETRoboc_getCourceInfo(enum ETROBOC_COURSE_INFO_ID info)___
+## ETRoboc_getCourseInfo() - コース情報の取得
+___inline static int ETRoboc_getCourseInfo(enum ETROBOC_COURSE_INFO_ID info)___
 
 __【アドバンスト】__ 以下の値を使用してコース情報を取得する。  
 - ETROBOC_COURSE_INFO_CARD_NUMBER：数字カードの数字
