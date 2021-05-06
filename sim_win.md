@@ -1,8 +1,8 @@
 # etroboパッケージインストール前の動作環境構築手順（Windows 10）
 
-下記の手順に従って下さい。
+下記の手順に従って下さい。（※下記でUbuntu 18.04をインストールとなっていますが、最新のパッケージでは 20.04 に対応しています。文書更新が追い付いていませんので、ご注意下さい。）
 
-1. [WSL（Windows Subsystem for Linux）のインストール](#wslwindows-subsystem-for-linuxのインストール)
+1. [WSL（Windows Subsystem for Linux）+ Ubuntu のインストール](#wslwindows-subsystem-for-linuxのインストール)
 1. [Ubuntuターミナルの起動とディレクトリ構造](#ubuntuターミナルの起動とディレクトリ構造)
 1. [Visual Studio Codeのインストール](#visual-studio-codeのインストール)
 1. [Visual Studio CodeでWSLを利用する](#visual-studio-codeでwslを利用する)
