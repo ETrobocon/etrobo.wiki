@@ -45,7 +45,7 @@ Windows10 version1709(Fall Creatrs Update)以降が必要です。
 <img src="images/sim_win/sim_win_ubt2004_04.png" width="700">
 
 ##### 5. [Windowsの機能]から、[Linux用Windowsサブシステム]([Windows Subsystem for Linux])にチェックを入れてOKをクリックします。
-<img src="images/sim_win/sim_win_ubt2004_05.png" width="700">
+<img src="images/sim_win/sim_win_ubt2004_05.png">
 
 ##### 6. OKをクリックしたら、下記画面が表示されるまで少し待ちます。表示されたら指示通り[今すぐ再起動]をクリックして、Windowsを再起動します。
 <img src="images/sim_win/wsl_setup6.png" width="500">
@@ -63,14 +63,15 @@ Microsoft StoreからUbuntu 20.04 LTSをインストールします。
 <img src="images/sim_win/sim_win_ubt2004_07.png" width="700">
 
 ##### 3. [入手]をクリックしてインストールします。
-サインインしなくても操作を続けることが出来ます。（※複数デバイスにインストールする場合など、必要に応じてMicrosoftアカウントへのサインインを行ってください。）
 
-<img src="images/sim_win/sim_win_ubt2004_08.png" width="700">
+<img src="images/sim_win/sim_win_ubt2004_08.png">
 
-<img src="images/sim_win/sim_win_ubt2004_09.png" width="700">
+##### 4. [複数のデバイスで使用する]では[必要ありません]を選択しサインインしなくても操作を続けることが出来ます。（※複数デバイスにインストールする場合など、必要に応じてMicrosoftアカウントへのサインインを行ってください。）
+
+<img src="images/sim_win/sim_win_ubt2004_09.png">
 
 ##### 5. ダウンロードが始まるので、完了までしばらく待ちます。
-<img src="images/sim_win/sim_win_ubt2004_10.png" width="700">
+<img src="images/sim_win/sim_win_ubt2004_10.png">
 
 ##### 6. インストール済みになったら、[起動]をクリックし、Ubuntuのセットアップを続けます。（※キャプチャ画面は古い18.04版のものとなっています）
 <img src="images/sim_win/Ubuntu_inst6.png" width="600">
