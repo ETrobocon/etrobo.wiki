@@ -1,6 +1,6 @@
 # etroboパッケージインストール前の動作環境構築手順（Windows 10）
 
-下記の手順に従って下さい。（※下記でUbuntu 18.04をインストールとなっていますが、最新のパッケージでは 20.04 に対応しています。文書更新が追い付いていませんので、ご注意下さい。）
+下記の手順に従って下さい。（※最新のパッケージでは Ubuntu 20.04 LTS に対応しています。18.04 LTSでも動作する可能性はありますが対応外です。）
 
 1. [WSL（Windows Subsystem for Linux）+ Ubuntu のインストール](#wslwindows-subsystem-for-linuxのインストール)
 1. [Ubuntuターミナルの起動とディレクトリ構造](#ubuntuターミナルの起動とディレクトリ構造)
@@ -24,26 +24,28 @@
 1.  [WSL＋Ubuntuのインストール（PowerShellによるセットアップ）](#wslubuntuのインストールpowershellによるセットアップ)
 
 ### WSL＋Ubuntuのインストール（GUI操作によるセットアップ）
-既にセットアップされている方は不要です。なお、Ubuntuは18.04で動作確認しています（20.04での動作は、可能になり次第お知らせします）。
+既にセットアップされている方は不要です。なお、Ubuntuは20.04 LTSで動作確認しています（過去に18.04をインストールしている場合は動作する可能性がありますので、まずはetrobo環境のインストールをお試し下さい）。
+
 #### １）WSL1のセットアップ
 Windows10 version1709(Fall Creatrs Update)以降が必要です。
+
 ##### 1. [スタート]メニューから、[設定]をクリックします。
 
-<img src="images/sim_win/wsl_setup1.png" width="700">
+<img src="images/sim_win/sim_win_ubt2004_01.png" width="700">
 
 ##### 2. [設定]から、[アプリ]をクリックします。
 
-<img src="images/sim_win/wsl_setup2.png" width="600">
+<img src="images/sim_win/sim_win_ubt2004_02.png" width="700">
 
 ##### 3. [アプリと機能]を下方にスクロールして[プログラムと機能]をクリックします。
 
-<img src="images/sim_win/wsl_setup3.png" width="600">
+<img src="images/sim_win/sim_win_ubt2004_03.png" width="700">
 
 ##### 4. [プログラムと機能]の左側、[Windowsの機能の有効化または無効化]をクリックします。
-<img src="images/sim_win/wsl_setup4.png" width="700">
+<img src="images/sim_win/sim_win_ubt2004_04.png" width="700">
 
-##### 5. [Windowsの機能]から、[Windows Subsystem for Linux]にチェックを入れてOKをクリックします。
-<img src="images/sim_win/wsl_setup5.png" width="700">
+##### 5. [Windowsの機能]から、[Linux用Windowsサブシステム]([Windows Subsystem for Linux])にチェックを入れてOKをクリックします。
+<img src="images/sim_win/sim_win_ubt2004_05.png" width="700">
 
 ##### 6. OKをクリックしたら、下記画面が表示されるまで少し待ちます。表示されたら指示通り[今すぐ再起動]をクリックして、Windowsを再起動します。
 <img src="images/sim_win/wsl_setup6.png" width="500">
@@ -51,27 +53,26 @@ Windows10 version1709(Fall Creatrs Update)以降が必要です。
 ##### 以上で、WSL1のセットアップは終了です。
 
 #### ２）Ubuntuのインストール
-Microsoft StoreからUbuntu 18.04をインストールします。
+Microsoft StoreからUbuntu 20.04 LTSをインストールします。
 ##### 1. タスクバーから、[Microsoft Store]アプリアイコンをクリックします。
 ※Microsoft Storeが使えない環境の場合は、後述の[PowerShellによるセットアップ](#wslubuntuのインストールpowershellによるセットアップ)で紹介しているサイトを参照してください。
 
-<img src="images/sim_win/Ubuntu_inst1.png" width="700">
+<img src="images/sim_win/sim_win_ubt2004_06.png" width="700">
 
-##### 2. 起動したストアアプリで[検索]をクリックし、Ubuntuを検索します。
-<img src="images/sim_win/Ubuntu_inst2.png" width="700">
+##### 2. 起動したストアアプリで[検索]をクリックし、検索欄に「ubuntu」と入力し、表示される候補一覧から「Ubuntu 20.04 LST」を選択します（Ubuntu 18.04 LTS ではありません。）。
+<img src="images/sim_win/sim_win_ubt2004_07.png" width="700">
 
-##### 3. 検索結果の中から、Ubuntu 18.04 LTS を選択します。
-<img src="images/sim_win/Ubuntu_inst3.png" width="600">
+##### 3. [入手]をクリックしてインストールします。
+サインインしなくても操作を続けることが出来ます。（※複数デバイスにインストールする場合など、必要に応じてMicrosoftアカウントへのサインインを行ってください。）
 
-##### 4. [入手]をクリックしてインストールします。
-必要に応じてMicrosoftアカウントへのサインインを行ってください。サインインしなくても操作を続けることが出来ます。
+<img src="images/sim_win/sim_win_ubt2004_08.png" width="700">
 
-<img src="images/sim_win/Ubuntu_inst4.png" width="600">
+<img src="images/sim_win/sim_win_ubt2004_09.png" width="700">
 
 ##### 5. ダウンロードが始まるので、完了までしばらく待ちます。
-<img src="images/sim_win/Ubuntu_inst5.png" width="600">
+<img src="images/sim_win/sim_win_ubt2004_10.png" width="700">
 
-##### 6. インストール済みになったら、[起動]をクリックし、Ubuntuのセットアップを続けます。
+##### 6. インストール済みになったら、[起動]をクリックし、Ubuntuのセットアップを続けます。（※キャプチャ画面は古い18.04版のものとなっています）
 <img src="images/sim_win/Ubuntu_inst6.png" width="600">
 
 ##### 7. Ubuntuが起動するとターミナル画面が表示され、インストールが続けられます。
@@ -80,7 +81,7 @@ Microsoft StoreからUbuntu 18.04をインストールします。
 ##### 8. Ubuntuを使用するユーザ名とパスワードを設定します。
 <img src="images/sim_win/Ubuntu_inst8.png" width="700">
 
-##### 以上で、Ubuntu 18.04 LTSをWSLで使用する準備は終了です。
+##### 以上で、Ubuntu 20.04 LTSをWSLで使用する準備は終了です。
 
 ### WSL＋Ubuntuのインストール（PowerShellによるセットアップ）
 　開発用PCにインストールされているOSが「Windows 10 Enterprise LTSC」の場合、Microsoft Storeアプリを利用したUbuntuのインストールができませんので、下記サイトの手順に従ってセットアップを行ってください（Microsoft Storeが使える方も、こちらの手法の方が楽かもしれません）。
