@@ -31,7 +31,7 @@ Windows10 version1709(Fall Creatrs Update)以降が必要です。
 
 ##### 1. [スタート]メニューから、[設定]をクリックします。
 
-<img src="images/sim_win/sim_win_ubt2004_01.png" width="700">
+<img src="images/sim_win/sim_win_ubt2004_01.png">
 
 ##### 2. [設定]から、[アプリ]をクリックします。
 
@@ -39,7 +39,7 @@ Windows10 version1709(Fall Creatrs Update)以降が必要です。
 
 ##### 3. [アプリと機能]を下方にスクロールして[プログラムと機能]をクリックします。
 
-<img src="images/sim_win/sim_win_ubt2004_03.png" width="700">
+<img src="images/sim_win/sim_win_ubt2004_03.png">
 
 ##### 4. [プログラムと機能]の左側、[Windowsの機能の有効化または無効化]をクリックします。
 <img src="images/sim_win/sim_win_ubt2004_04.png" width="700">
@@ -57,7 +57,7 @@ Microsoft StoreからUbuntu 20.04 LTSをインストールします。
 ##### 1. タスクバーから、[Microsoft Store]アプリアイコンをクリックします。
 ※Microsoft Storeが使えない環境の場合は、後述の[PowerShellによるセットアップ](#wslubuntuのインストールpowershellによるセットアップ)で紹介しているサイトを参照してください。
 
-<img src="images/sim_win/sim_win_ubt2004_06.png" width="700">
+<img src="images/sim_win/sim_win_ubt2004_06.png">
 
 ##### 2. 起動したストアアプリで[検索]をクリックし、検索欄に「ubuntu」と入力し、表示される候補一覧から「Ubuntu 20.04 LST」を選択します（Ubuntu 18.04 LTS ではありません。）。
 <img src="images/sim_win/sim_win_ubt2004_07.png" width="700">
@@ -75,7 +75,7 @@ Microsoft StoreからUbuntu 20.04 LTSをインストールします。
 ##### 6. インストール済みになったら、[起動]をクリックし、Ubuntuのセットアップを続けます。（※キャプチャ画面は古い18.04版のものとなっています）
 <img src="images/sim_win/Ubuntu_inst6.png" width="600">
 
-##### 7. Ubuntuが起動するとターミナル画面が表示され、インストールが続けられます。
+##### 7. Ubuntuが起動するとターミナル画面が表示され、インストールが続けられます。（※キャプチャ画面の端末タイトルは古い18.04版のものとなっています）
 <img src="images/sim_win/Ubuntu_inst7.png" width="700">
 
 ##### 8. Ubuntuを使用するユーザ名とパスワードを設定します。
