@@ -74,10 +74,10 @@ Microsoft StoreからUbuntu 20.04 LTSをインストールします。
 <img src="images/sim_win/sim_win_ubt2004_10.png">
 
 ##### 6. インストール済みになったら、[起動]をクリックし、Ubuntuのセットアップを続けます。（※キャプチャ画面は古い18.04版のものとなっています）
-<img src="images/sim_win/Ubuntu_inst6.png" width="600">
+<img src="images/sim_win/Ubuntu_inst6b.png" width="600">
 
 ##### 7. Ubuntuが起動するとターミナル画面が表示され、インストールが続けられます。（※キャプチャ画面の端末タイトルは古い18.04版のものとなっています）
-<img src="images/sim_win/Ubuntu_inst7.png" width="700">
+<img src="images/sim_win/Ubuntu_inst7b.png" width="700">
 
 ##### 8. Ubuntuを使用するユーザ名とパスワードを設定します。
 <img src="images/sim_win/Ubuntu_inst8.png" width="700">
