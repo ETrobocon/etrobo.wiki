@@ -6,7 +6,6 @@
   -  [Ubuntuターミナルの起動とディレクトリ構造](#ubuntuターミナルの起動とディレクトリ構造)
 1. [Visual Studio Codeのインストール](sim_win_xinst_vscode)
 1. [Visual Studio CodeでWSLを利用する](sim_win_wsl_vscode)
-1. [etroboパッケージ（EV3RT/HRP3・Athrill/ASP3開発環境）のインストール](sim_win_xinst_etrobopkg)
 
 ## Linux用Windowsサブシステム（WSL）のインストール
 　etrobo環境を動作させるためには、Windowsの「Linux用 Windows サブシステム」（20H2※）という機能を有効にする必要があります。  

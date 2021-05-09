@@ -3,7 +3,7 @@
 既にインストールされている場合は不要です。
 インストールされていない方は、[こちら](https://code.visualstudio.com/)の`Download for Windows`ボタンを押してダウンロードし、起動したインストーラの指示に従ってください。
 
-- ショートカット＞  
+- インストールが完了している場合＞  
 [[Visual Studio CodeでWSLを利用する|sim_win_wsl_vscode]]の手順に従ってください。
 
 
