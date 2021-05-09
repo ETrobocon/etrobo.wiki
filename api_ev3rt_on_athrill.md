@@ -1,7 +1,7 @@
 # ETロボコンシミュレータにおけるEV3RTのAPI対応
 
 ## Summary
-2021/4/1 時点でのETロボコンシミュレータにおけるEV3RTのAPIサポートは以下のようになっています。
+2021/4/1 時点でのETロボコンシミュレータにおけるEV3RTのAPIサポートは以下のようになっています。  
 mrubyのAPI対応状況は[こちら](https://github.com/mruby-Forum/mruby-ev3rt/tree/master/doc)をご確認ください。（この先、軽量mrubyフォーラム管理ドキュメントになります。）
 
 
