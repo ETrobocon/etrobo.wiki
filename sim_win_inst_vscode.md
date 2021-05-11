@@ -1,4 +1,4 @@
-# Visual Studio CodeのインストールとWSLを利用するための準備
+# Visual Studio Codeのインストール
 
 既にインストールされている場合は不要です。
 インストールされていない方は、[こちら](https://code.visualstudio.com/)の`Download for Windows`ボタンを押してダウンロードし、起動したインストーラの指示に従ってください。
