@@ -32,23 +32,12 @@ Mirosoftアカウントによるログインを行っており、%USERPROFILE%\D
 
 ＞VSCodeを開いた状態で、Code > Preferences > Setting へ移動します。
 
-<img src="images/install_error/VScode_settings1.png" width="700">
-
-注：画面はWindows版VSCodeです。
-
 出現した検索窓に以下フレーズをそのままコピペすると、チェックボックスが現れると思います。  
 
-
-<img src="images/install_error/VScode_settings2.png" width="700">　
-注：画面はWindows版VSCodeです。
 
 `terminal.integrated.inheritEnv`
 
 表示されたチェックボックスのチェックを外し、VSCodeを終了してください。  
-<img src="images/install_error/VScode_settings3.png">
-注：画面はWindows版VSCodeです。
-
-
 その後ターミナルから./startetroboを実行してください。
 
 ＞他の用途にVSCodeを使用していない（ETロボコン開発用）場合は、`~/.config/Code/User/settings.json` を削除することでも解消する可能性があります。※様々な設定が消えることになります。慎重に検討してください。
