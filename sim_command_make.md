@@ -1,13 +1,16 @@
 # makeコマンドの説明
 
 ## 書式
-### *make [skiphrp3] [sample] [import] [left|right] [manual] [noset|unprefd] [app=＜projName＞] [sim|start] [up]*
+### *make [skiphrp3] [strip] [sample] [import] [left|right] [manual] [noset] [app=＜projName＞] [sim] [start|up]*
 
 ## 説明
 ETロボコンシミュレータで実行するプログラムを操作するためのコマンド。
 
 ### [skiphrp3]
 - シミュレータ向けのコンパイルのみを実施します。（実機用のHRP3向けビルドをスキップ）  
+
+### [strip]
+- ビルド後にデバッグシンボルを削除します。
 
 ### [sample]
 - sample_c4プログラムをコンパイルして、ETロボコンシミュレータ上で実行します。
@@ -25,16 +28,19 @@ ETロボコンシミュレータで実行するプログラムを操作するた
 - 計測モードを使わず、手動で動作します。（以前の動作と同じ）
 - 例） `make manual app=sample01 sim up`
 
+### [noset]
+- ETロボコンシミュレータ起動時に、`simdist/プロジェクト名`フォルダに格納されている`settings.json`による初期設定を行いません。
+
 ### [app=＜projName＞]
 ビルドするプロジェクトを指定します。
 省略した場合、現在選択されているプロジェクトを対象とします。
 
-### [sim|start]
-- **sim**　・・・　ETロボコンシミュレータ向けにビルドを実行します。
-- **start**　・・・　ビルド済みプログラムでAthrillアプリを実行します。
+### [sim]
+- ETロボコンシミュレータ向けにビルドします。
 
-### [up]
-- ETロボコンシミュレータを起動し、アプリを実行します。
+### [start|up]
+- **start**　・・・　ビルドしたAthrillアプリを単体で実行します。
+- **up**　・・・　ETロボコンシミュレータを起動し、ビルドしたAthrillアプリを実行します。
 
 ## ETロボコンシミュレータでRコースを走行する場合 (Ver.3.0以降)
 `make right app=xxx sim up` のようにright オプションを指定してシミュレータを起動すると、走行体がRコースに生成されます。
