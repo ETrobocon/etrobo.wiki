@@ -3,7 +3,7 @@
 下記の手順に従って下さい。   
 注：このページのスクリーンショットはWindows10 Home 20H2で取得しています。バージョンにより多少違いがあるかもしれませんが、適宜読み替えてください。
 1. [WSL（Linux用 Windowsサブシステム）+ Ubuntu のインストール](#linux用windowsサブシステム（WSL）のインストール)
-  -  [Ubuntuターミナルの起動とディレクトリ構造](#ubuntuターミナルの起動とディレクトリ構造)
+   - [Ubuntuターミナルの起動とディレクトリ構造](#ubuntuターミナルの起動とディレクトリ構造)
 1. [Visual Studio Codeのインストール](sim_win_inst_vscode)
 1. [Visual Studio CodeでWSLを利用する](sim_win_wsl_vscode)
 
