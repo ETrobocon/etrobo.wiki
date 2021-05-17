@@ -8,7 +8,7 @@ etrobo環境のインストール時に遭遇したトラブル事例を記載�
     - [etroboパッケージのインストールが継続出来なくなってしまった。](#etroboパッケージのインストールが継続出来なくなってしまった。)
     - [sample_c4（サンプルプログラム）の実行に失敗する。](#sample_c4（サンプルプログラム）の実行に失敗する。)
 - [Linux編](#Linux)
-    - [Visual Studio Code にetrobo環境の設定が反映されません。](#Visual Studio Code にetrobo環境の設定が反映されません。)
+    - [VisualStudioCodeにetrobo環境の設定が反映されません。](#VisualStudioCodeにetrobo環境の設定が反映されません。)
 
 
 
@@ -59,7 +59,7 @@ ____
 ____
 
 ## Linux
-### Visual Studio Code にetrobo環境の設定が反映されません。
+### VisualStudioCodeにetrobo環境の設定が反映されません。
 既にVSCode使用中で、etrobo環境を新たにインストールした場合うまく環境変数が反映されずに
 コマンドが実行出来ないことがあります。設定を見直すことで改善するかもしれません。
 
