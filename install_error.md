@@ -2,6 +2,18 @@
 etrobo環境のインストール時に遭遇したトラブル事例を記載していきます。  
 （他にも事例があればぜひお知らせください。インストール時の参考になれば幸いです。）
 
+- [Windows 10編](#Windows)
+    - [etroboパッケージのインストールが失敗する。](#etroboパッケージのインストールが失敗する。)
+- [macOS編](#macOS)
+    - [etroboパッケージのインストールが継続出来なくなってしまった。](#etroboパッケージのインストールが継続出来なくなってしまった。)
+    - [sample_c4（サンプルプログラム）の実行に失敗する。](#sample_c4（サンプルプログラム）の実行に失敗する。)
+- [Linux編](#Linux)
+    - [Visual Studio Code にetrobo環境の設定が反映されません。](#Visual Studio Code にetrobo環境の設定が反映されません。)
+
+
+
+
+
 ## Windows
 ### etroboパッケージのインストールが失敗する。
 
@@ -13,7 +25,7 @@ Mirosoftアカウントによるログインを行っており、%USERPROFILE%\D
 以下[ETロボパッケージのインストール](https://github.com/ETrobocon/etrobo/wiki/etrobo_pkg_install_win)より抜粋。
 >※デスクトップの場所がWindows標準設定とは別の場所に設定されている場合、上記コマンドはエラーになります。   この時は、'%USERPROFILE%\Desktop' の部分をお使いのPCでのデスクトップの場所に書き換えてください。例えばデスクトップに何かファイルを作成し、右クリックから「プロパティ」でデスクトップの実際の場所を確認できます。
 
-
+____
 
 ## macOS
 ### etroboパッケージのインストールが継続出来なくなってしまった。
@@ -24,6 +36,27 @@ Mirosoftアカウントによるログインを行っており、%USERPROFILE%\D
     # ---- this section was added by jtBeerHall ----
     export BEERHALL="/Users/(UserName)/BeerHall"
     # ----------------------------- jtBeerHall end -
+
+### sample_c4（サンプルプログラム）の実行に失敗する。
+- インストール済みの環境（Homebrew、BeerHall）が古い場合など、etrobo環境の想定と異なっている場合、`make sample`コマンドが正常に実行できないことがあります。
+以下の操作を実施し、環境の更新を試してください。
+
+  - etrobo環境を起動し、 `update` する。
+  - etrobo環境を閉じる
+  - ターミナルを開く
+  - `./startetrobo_mac.command update BeerHall` を実行する
+  - ターミナルを閉じ、etrobo環境を起動する
+  - `update`する
+  - etrobo環境を閉じる
+
+
+- 上記手順を実行済み、または `bash: update: コマンドが見つかりません`という様なエラーが出ている場合は、etrobo環境の設定情報がVisual Studio Codeに反映出来ていない可能性があります。以下を確認してください。
+
+  - デスクトップ上の `Start ETrobo.command` をダブルクリックして起動していますか？
+  - 他の作業で既にVisual Studio Codeを実行していませんか？
+
+  いずれか該当する項目があれば、起動中のVisual Studio Codeを`command+Q`で終了させてからデスクトップ上のStart ETrobo.commandを実行(ダブルクリック)してください。
+____
 
 ## Linux
 ### Visual Studio Code にetrobo環境の設定が反映されません。
@@ -41,3 +74,5 @@ Mirosoftアカウントによるログインを行っており、%USERPROFILE%\D
 その後ターミナルから./startetroboを実行してください。
 
 ＞他の用途にVSCodeを使用していない（ETロボコン開発用）場合は、`~/.config/Code/User/settings.json` を削除することでも解消する可能性があります。※様々な設定が消えることになります。慎重に検討してください。
+
+____
