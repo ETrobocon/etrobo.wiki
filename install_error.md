@@ -2,12 +2,12 @@
 etrobo環境のインストール時に遭遇したトラブル事例を記載していきます。  
 （他にも事例があればぜひお知らせください。インストール時の参考になれば幸いです。）
 
-- [Windows 10編](#Windows)
+- [Windows 10編](#windows)
     - [etroboパッケージのインストールが失敗する。](#etroboパッケージのインストールが失敗する。)
-- [macOS編](#macOS)
+- [macOS編](#macos)
     - [etroboパッケージのインストールが継続出来なくなってしまった。](#etroboパッケージのインストールが継続出来なくなってしまった。)
     - [sample_c4（サンプルプログラム）の実行に失敗する。](#sample_c4（サンプルプログラム）の実行に失敗する。)
-- [Linux編](#Linux)
+- [Linux編](#linux)
     - [VisualStudioCodeにetrobo環境の設定が反映されません。](#VisualStudioCodeにetrobo環境の設定が反映されません。)
 
 
@@ -15,7 +15,7 @@ etrobo環境のインストール時に遭遇したトラブル事例を記載�
 
 
 ## Windows
-### etroboパッケージのインストールが失敗する。
+### <a id="etroboパッケージのインストールが失敗する。"></a>etroboパッケージのインストールが失敗する。
 
 Mirosoftアカウントによるログインを行っており、%USERPROFILE%\Desktopが存在しない、%USERPROFILE%\OneDriveのように、OneDrive上に保存する設定となっている可能性があります。この場合、用意されているインストーラの修正が必要となります。
 
@@ -28,7 +28,7 @@ Mirosoftアカウントによるログインを行っており、%USERPROFILE%\D
 ____
 
 ## macOS
-### etroboパッケージのインストールが継続出来なくなってしまった。
+### <a id="etroboパッケージのインストールが継続出来なくなってしまった。"></a>etroboパッケージのインストールが継続出来なくなってしまった。
 インストーラの処理が何らかの要因で中断してしまった場合などに、結果としてインストーラが処理を継続できなくなってしまうことがあります。BeerHallの環境変数をクリアすることでBeerHallの設定から再開出来るかもしれません。
 
 ＞.bash_Profileを開き、BeerHallの環境変数を空白(`BEERHALL=""` )に書き換えます。
@@ -37,7 +37,7 @@ ____
     export BEERHALL="/Users/(UserName)/BeerHall"
     # ----------------------------- jtBeerHall end -
 
-### sample_c4（サンプルプログラム）の実行に失敗する。
+###  <a id="sample_c4（サンプルプログラム）の実行に失敗する。"></a>sample_c4（サンプルプログラム）の実行に失敗する。
 - インストール済みの環境（Homebrew、BeerHall）が古い場合など、etrobo環境の想定と異なっている場合、`make sample`コマンドが正常に実行できないことがあります。
 以下の操作を実施し、環境の更新を試してください。
 
@@ -59,7 +59,7 @@ ____
 ____
 
 ## Linux
-### VisualStudioCodeにetrobo環境の設定が反映されません。
+### <a id="VisualStudioCodeにetrobo環境の設定が反映されません。"></a>VisualStudioCodeにetrobo環境の設定が反映されません。
 既にVSCode使用中で、etrobo環境を新たにインストールした場合うまく環境変数が反映されずに
 コマンドが実行出来ないことがあります。設定を見直すことで改善するかもしれません。
 
