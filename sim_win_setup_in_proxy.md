@@ -1,8 +1,8 @@
-# Proxy環境下でのセットアップ　（Windows版)  Ver.2020.08.21
+# Proxy環境下でのセットアップ　（Windows版)  (2021.05.22)
 Windows(WSL) は Start ETrobo.cmd 内で wsl コマンドを直接起動しているため、  
 プロキシ用環境変数が反映されません。そのため wget, git は個別にプロキシの設定が必要です。
 
-## 1.Ubuntu(WSL) の apt, git, wget コマンド及び ~/.profile ファイルにProxy 用の設定を行う。
+## 1.Ubuntu(WSL) の apt, git, wget, gem コマンド及び ~/.profile ファイルにProxy 用の設定を行う。
 ### [apt]
 /etc/apt/apt.conf に以下を記述する。
 ```
@@ -21,13 +21,32 @@ $git config --global https.proxy http://proxy_server:port
 http_proxy=http://proxy_server:port/
 https_proxy=http://proxy_server:port/
 ```
+
+### [gem] (shellのインストール)
+以下のコマンドを実行する。
+```
+$gem install shell -p  http://proxy_server:port
+```
+参考：まくまくRubyノート＞[プロキシ経由でgemコマンドを利用する](https://maku77.github.io/ruby/gem/gem-with-proxy.html)
+
 ### [~/.profile]
 ~/.profile に以下を記述する。
 ```
 HTTP_PROXY=http://proxy_server:port/
 HTTPS_PROXY=http://proxy_server:port/
 ```
+
 `proxy_server`, `port` は組織で指定されたものを記述する。  
+
+#### 環境変数`http_proxy`にプロキシ設定が済んでいる場合、コマンド実行時は指定不要。
+`gem`コマンド例
+```
+$gem install shell
+$sudo -E gem install shell
+```
+特権ユーザーでコマンドを実行する場合は、`-E`オプションを忘れずに。
+
+
 
 ## 2.Start ETrobo.cmd を起動する。
 Start ETrobo.cmdについては、[こちら](https://github.com/ETrobocon/etrobo/wiki/etrobo_pkg_install_win)をご覧ください。  
