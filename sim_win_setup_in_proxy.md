@@ -53,7 +53,7 @@ Start ETrobo.cmdについては、[こちら](https://github.com/ETrobocon/etrob
 
 - __注1.__ WSLのホームに空の startetrobo ファイルがある場合は，消してからStart ETrobo.cmd を再度実行します。  
 - __注2.__ セットアップの途中で etrobocon.cybozu.com のユーザ名，パスワードの入力を求められたら Enter だけで進めてください。  
-(ETロボコンシミュレータ2020 Ver.0.992がインストールされます。)  
+(ETロボコンシミュレータ2021 Ver.4.47-publicがインストールされます。)  
 
 `Install etrobo Environment: finish` と表示され、VSCodeが起動したら、シミュレータのアップデートを実行する。  
 ( セットアップ完了後 VScode内では環境変数が有効になるので cli-kintone が使用可能になります。)
