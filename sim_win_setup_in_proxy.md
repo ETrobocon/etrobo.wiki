@@ -32,9 +32,10 @@ $gem install shell -p  http://proxy_server:port
 ### [~/.profile]
 ~/.profile に以下を記述する。
 ```
-HTTP_PROXY=http://proxy_server:port/
-HTTPS_PROXY=http://proxy_server:port/
+export HTTP_PROXY=http://proxy_server:port/
+export HTTPS_PROXY=http://proxy_server:port/
 ```
+定義した環境変数を子プロセスに継承させ、参照出来るようにするためには、`export`が必要です。
 
 `proxy_server`, `port` は組織で指定されたものを記述する。  
 
@@ -42,9 +43,11 @@ HTTPS_PROXY=http://proxy_server:port/
 `gem`コマンド例
 ```
 $gem install shell
+```
+または、特権ユーザーで実行。（`-E`オプションを忘れずに。）
+```
 $sudo -E gem install shell
 ```
-特権ユーザーでコマンドを実行する場合は、`-E`オプションを忘れずに。
 
 
 
