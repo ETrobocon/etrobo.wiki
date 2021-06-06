@@ -63,3 +63,5 @@ cd "$ETROBO_HRP3_SDK"
 mv -f workspace workspace_backup # 既存のworkspaceはここにバックアップしてあります
 mkdir workspace
 ```
+
+- VSCodeの「ソース管理」の使用方法については、VSCodeのドキュメントをご覧ください。
