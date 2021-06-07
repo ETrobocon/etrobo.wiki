@@ -3,7 +3,7 @@
 - GitHubのサイトから、プライベートリポジトリを新規作成します。この際、 `Add .gitignore` にチェックし、 `.gitignore template: C++` を選択しておいてください。
     - この説明は、以下のような設定で作成されたものとして説明します：
         - ユーザ名: `UserName`
-        - リポジトリ名: `etrobo-workspace`
+        - リポジトリ名: `etrobo_workspace`
         - デフォルトブランチ名: `main`
 
 - etorobo環境を起動します。またgitの初期設定が行われていなければ、以下のコマンドを実行してください。
