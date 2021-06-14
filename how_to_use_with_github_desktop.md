@@ -1,4 +1,4 @@
-# GitHub Desktopでetrobo環境のworkspaceを管理する
+# GitHub Desktop(Windows)でetrobo環境のworkspaceを管理する
 
 guiでgithubとの連携が可能な Windows Application である GitHub Desktopで WSL上のプロジェクトを管理する方法です。
 
