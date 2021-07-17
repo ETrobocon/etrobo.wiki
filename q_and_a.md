@@ -24,7 +24,7 @@ Ubuntu 20.04以降が対象となります。(18.04には対応しません。�
 1. `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10`
 1. `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 9`
 1. `sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10`
-1. `sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-9`
+1. `sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-9 9`
 1. `./startetrobo shell` ※エラーが表示されても無視してください。
 1. `build_athrill.sh official`
 1. `exit`
