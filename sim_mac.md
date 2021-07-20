@@ -18,7 +18,7 @@ BeerHall上では、`/usr/local`にも`/usr/opt`にもパスを通さず、ま�
 
 VSCodeを起動した後、 `Shift` + `Command` + `P` キーでコマンドパレットが開くので、そこに `>install code` （>は最初から入ってる）ぐらい入力すると、 `シェル コマンド: PATH 内に 'code' コマンドをインストールします` が出てくるので、それを選択してください。
 
-インストール直後は英語環境で起動しますので、`Ctrl`+`Shift`+`X`キーで「拡張機能」を開き、一番上の検索窓へ`Japanese`ぐらい入力すると、`Japanese Language Pack for Visual Studio Code`と表示されているっぽいものが一番上に表示されますので、その`Install`ボタンを押します。
+インストール直後は英語環境で起動しますので、`Shift`+`Command`+`X`キーで「拡張機能」を開き、一番上の検索窓へ`Japanese`ぐらい入力すると、`Japanese Language Pack for Visual Studio Code`と表示されているっぽいものが一番上に表示されますので、その`Install`ボタンを押します。
 
 その他、`C/C++`など、お好みで必要な拡張機能をインストールしましょう。
 このドキュメントの作成には、`Github Markdown Preview`と`Paste Image`を使用しています。GitHubのプライベートリポジトリでプロジェクト開発をする際に便利です。
