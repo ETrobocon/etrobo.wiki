@@ -24,6 +24,7 @@
 
 ## よくある質問
 - [[Q&A|q_and_a]]
+- [[インストール時のトラブルシューティング|install_error]]
 
 ## シミュレータと実機との差異による実装上の注意
 - [[ETロボコンシミュレータにおけるEV3RTのAPI対応|api_ev3rt_on_athrill]]
@@ -45,3 +46,8 @@
 -
    #### etrobo環境の使い方
    - [[難所練習方法について|sim_tips_practice]]
+
+-
+   #### GitHubとの連携
+   - [[etrobo環境のworkspaceを、GitHubのプライベートリポジトリでソース管理するには|how_to_use_with_github]]
+   - [[GitHub Desktop(Windows)でetrobo環境のworkspaceを管理する|how_to_use_with_github_desktop]]
