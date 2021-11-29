@@ -46,6 +46,7 @@
 -
    #### etrobo環境の使い方
    - [[難所練習方法について|sim_tips_practice]]
+   - [[実機向けビルドと転送方法について|how_to_use_with_mindstorms_ev3]]
 
 -
    #### GitHubとの連携
