@@ -5,7 +5,7 @@
 
 ## etroboパッケージ
 > ### インストール前の動作環境構築手順
-- [[Windows 10|sim_win]]
+- [[Windows 10/11|sim_win]]
     - [[Remote - WSL|sim_win_wsl_vscode]]
     - [[Proxy環境下でのセットアップ|sim_win_setup_in_proxy]]
 - [[macOS|sim_mac]]
@@ -15,7 +15,7 @@
 - ChromeOS/ChromiumOS
 
 > ### インストール手順
-- [[Windows 10|etrobo_pkg_install_win]]
+- [[Windows 10/11|etrobo_pkg_install_win]]
 - [[macOS|etrobo_pkg_install_mac]]
 - [[Linux|etrobo_pkg_install_linux]]
 
