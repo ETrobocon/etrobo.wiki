@@ -16,7 +16,7 @@ $desktop=[Environment]::GetFolderPath('Desktop'); cd "$desktop"; Write-Output 'w
 所要時間は10分程度です。(※ご利用の通信環境に左右されます。)
 
 
->※カスペルスキー等、アンチウイルスソフトによっては上記コマンドの実行に失敗します。この場合、Ubuntuターミナルから `rm startetrobo` を実行し、アンチウイルスソフトを一時的に無効にしてから実行してください。
+>※カスペルスキー等、アンチウイルスソフトによっては上記コマンドの実行に失敗します。この場合、アンチウイルスソフトを一時的に無効にしてから実行してください。
 
 インストール中、`[sudo] password ～ :`と入力を求めれますが、そこにはUbuntuのログインパスワードを入力してください。
 cybozuの`UserName`と`Password`を求められた際には、ETロボコン参加者の方は参加者専用ページのユーザ名とパスワードを、参加者以外の方は両方空エンターで入力してください。
@@ -25,17 +25,6 @@ cybozuの`UserName`と`Password`を求められた際には、ETロボコン参�
 
 インストール後は、同じく`Start ETrobo.cmd`をダブルクリックすることによってetrobo環境を起動できます。
 
->**非推奨：WSLの動作に不具合がある場合**
->
->上記はWSL上のホームディレクトリにインストーラーが作成されます。ただし、一部のWSL環境では、WSLからWindows実行ファイルを起動できないトラブルが報告されています。
-その症状が出た方は以下のコマンドを採用してください。
->
->```
->cd /d "%USERPROFILE%\Desktop" & echo cd %userprofile%^&wsl if [ ! -f ./startetrobo ]; then wget https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ./startetrobo; fi; ./startetrobo > "Start ETrobo.cmd"
->```
->ただし、この環境では以下のような制約があります：
->- Athrill仮想Bluetoothを利用できません
->- 今後実装されるシミュレータのコントロールやサーバへの接続など、ネットワークを用いた機能は利用できません
 
 #### 詳細な手順（図入り）
 上記で記載した手順を図入りで記載します。
