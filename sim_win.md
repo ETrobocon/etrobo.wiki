@@ -2,7 +2,7 @@
 
 **※注意※　このページに記載の手順は古いやり方です。**
 
-Windows 10 バージョン 2004以降、およびWindows 11をお使いの方は、「Windows PowerShell (管理者)」または「Windowsターミナル(管理者)」から `wsl --install` コマンドを用いてWSL+Ubuntuをインストールしてください。
+Windows 10 バージョン 2004以降、およびWindows 11をお使いの方は、「Windows PowerShell (管理者)」または「Windowsターミナル(管理者)」から `wsl --install` コマンドを用いてWSL+Ubuntuをインストールしてください。公式マニュアルは[こちら](https://docs.microsoft.com/ja-jp/windows/wsl/install)です。
 
 特にWindows 11では、以下の方法でインストールすると、動かないばかりか `WSL` コマンド自体が動かなくなる不具合が生じます。もしもこうなってしまった場合は、「Linux用Windowsサブシステム」を手動でアンインストールしてください。
 
