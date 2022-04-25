@@ -21,8 +21,7 @@ etrobo環境を用いて、実機向けのビルドと転送を行うことが�
 ```
 下記コマンドにて、SDカードにuImageをコピーします。  
 ```
-~/etrobo/scripts/mount.sh
-cp ~/etrobo/ev3rt-1.0-release/sdcard/uImage /mnt/ev3/
+ev3 install
 ```
 
 ④ コピーが完了したら、必ず、PC上で「外部記憶装置を取り出す」処理をしてから、USBケーブルを抜きます。
