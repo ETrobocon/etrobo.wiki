@@ -26,13 +26,10 @@ cybozuの`UserName`と`Password`を求められた際には、ETロボコン参�
 インストール後は、同じく`Start ETrobo.cmd`をダブルクリックすることによってetrobo環境を起動できます。
 
 
-#### 詳細な手順（図入り）
+#### 詳細な手順（図入り）※※2021版です。※※
 上記で記載した手順を図入りで記載します。
 
-#### 1. 下記のコマンドをコピー（マウスで全選択（またはトリプル左クリック）してから右クリックメニューでコピー（またはCtrl-C））します。
-```
-cd /d "%USERPROFILE%\Desktop" & echo wsl if [ ! -f ~/startetrobo ]; then wget https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo > "Start ETrobo.cmd"
-```
+#### 1. コマンドをコピー（マウスで全選択（またはトリプル左クリック）してから右クリックメニューでコピー（またはCtrl-C））します。
 <img src="images/sim_win/etrobo_env_inst01.png" width="700">
 
 #### 2. `Windows`+`R`キーに続いて`cmd`と入力するなどしてコマンドプロンプトを起動します。
