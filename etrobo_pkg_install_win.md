@@ -26,31 +26,31 @@ cybozuの`UserName`と`Password`を求められた際には、ETロボコン参�
 インストール後は、同じく`Start ETrobo.cmd`をダブルクリックすることによってetrobo環境を起動できます。
 
 
-#### 詳細な手順（図入り）※※2021版です。※※
+#### イメージ図有りの手順
 上記で記載した手順を図入りで記載します。
 
 #### 1. コマンドをコピー（マウスで全選択（またはトリプル左クリック）してから右クリックメニューでコピー（またはCtrl-C））します。
 <img src="images/sim_win/etrobo_env_inst01.png" width="700">
 
-#### 2. `Windows`+`R`キーに続いて`cmd`と入力するなどしてコマンドプロンプトを起動します。
-<img src="images/sim_win/etrobo_env_inst02.png" width="800">
+#### 2. `Windows`+`R`キーに続いて`powershell`と入力するなどしてWindows PowerShellを起動します。
+<img src="images/sim_win/etrobo_env_inst02.png" width="600">
 
-#### 3. 1.でコピーしたコマンドをコマンドプロンプトに貼り付け（「メニューバーで右クリック⇒編集⇒貼り付け」、またはCtrl-V）ます。
-<img src="images/sim_win/etrobo_env_inst03.png" width="800">
+#### 3. 1.でコピーしたコマンドをWindows PowerShellに貼り付け（「メニューバーで右クリック⇒編集⇒貼り付け」、またはCtrl-V）ます。
+<img src="images/sim_win/etrobo_env_inst03.png" width="600">
 
-#### 4. Enterキーを押下して、コマンドを実行すると、デスクトップに`Start Etrobo.cmd`が出来ます。`Start Etrobo.cmd`が出来たらコマンドプロンプトは閉じて（exitと入力してEnterキーを押すか、コマンドプロンプト右上の×ボタンを押す）ください。
-<img src="images/sim_win/etrobo_env_inst04.png" width="800">
+#### 4. Enterキーを押下して、コマンドを実行すると、デスクトップに`Start Etrobo.cmd`が出来ます。`Start Etrobo.cmd`が出来たらWindows PowerShellは閉じて（exitと入力してEnterキーを押すか、Windows PowerShell右上の×ボタンを押す）ください。
+<img src="images/sim_win/etrobo_env_inst04.png" width="600">
 
 #### 5. デスクトップ上の`Start Etrobo.cmd`をダブルクリックして起動します。
-<img src="images/sim_win/etrobo_env_inst05.png" width="800">
+<img src="images/sim_win/etrobo_env_inst05.png" width="600">
 
 #### 6. `[sudo] password ～ :` にUbuntuのインストール時に設定したパスワードを入力し、しばらく待ちます。
-<img src="images/sim_win/etrobo_env_inst06.png" width="700">
+<img src="images/sim_win/etrobo_env_inst06.png" width="600">
 
 #### 7. ETロボコンシミュレータをインストールする際、UserName,Passwordが聞かれますので、参加者の方はチームに配布された情報を入力してください。
-<img src="images/sim_win/etrobo_env_inst07.png" width="700">
+<img src="images/sim_win/etrobo_env_inst07.png" width="600">
 
 #### 8. 後で更新する場合や、お試しの場合は空のまま、Enterキーを押下して処理を継続してください。
-<img src="images/sim_win/etrobo_env_inst08.png" width="700">
+<img src="images/sim_win/etrobo_env_inst08.png" width="600">
 
 #### 9. しばらく待つと`Install etrobo Environment: finish` と表示され、VSCodeが起動します。
