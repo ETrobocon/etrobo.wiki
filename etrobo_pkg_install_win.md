@@ -9,7 +9,7 @@
 `Windows`+`R`キーに続いて`powershell`と入力するなどしてWindows PowerShellを開き、以下のコマンドをコピー＆ペーストして実行してください。
 
 ```
-$desktop=[Environment]::GetFolderPath('Desktop'); cd "$desktop"; Write-Output 'wsl bash -c "if [ ! -f ~/startetrobo ] || [ $(wc -c ~/startetrobo 2>&1 | sed -E "s/^([0-9]*).*$/\1/") -eq 0 ]; then wget https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo"' | Out-File "Start ETrobo.cmd" -Encoding ascii
+$desktop=[Environment]::GetFolderPath('Desktop'); cd "$desktop"; Write-Output 'wsl bash -c "if [ ! -f ~/startetrobo ] || [ $(wc -c ~/startetrobo 2>&1 | sed -E "s/^([0-9]*).*$/\1/") -eq 0 ]; then wget --no-check-certificate https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo"' | Out-File "Start ETrobo.cmd" -Encoding ascii
 ```
 
 デスクトップに`Start ETrobo.cmd`が作成されるので、それをダブルクリックすると、インストールを開始します。
