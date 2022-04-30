@@ -4,9 +4,9 @@
 ### *make [skiphrp3] [strip] [sample] [import] [left|right] [manual] [noset] [app=＜projName＞] [sim] [start|up]*
 
 ## 説明
-ETロボコンシミュレータで実行するプログラムを操作するためのコマンド。
+ETロボコンシミュレータ／HackEV（EV3実機）で実行するプログラムを操作するためのコマンド。
 
-### [skiphrp3]
+### [skiphrp3] 
 - シミュレータ向けのコンパイルのみを実施します。（実機用のHRP3向けビルドをスキップ）  
 
 ### [strip]
@@ -40,7 +40,8 @@ ETロボコンシミュレータで実行するプログラムを操作するた
 
 ### [start|up]
 - **start**　・・・　ビルドしたAthrillアプリを単体で実行します。
-- **up**　・・・　ETロボコンシミュレータを起動し、ビルドしたAthrillアプリを実行します。
+- **up**　・・・　`sim`オプションと併せて指定すると、ETロボコンシミュレータを起動し、ビルドしたAthrillアプリを実行します。`up`のみを指定した場合は、USB接続されたHackEV（実機EV3）にアプリが転送されます。詳しくは[こちら](how_to_use_with_mindstorms_ev3)（※ビルドに成功し、既定の環境の場合）
+
 
 ## ETロボコンシミュレータでRコースを走行する場合 (Ver.3.0以降)
 `make right app=xxx sim up` のようにright オプションを指定してシミュレータを起動すると、走行体がRコースに生成されます。
