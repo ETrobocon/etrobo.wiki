@@ -71,5 +71,5 @@ Linuxの場合、OS再起動が必要かもしれません。
 ### `ASSERTION FAILED:../src/device/peripheral/vdev/vdev_udp.c:device_init_vdev_udp:106:err == STD_E_OK`というエラーメッセージが出てアプリが起動しません
 
 - まず、`sim stop apps`、続いて`asp deep stop`を実行します。その後にアプリが起動するか試してください。
-- 起動しない場合、PCを再起動して試してください。
+- 起動しない場合、または上記コマンドが反応しない場合は、VSCodeを閉じ、Windows PowerShell（またはWindowsターミナル）から `wsl --shutdown` してからetrobo環境を起動しなおしてください。
 - それでも起動しない場合は、まず`make sample`が動作するか試してみてください。動作しない場合はetrobo環境のインストールに失敗しています。
