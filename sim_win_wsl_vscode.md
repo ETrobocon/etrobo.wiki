@@ -1,6 +1,7 @@
-※このページは旧バージョンのVSCodeに基づいて説明されています。最新バージョンでの操作はVSCodeのドキュメントをご参照ください。
+※このページは旧バージョンのVSCodeに基づいて説明されています。最新バージョンでの操作はVSCodeのドキュメントをご参照ください。  
 
 # VSCodeからWSL上のフォルダを開く
+参考：[Linux 用 Windows サブシステムで Visual Studio Code の使用を開始する](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
 
 WSLのインストール後にVSCodeを起動すると、ウィンドウ右下で自動的に'Remote - WSL'のインストールを勧めてきますので、`インストール`ボタンを押します。
 
