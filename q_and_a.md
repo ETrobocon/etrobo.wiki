@@ -2,7 +2,19 @@
 
 ## etrobo環境のインストール
 
-### 昨年度環境からアップデートしたのですが、mrubyが使えません
+### 昨年度環境ではここの手順通りWSL1にUbuntuを手動インストールしたのですが、WSL2への切り替え方が判りません
+
+- 「Windows PowerShell (管理者)」を開く
+- `dism /online /enable-feature /featurename:VirtualMachinePlatform`
+- `Y`を押して再起動する
+- 「Windows PowerShell (管理者)」を開く
+- `wsl --list` → インストールされているUbuntuの名前を確認（後ろに「(既定)」が付いているもの）
+- `wsl --update`
+- `wsl --shutdown`
+- `wsl --set-default-version 2`
+- `wsl --set-version Ubuntu-20.04 2` ← `Ubuntu-20.04`の部分は上で確認したUbuntuの名前
+
+### 昨年度環境からアップデートしたのですが、動作が微妙におかしいです
 
 昨年度のetrobo環境からアップデートする場合、以下の手順でetrobo環境コア周りのアップデートが必要です：
 - etrobo環境を起動し、`update`する。FATAL ERRORが出るはず。
