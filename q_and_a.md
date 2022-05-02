@@ -28,22 +28,11 @@
 
 ### 新規インストールしたのですが、sample_c4が動作していないようです。
 
-[TigerLake（第11世代 Intel Core）](https://ark.intel.com/content/www/jp/ja/ark/products/codename/88759/products-formerly-tiger-lake.html) プロセッサを搭載したPCで実行する場合、gccコンパイラの更新が必要です：  
-Ubuntu 20.04以降が対象となります。(18.04には対応しません。）  
-ターミナルにて下記に示す順序でそれぞれのコマンドを実行してください。
+[Tiger Lake（第11世代 Intel Core）](https://ark.intel.com/content/www/jp/ja/ark/products/codename/88759/products-formerly-tiger-lake.html) プロセッサを搭載したPCで実行する場合、Ubuntu 20.04以降を使用する必要があります。20.04で動作しない場合、上記手順でetrobo環境コアをアップデートしてください。  
 
-1. `sudo apt install gcc-10 g++-10`
-1. `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-10 10`
-1. `sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 9`
-1. `sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-10 10`
-1. `sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-9 9`
-1. `./startetrobo shell` ※エラーが表示されても無視してください。
-1. `build_athrill.sh official`
-1. `exit`
-1. `./startetrobo`
+[Alder Lake（第12世代 Intel Core）](https://ark.intel.com/content/www/jp/ja/ark/products/codename/88759/products-formerly-alder-lake.html) プロセッサを搭載したPCで実行する場合、Ubuntu 22.04以降を使用する必要があります。ただし、2022/5/2現在`wsl --install`ではインストールできず、20.04をアップグレードする必要があります。ETロボコン参加者の方は本部技術委員までお問い合わせください。
 
-コマンドの実行が終了したら、etrobo環境を再起動します。
-Linuxの場合、OS再起動が必要かもしれません。
+上記以外で問題を抱えている方は、etrobo環境のインストールに失敗していますので、etrobo環境を再インストールしてください。 
 
 ## etrobo環境の利用
 
