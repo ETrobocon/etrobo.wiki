@@ -1,1 +1,1 @@
-Copyright (C) 2020-2021 ETロボコン実行委員会, Released under the MIT License.
+Copyright (C) 2020-2022 ETロボコン実行委員会, Released under the MIT License.
