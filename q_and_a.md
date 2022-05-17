@@ -28,9 +28,8 @@
 
 ### 新規インストールしたのですが、sample_c4が動作していないようです。
 
-[Tiger Lake（第11世代 Intel Core）](https://ark.intel.com/content/www/jp/ja/ark/products/codename/88759/products-formerly-tiger-lake.html) プロセッサを搭載したPCで実行する場合、Ubuntu 20.04以降を使用する必要があります。20.04で動作しない場合、上記手順でetrobo環境コアをアップデートしてください。  
-
-[Alder Lake（第12世代 Intel Core）](https://ark.intel.com/content/www/jp/ja/ark/products/codename/147470/products-formerly-alder-lake.html) プロセッサを搭載したPCで実行する場合、Ubuntu 22.04以降を使用する必要があります。ただし、2022/5/2現在`wsl --install`ではインストールできず、20.04をアップグレードする必要があります。ETロボコン参加者の方は本部技術委員までお問い合わせください。
+[Tiger Lake（第11世代 Intel Core）](https://ark.intel.com/content/www/jp/ja/ark/products/codename/88759/products-formerly-tiger-lake.html) プロセッサ、
+及び[Alder Lake（第12世代 Intel Core）](https://ark.intel.com/content/www/jp/ja/ark/products/codename/147470/products-formerly-alder-lake.html)プロセッサを搭載したPCで実行する場合、Ubuntu 20.04以降を使用する必要があります。20.04で動作しない場合、上記手順でetrobo環境コアをアップデートしてください。  
 
 上記以外で問題を抱えている方は、etrobo環境のインストールに失敗していますので、etrobo環境を再インストールしてください。 
 
