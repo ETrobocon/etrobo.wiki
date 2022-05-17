@@ -4,6 +4,9 @@
 2021/4/1 時点でのETロボコンシミュレータにおけるEV3RTのAPIサポートは以下のようになっています。  
 mrubyのAPI対応状況は[こちら](https://github.com/mruby-Forum/mruby-ev3rt/tree/master/doc)をご確認ください。（この先、軽量mrubyフォーラム管理ドキュメントになります。）
 
+- 外部リンク：TOPPERS「[EV3RT C API Reference](https://www.toppers.jp/ev3pf/EV3RT_C_API_Reference/index.html)」
+- 外部リンク：TOPPERS「[EV3RT C++ API Reference](https://www.toppers.jp/ev3pf/EV3RT_CXX_API_Reference/)」
+
 
 | 機能      | サブ機能  | 対応状況   | 備考     |
 |:--------:|:--------:|:--------:|:--------|
@@ -313,44 +316,6 @@ ETロボコンでは使用しないため、下記のAPIには**対応してい�
 |:--------:|:--------:|:--------|
 | reset  | ○        | - |
 | now  | ○        | - |
-| wait | △        | 下記、注意事項参照。 |
-| sleep  | △        | 下記、注意事項参照。 |
+| wait | △        | シミュレーション時間であることに注意してください |
+| sleep  | △        | シミュレーション時間であることに注意してください |
 
-Clockクラスのwait()およびsleep()メソッドで扱う時間の単位に差異があります。実機(EV3)の方がマイクロ秒(usec)、**シミュレータの方がミリ秒(msec)** です。
-一例を以下に示します。実機側のAPIを変更し、×1000することでシミュレータの単位時間と一致させています。
-```
-ev3rt-1.0-release/hrp3/sdk/common/library/libcpp-ev3/include/Clock.h
-  /**
-     * 自タスクスリープ
-     * @param duration スリープ時間[usec]
-     * @return -
-     */
-    inline void sleep(uint64_t duration)
-    {
-        tslp_tsk(duration * 1000 ); // 1000をかける
-    }
-```
-
-他にも、アプリケーション（チームのプログラムファイル）内で、実装を切り分けることが出来ます。
-```
-~etrobo/hrp3/sdk/workspace/sample_c4/app.c
-/**
- * シミュレータかどうかの定数を定義します
- */
-#if defined(MAKE_SIM)
-    static const int _SIM = 1;  /* シミュレータ用ビルドです */
-#elif defined(MAKE_EV3)
-    static const int _SIM = 0; /* EV3用ビルドです */
-#else
-    static const int _SIM = 0; /* 例外です。EV3用ビルドとして処理を継続します */
-#endif
-```
-定数を基に、例えばこんな風に引数を切り替えます。
-```
-/**
- * 2秒間スリープします。
- */
-    if (_SIM)   sleep(2000); /* シミュレータビルドはミリ秒 */
-    else        sleep(2000 * 1000); /* EV3ビルドはマイクロ秒 */
-```
-それぞれ利点がありますので、検討の上ご対応願います。
