@@ -2,6 +2,10 @@
 
 ## etrobo環境のインストール
 
+### `wsl --install -d Ubuntu-20.04` しようとしても、ヘルプが表示されるだけでWSLがインストールされません
+
+`dism /online /disable-feature /featurename:Microsoft-Windows-Subsystem-Linux` を実行し、再起動した後で試してみてください。
+
 ### 昨年度環境ではここの手順通りWSL1にUbuntuを手動インストールしたのですが、WSL2への切り替え方が判りません
 
 - 「Windows PowerShell (管理者)」を開く
