@@ -8,8 +8,6 @@ etrobo環境の[動作環境](https://github.com/ETrobocon/etrobo)をまずご�
 ## <a id="1.WSL+Ubuntuのインストール"></a>１. WSL + Ubuntuのインストール
 Windows 10 バージョン 2004以降、およびWindows 11をお使いの方は、「Windows PowerShell (管理者)」または「Windowsターミナル(管理者)」から `wsl --install -d Ubuntu-20.04` コマンドを用いてWSL+Ubuntuをインストールしてください。公式マニュアルは[こちら](https://docs.microsoft.com/ja-jp/windows/wsl/install)です。
 
-特にWindows 11では、以下の方法でインストールすると、動かないばかりか `WSL` コマンド自体が動かなくなる不具合が生じます。もしもこうなってしまった場合は、「Linux用Windowsサブシステム」を手動でアンインストールしてください。
-
 **※2022年度の推奨環境は、WSL2 + Ubuntu20.04LTSです。**  
 [[参考：2021年度までのWSLのインストールと準備手順 |sim_win_old]]
 
