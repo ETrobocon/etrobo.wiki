@@ -4,11 +4,11 @@
 
 ### `wsl --install -d Ubuntu-20.04` しようとしても、ヘルプが表示されるだけでWSLがインストールされません
 
-`dism /online /disable-feature /featurename:Microsoft-Windows-Subsystem-Linux` を実行し、再起動した後で試してみてください。
+「Windows PowerShell (管理者)」または「Windowsターミナル (管理者)」から、`dism /online /disable-feature /featurename:Microsoft-Windows-Subsystem-Linux` を実行し、再起動した後で試してみてください。
 
 ### 昨年度環境ではここの手順通りWSL1にUbuntuを手動インストールしたのですが、WSL2への切り替え方が判りません
 
-- 「Windows PowerShell (管理者)」を開く
+- 「Windows PowerShell (管理者)」または「Windowsターミナル (管理者)」を開く
 - `dism /online /enable-feature /featurename:VirtualMachinePlatform`
 - `Y`を押して再起動する
 - 「Windows PowerShell (管理者)」を開く
@@ -23,7 +23,7 @@
 昨年度のetrobo環境からアップデートする場合、以下の手順でetrobo環境コア周りのアップデートが必要です：
 - etrobo環境を起動し、`update`する。FATAL ERRORが出るはず。
 - etrobo環境を閉じる
-- Ubuntuターミナル(Win)・ターミナル(Mac)・端末(Linux/ChromeOS)を開く
+- 「Windows PowerShell」または「Windowsターミナル」から `ubuntu` (Win)・ターミナル(Mac)・端末(Linux/ChromeOS)を開く
 - Win/Linuxの場合、`./startetrobo update`を実行する。Macの場合、`./startetrobo_mac.command update BeerHall`を実行する
 - ターミナル/端末を閉じ、etrobo環境を起動する
 - `update`する
