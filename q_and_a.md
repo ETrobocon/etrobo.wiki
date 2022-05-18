@@ -68,9 +68,21 @@ Macの場合、セッションの復元によってzshで起動する場合が�
 参考：[WSL 1 と WSL 2 の比較](https://docs.microsoft.com/ja-jp/windows/wsl/compare-versions)
 
 対処方法として  
-セキュリティソフト（例えばWindows Defender ファイアウォール等）にシミュレータアプリ（etrobosim.exe）のネットワーク通信を許可するように設定します。  
+「Windows Defender ファイアウォール」にシミュレータアプリ（etrobosim.exe）のネットワーク通信を許可するように設定します。  
 <img src="images/q_and_a/WindowsDefenderFW.png" width="500">
-パブリックネットワークのチェックを忘れずにつけてください。
+
+`～ネットワーク上での通信を許可する` 欄の全てを忘れずにチェックしてください。
+
+このチェックを忘れていた場合、`[Windows]`+`[S]`キーから`ファイアウォールとネットワーク保護`を開き、その`ファイアウォールによるアプリケーションの許可`から、「etrobosim.exe」に関する項目の全てにチェックを入れてください。
+
+これでも動作しない場合は、ご使用のセキュリティソフトでもファイアウォールの設定をする必要があります。
+追加の許諾が必要なのは以下の３つです。
+- WSL（C:\Windows\System32\svchost.exe）の「SharedAccess」サービス…
+    - Inbound（受信・内向き）のTCP/UDP通信を許可
+- ETロボコンシミュレータ（etrobosim.exe）の全サービス…
+    - Inbound（受信・内向き）のTCP/UDP通信を許可
+- ETロボコンシミュレータ（etrobosim.exe）の全サービス…
+    - Outbound（送信・外向き）のTCP/UDP通信を許可
 
 ### 単にアプリを実行したいのですが、オートスタートする競技モードで走行してしまいます
 
