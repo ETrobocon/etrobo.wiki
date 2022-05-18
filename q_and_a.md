@@ -72,9 +72,9 @@
 [Tiger Lake（第11世代 Intel Core）](https://ark.intel.com/content/www/jp/ja/ark/products/codename/88759/products-formerly-tiger-lake.html) プロセッサ、
 及び[Alder Lake（第12世代 Intel Core）](https://ark.intel.com/content/www/jp/ja/ark/products/codename/147470/products-formerly-alder-lake.html)プロセッサを搭載したPCで実行する場合、Ubuntu 20.04以降を使用する必要があります。20.04で動作しない場合、上記手順でetrobo環境コアをアップデートしてください。  
 
-上記以外で問題を抱えている方は、下記「WSL2にetrobo環境を構築したのですが、ロボットが走りません」もご参照ください。それでも動かない場合はetrobo環境のインストールに失敗していますので、etrobo環境を再インストールしてください。 
+上記以外で問題を抱えている方は、下記「WSL2にetrobo環境を構築したのですが、`make sample`でもロボットが走りません」もご参照ください。それでも動かない場合はetrobo環境のインストールに失敗していますので、etrobo環境を再インストールしてください。 
 
-### WSL2にetrobo環境を構築したのですが、ロボットが走りません
+### WSL2にetrobo環境を構築したのですが、`make sample`でもロボットが走りません
 
 "WSL1で使用されているブリッジされたネットワークアダプターからの変更で、  
 　WSL2は、ホストネットワークインターフェイスカード (NIC) にブリッジするのではなく、  
