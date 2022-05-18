@@ -2,7 +2,7 @@
 
 ## etrobo環境のインストール
 
-### `wsl --install -d Ubuntu-20.04` しようとしても、ヘルプが表示されるだけでWSLがインストールされません
+### `wsl --install -d Ubuntu-20.04` しようとしても、WSLがインストールされません
 
 「Windows PowerShell (管理者)」または「Windowsターミナル (管理者)」から、`dism /online /disable-feature /featurename:Microsoft-Windows-Subsystem-Linux` を実行し、再起動した後で試してみてください。
 
