@@ -4,7 +4,12 @@
 
 ### `wsl --install -d Ubuntu-20.04` しようとしても、WSLがインストールされません
 
-「Windows PowerShell (管理者)」または「Windowsターミナル (管理者)」から、`dism /online /disable-feature /featurename:Microsoft-Windows-Subsystem-Linux` を実行し、再起動した後で試してみてください。
+- 「Windows PowerShell (管理者)」または「Windowsターミナル (管理者)」を開く
+- `dism /online /disable-feature /featurename:Microsoft-Windows-Subsystem-Linux`
+- `Y`を押して再起動する
+- 「Windows PowerShell」または「Windowsターミナル」を開く
+- `wsl --install -d Ubuntu-20.04`
+- `Y`を押して再起動する
 
 ### 昨年度環境ではここの手順通りWSL1にUbuntuを手動インストールしたのですが、WSL2への切り替え方が判りません
 
