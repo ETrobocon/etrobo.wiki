@@ -14,7 +14,7 @@ ETロボコンシミュレータ／HackEV（EV3実機）で実行するプログ
 
 ### [sample]
 - sample_c4プログラムをコンパイルして、ETロボコンシミュレータ上で実行します。
-- 例） `make manual app=sample01 sim up`
+- 例） `make sample`
 
 ### [import]
 - sim upと併せて使用します。
@@ -27,7 +27,7 @@ ETロボコンシミュレータ／HackEV（EV3実機）で実行するプログ
 
 ### [manual]
 - 計測モードを使わず、手動で動作します。（以前の動作と同じ）
-- 例） `make sample`
+- 例） `make manual app=sample01 sim up`
 
 ### [noset]
 - ETロボコンシミュレータ起動時に、`simdist/プロジェクト名`フォルダに格納されている`settings.json`による初期設定を行いません。
