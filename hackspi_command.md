@@ -68,6 +68,7 @@
 - ホストPC側でHackSPiを探し接続を試みる
 - 双方にパスキーが表示されるので、必ずHackSPi側から「yes」と回答してからホストPC側の確認ボタンを押す
 - ホストPC側でBluetooth PAN接続を行う
+
 ※Google社製およびApple社製の最新OSでは、Bluetooth PANは利用できません。
 
 ## `hackspi`コマンドを用いたビルドと実行
