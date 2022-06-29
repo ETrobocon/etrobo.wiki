@@ -7,7 +7,7 @@
     - Raspberry Pi ImagerでSDカードを作成する
     - etrobo環境から `hackspi install` を実行する
     - SDカードをラズパイにセットし電源を投入し、以下の項目を自動インストールしてもらう
-        - raspi-configの実行
+        - raspi-configおよび/boot/config.txtの変更
         - OSのアップデート
         - 必要なパッケージのインストール
         - RasPike環境のインストール
