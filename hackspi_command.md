@@ -1,0 +1,88 @@
+# `hackspi`コマンドを用いたHackSPiのセットアップと実行
+
+## 使用するメリット
+
+- `hackspi`コマンドは、HackSPiを完全ヘッドレスで扱うためのコマンドです。
+- [RasPike環境のWiki](https://github.com/ETrobocon/RasPike/wiki)にて解説されているセットアップ手順に比べ、ほぼフルオートでセットアップします。
+    - Raspberry Pi ImagerでSDカードを作成する
+    - etrobo環境から `hackspi install` を実行する
+    - SDカードをラズパイにセットし電源を投入し、以下の項目を自動インストールしてもらう
+        - raspi-configの実行
+        - OSのアップデート
+        - 必要なパッケージのインストール
+        - RasPike環境のインストール
+        - Bluetooth PAN-NAPの設定
+        - Spike Hubのmain.pyの書き換え
+    - 約15分ほど待ち、Spike Hubに表示されるWi-FiのIPアドレスを確認する
+- ホストPCにVNC Viewer・Mu Editorをインストールする必要がなくなります。
+    - Raspberry Pi Imagerは必須です。
+    - SPIKEアプリは、Spike Hubのファームウェアを更新する場合にのみ必要です
+    - Visual Studio Codeは、なくてもいいですが、使いたくなるはずです。
+    - ホストPCのVisual Studio Code上で全て操作可能ですので、VNC Viewerは不要です。
+    - main.pyの書き換え機能を持っているので、Mu Editorは完全に不要です。
+- Spike HubのREPLコンソールを直接利用することができます。
+- ラズパイのBluetoothとペアリングすることができます。
+- 電源投入時に自動的に `make start` し走行することができます（40秒程度かかります）。
+- (Debian系)Linuxでもセットアップを行えます（ただし、ChromeOSは無理です）。
+
+## `hackspi`コマンドを用いたセットアップ手順
+
+### 1. Raspberry Pi ImagerでSDカードを作成する
+- [Raspberry Pi Imager](https://www.raspberrypi.com/software/)が起動したら、
+「OS」に「Raspberry Pi OS (32-bit)」、「ストレージ」はSDカードのデバイスを設定し、ウィンドウ右下の設定ギアボタンを押す
+- 「SSHを有効化する」「ユーザー名とパスワードを設定する」「Wi-Fiを設定する」の項目は、必ず漏れなく設定する
+    - セットアップ中にもWi-Fi経由でインターネットアクセスする必要があります。自宅やスマホテザリングなど、プロキシがかかっていない環境で実行してください。
+- 「終わったときにメディアを取り出す」のチェックを外し、「保存」ボタンを押す
+- 「書き込む」ボタンを押し、「本当に続けますか？」に「はい」で回答する
+- ディスクイメージの書き込みを10分程度待つ
+
+### 2. etrobo環境から `hackspi install` を実行する
+- WindowsではWSLのパスワードを聞かれます。
+- 一瞬で終わり、説明書きが出ます。
+
+### 3. SDカードをラズパイにセットし電源を投入する
+- 途中4回再起動します。15分程度そのままお待ちください。
+- インストールが終了すると、起動音がなってIPアドレスが表示されます。
+
+### 4. VSCodeを起動し、「Remote - SSH」拡張機能をインストールする
+- ものすごく便利ですよ。使わない手はないです。
+
+### 5. リモートエクスプローラーからラズパイへの接続を設定する
+- 「SSH ターゲット」を選択し、「新規に追加する」ボタンを押す
+- 「SSH 接続コマンドを入力する」欄に、「ssh <ユーザ名>@<Hubに表示されているWi-FiのIPアドレス> -A」と入力しエンターキー
+- 「構成するSSH 構成ファイルを選択する」に、一番上の選択肢を選んでください。
+
+### 6. 登録したIPアドレス右側の「新規ウィンドウでホストに接続する」を押します
+- 「select the platform～」が出たら「Linux」を選びます。
+- 「フィンガープリント～」が出たら「続行」を選びます。
+    - 一度SSHしたIPアドレスに、再インストールしたHackSPiが繋がっていると、フィンガープリントで弾かれます。
+    - この場合、etrobo環境から `hackspi resetSSH <IPアドレス>` を実行してから再トライしてください。
+- パスワードを入力してください。
+- 「フォルダーを開く」から「/home/<ユーザ名>」そのままで「OK」ボタンを押します。
+- 再度パスワードを聞かれます
+- 「～信頼しますか？」で「親フォルダー～」のチェックを入れてから「はい、作成者を信頼します」を押します。
+- [Ctrl](+[Shift])+[@]でターミナルを開きます。
+
+## `hackspi`コマンドを用いたビルドと実行
+`hackspi`コマンドはホームディレクトリ（~）で実行してください。
+### `./hackspi make <プロジェクト名>`
+プロジェクトをビルドします。
+### `./hackspi run`
+最後にビルドしたプロジェクトを実行します。実行に先立ちSpike Hubがリセットされます。
+### `./hackspi autorun once`
+最後にビルドしたプロジェクトを、次回起動時に一度だけ実行します。
+### `./hackspi autorun on`
+最後にビルドしたプロジェクトを、起動するたびに実行します。
+### `./hackspi autorun off`
+設定した上記once/onの設定を解除します。
+### `./hackspi hub restart`
+Spike Hubをリセットします。
+### `./hackspi hub shutdown`
+Spike Hubの電源を切ります。
+### `./hackspi mainpy repair`
+main.pyを工場出荷時のものへ戻します。
+### `./hackspi mainpy upload [<ホストPC上のファイルパス> <Spike Hub上のファイルパス>]`
+Spike HubにPythonファイルをアップロードします。ファイルパスを全て省略すると、raspike_etrobo.pyをmain.pyとしてアップロードします。
+### `./hackspi hubfs <サブコマンド>`
+Spike Hub上のファイルを操作します。サブコマンドは `./hackspi --help`でご確認ください。
+
