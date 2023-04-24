@@ -6,7 +6,10 @@ etrobo環境の[動作環境](https://github.com/ETrobocon/etrobo)をまずご�
 1. [Visual Studio CodeでWSLを利用する](#3.VisualStudioCodeでWSLを利用する)
 
 ## <a id="1.WSL+Ubuntuのインストール"></a>１. WSL + Ubuntuのインストール
-Windows 10 バージョン 2004以降、およびWindows 11をお使いの方は、「Windows PowerShell (管理者)」または「Windowsターミナル(管理者)」から `wsl --update` をした後に `wsl --install -d Ubuntu-22.04` コマンドを用いてWSL+Ubuntuをインストールしてください。公式マニュアルは[こちら](https://docs.microsoft.com/ja-jp/windows/wsl/install)です。
+- 比較的自由にインターネットへ接続できる環境が必要です。インストール中はネットワークが切断されないようにしてください。
+- まず、Windows Updateを確実に実行し切ってください。自動的にWindows Updateが実行され、スタートメニューの「電源」が「更新して再起動」になっている場合もありますので、適宜PCの電源を再投入しながら、OSを最新の状態にしてください。
+- Windows 10 バージョン 2004以降、およびWindows 11をお使いの方は、「Windows PowerShell (管理者)」または「Windowsターミナル(管理者)」から `wsl --update` を実行してみてください。実行結果は問いません。実行が終了したら一度このウインドウを閉じます。
+- 「Windows PowerShell」または「Windowsターミナル」（「(管理者)」が付いていない方です）から `wsl --install -d Ubuntu-22.04` コマンドを用いてWSL+Ubuntuをインストールしてください。公式マニュアルは[こちら](https://docs.microsoft.com/ja-jp/windows/wsl/install)です。
 
 **※2023年度の推奨環境は、WSL2 + Ubuntu22.04LTSです。**  
 [[参考：2021年度までのWSLのインストールと準備手順 |sim_win_old]]
