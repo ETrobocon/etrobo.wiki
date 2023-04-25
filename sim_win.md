@@ -20,6 +20,6 @@ etrobo環境の[動作環境](https://github.com/ETrobocon/etrobo)をまずご�
 [[参考：Visual Studio Code（旧版）のインストール手順 |sim_win_inst_vscode]]
 
 ## <a id="3.VisualStudioCodeでWSLを利用する"></a>３. Visual Studio CodeでWSLを利用する
-Windows上にインストールしたVisual　Studio CodeからWSLを操作するために、Remote-WSL拡張機能をインストールしてください。
+Windows上にインストールしたVisual　Studio CodeからWSLを操作するために、WSL拡張機能（旧名：Remote - WSL）をインストールしてください。
 [[参考：VSCodeからWSL上のフォルダを開く |sim_win_wsl_vscode]]
 
