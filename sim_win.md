@@ -15,7 +15,7 @@ etrobo環境の[動作環境](https://github.com/ETrobocon/etrobo)をまずご�
 [[参考：2021年度までのWSLのインストールと準備手順 |sim_win_old]]
 
 ## <a id="2.VisualStudioCodeのインストール"></a>２. Visual Studio Codeのインストール
-既にインストールされている場合は不要です。
+既にインストールされている場合は不要ですが、一度起動してしばらく待ち、Visual Studio Codeおよび拡張機能を最新の状態にアップデートしてください。
 インストールされていない方は、[こちら](https://code.visualstudio.com/)の`Download for Windows`ボタンを押してダウンロードし、起動したインストーラの指示に従ってください。  
 [[参考：Visual Studio Code（旧版）のインストール手順 |sim_win_inst_vscode]]
 
