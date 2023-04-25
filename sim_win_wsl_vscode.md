@@ -1,4 +1,5 @@
-※このページは旧バージョンのVSCodeに基づいて説明されています。最新バージョンでの操作はVSCodeのドキュメントをご参照ください。  
+※このページは旧バージョンのVSCodeに基づいて説明されています。最新バージョンでの操作はVSCodeのドキュメントをご参照ください。
+※「Remote - WSL」拡張機能は、「WSL」拡張機能に名称が変更されました。  
 
 # VSCodeからWSL上のフォルダを開く
 参考：[Linux 用 Windows サブシステムで Visual Studio Code の使用を開始する](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
