@@ -14,9 +14,11 @@
         - Bluetooth PAN-NAPの設定
         - Spike Hubのmain.pyの書き換え
     - 約15分ほど待ち、Spike Hubに表示されるWi-FiのIPアドレスを確認する
+        - 既知の問題：1と11など、同じ数字が連続する場合には表示されている時間の長さが2倍になるだけになっています。
 - ホストPCにVNC Viewer・Mu Editorをインストールする必要がなくなります。
     - Raspberry Pi Imagerは必須です。
-    - SPIKEアプリは、Spike Hubのファームウェアを更新する場合にのみ必要です
+    - **Legacy SPIKE App**は、Spike Hubのファームウェアを更新する場合にのみ必要です
+        - 現行のSPIKE App Ver.3系でファームウェアを更新するとRasPikeが動作しません。必ずLegacy Spike App(Ver.2系)を使用してください。
     - Visual Studio Codeは、なくてもいいですが、使いたくなるはずです。
     - ホストPCのVisual Studio Code上で全て操作可能ですので、VNC Viewerは不要です。
     - main.pyの書き換え機能を持っているので、Mu Editorは完全に不要です。
