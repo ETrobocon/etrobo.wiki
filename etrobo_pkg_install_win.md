@@ -26,31 +26,38 @@ cybozuの`UserName`と`Password`を求められた際には、ETロボコン参�
 インストール後は、同じく`Start ETrobo.cmd`をダブルクリックすることによってetrobo環境を起動できます。
 
 
-#### イメージ図有りの手順
-上記で記載した手順を図入りで記載します。
+### 操作手順（イメージ図有り）
+上記で記載した手順を図入りで以下に示します。
 
-#### 1. コマンドをコピー（マウスで全選択（またはトリプル左クリック）してから右クリックメニューでコピー（またはCtrl-C））します。
-<img src="images/sim_win/etrobo_env_inst01.png" width="700">
+#### 1. コマンド右のコピーボタンでコピーします。
+<img src="images/sim_win/etrobo_env_inst11.png" width="700">
 
-#### 2. `Windows`+`R`キーに続いて`powershell`と入力するなどしてWindows PowerShellを起動します。
-<img src="images/sim_win/etrobo_env_inst02.png" width="600">
+#### 2. Windowsスタートボタンを右クリックして、「ターミナル」または「Windows Powershell」の(管理者)じゃない方を選択します。
+<img src="images/sim_win/Ubuntu-setup2024-10.png" width="400">
 
-#### 3. 1.でコピーしたコマンドをWindows PowerShellに貼り付け（「メニューバーで右クリック⇒編集⇒貼り付け」、またはCtrl-V）ます。
-<img src="images/sim_win/etrobo_env_inst03.png" width="600">
-
-#### 4. Enterキーを押下して、コマンドを実行すると、デスクトップに`Start Etrobo.cmd`が出来ます。`Start Etrobo.cmd`が出来たらWindows PowerShellは閉じて（exitと入力してEnterキーを押すか、Windows PowerShell右上の×ボタンを押す）ください。
-<img src="images/sim_win/etrobo_env_inst04.png" width="600">
+#### 3. 1.でコピーしたコマンドをPowerShellに貼り付け（「メニューバーで右クリック⇒編集⇒貼り付け」、またはCtrl-V）ます。
+#### 4. Enterキーを押下して、コマンドを実行すると、デスクトップに`Start Etrobo.cmd`が出来ます。`Start Etrobo.cmd`が出来たらPowerShellは閉じて（exitと入力してEnterキーを押すか、Windows PowerShell右上の×ボタンを押す）ください。
+<img src="images/sim_win/etrobo_env_inst12.png" width="600">
 
 #### 5. デスクトップ上の`Start Etrobo.cmd`をダブルクリックして起動します。
-<img src="images/sim_win/etrobo_env_inst05.png" width="600">
+自宅など、安定してネットに接続でき、変なプロキシが挟まれていない環境で実行することが望ましいです。
+<img src="images/sim_win/etrobo_env_inst13.png" width="600">
 
-#### 6. `[sudo] password ～ :` にUbuntuのインストール時に設定したパスワードを入力し、しばらく待ちます。
-<img src="images/sim_win/etrobo_env_inst06.png" width="600">
+#### 6. `[sudo] password ～ :` にUbuntuのインストール時に設定したパスワードを入力し、しばらく待ちます。  
+（10～30分程度、通信環境次第です。）  
+<img src="images/sim_win/etrobo_env_inst14.png" width="600">
 
 #### 7. ETロボコンシミュレータをインストールする際、UserName,Passwordが聞かれますので、参加者の方はチームに配布された情報を入力してください。
-<img src="images/sim_win/etrobo_env_inst07.png" width="600">
+<img src="images/sim_win/etrobo_env_inst15.png" width="600">
 
 #### 8. 後で更新する場合や、お試しの場合は空のまま、Enterキーを押下して処理を継続してください。
-<img src="images/sim_win/etrobo_env_inst08.png" width="600">
+<img src="images/sim_win/etrobo_env_inst16.png" width="600">
 
-#### 9. しばらく待つと`Install etrobo Environment: finish` と表示され、VSCodeが起動します。
+#### 9. しばらく待ち`Install etrobo Environment: finish` と表示されればインストールは完了しています。  
+wsl.localhostへの許可を求められた場合は、「永続的に許可する」にチェックを入れて「許可」を押してください。
+<img src="images/sim_win/etrobo_env_inst17-2.png" width="500">
+
+#### 10. VSCodeが起動した際にフォルダーの作成者を信頼するか確認してきたら、「親フォルダーすべてのファイル」のチェックボックスをチェックして「はい、～」ボタンを押します。  
+「Gitが見つかりません。」は今は無視して構いません。×ボタンをクリックして閉じます。  
+<img src="images/sim_win/etrobo_env_inst18-2.png" width="300">
+<img src="images/sim_win/etrobo_env_inst18-1.png" width="300">

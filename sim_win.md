@@ -3,23 +3,53 @@
 etrobo環境の[動作環境](https://github.com/ETrobocon/etrobo)をまずご確認ください。etroboパッケージのインストールコマンド実行前に以下の準備が必要となります。  
 1. [WSL + Ubuntu のインストール](#1.WSL+Ubuntuのインストール)
 1. [Visual Studio Codeのインストール](#2.VisualStudioCodeのインストール)
-1. [Visual Studio CodeでWSLを利用する](#3.VisualStudioCodeでWSLを利用する)
 
 ## <a id="1.WSL+Ubuntuのインストール"></a>１. WSL + Ubuntuのインストール
 - 比較的自由にインターネットへ接続できる環境が必要です。インストール中はネットワークが切断されないようにしてください。
 - まず、Windows Updateを確実に実行し切ってください。自動的にWindows Updateが実行され、スタートメニューの「電源」が「更新して再起動」になっている場合もありますので、適宜PCの電源を再投入しながら、OSを最新の状態にしてください。
 - Windows 10 バージョン 2004以降、およびWindows 11をお使いの方は、「Windows PowerShell (管理者)」または「Windowsターミナル(管理者)」から `wsl --update` を実行してみてください。実行結果は問いません。実行が終了したら一度このウインドウを閉じます。
-- 「Windows PowerShell」または「Windowsターミナル」（「(管理者)」が付いていない方です）から `wsl --install -d Ubuntu-22.04` コマンドを用いてWSL+Ubuntuをインストールしてください。公式マニュアルは[こちら](https://docs.microsoft.com/ja-jp/windows/wsl/install)です。
+- 公式マニュアルは[こちら](https://docs.microsoft.com/ja-jp/windows/wsl/install)です。
 
-**※2023年度の推奨環境は、WSL2 + Ubuntu22.04LTSです。**  
-[[参考：2021年度までのWSLのインストールと準備手順 |sim_win_old]]
+   ### WSLのインストール
+      1. Windowsスタートボタンを右クリックして、「ターミナル（管理者）」を選択します。  
+         ※ Windows10の場合は「Windows Powershell(管理者)」を選択  
+         ※「このアプリがデバイスに変更を加えることを許可しますか？」には「はい」と答えてください。
+     <img src="images/sim_win/wsl-inst2024-1.png" width="200">
+         
+      2. 開いたPowerShellで「wsl --install --no-distribution」と入力してエンターキーを押します。実行結果は問いません。  
+         ※「このアプリがデバイスに変更を加えることを許可しますか？」には「はい」と答えてください。
+         ※再起動する必要があると言われたら、PCを再起動します。
+     <img src="images/sim_win/wsl-inst2024-2.png" width="700">
+ 
+   ### Ubuntuのインストール  
+      1. Windowsスタートボタンを右クリックして、「ターミナル」または「Windows Powershell」の(管理者)じゃない方を選択します。  
+     <img src="images/sim_win/Ubuntu-setup2024-10.png" width="200">
+         
+      2. PowerShellに「wsl --install」と入力してエンターキーを押します。Ubuntuがダウンロードされたのちにインストールが開始されます。
+     <img src="images/sim_win/Ubuntu-setup2024-21.png" width="500">  <img src="images/sim_win/Ubuntu-setup2024-22.png" width="400">
+         
+      3. 少し待つと「Enter new UNIX username:」と出るので、Ubuntu(WSL)用のユーザー名を入力します。
+         ※その前の説明文にもあるとおり、Windowsのユーザー名と一致している必要はありません。
+     <img src="images/sim_win/Ubuntu-setup2024-31.png" width="400">  <img src="images/sim_win/Ubuntu-setup2024-32.png" width="400">
+         
+      4. 「New password」と「Retype new password」には、同じ値（自由に決めたパスワード）を入力します。
+         ※パスワードを入力しても画面には出ないので、打ち間違えにご注意ください。
+     <img src="images/sim_win/Ubuntu-setup2024-32.png" width="400">  <img src="images/sim_win/Ubuntu-setup2024-33.png" width="400">  
+         
+      5. 緑のプロンプトが表示されたら準備完了です。
+         ※「exit」を入力してUbuntuを終了させます。
+     <img src="images/sim_win/Ubuntu-setup2024-40.png" width="700">  
+  
+  
+  
+**※2024年度の推奨環境は、WSL2 + Ubuntu22.04.3 LTSです。**  
+[[参考：2023年度までの準備手順 |sim_win_old]]  
+[[参考：2021年度までの準備手順 |sim_win_2021]]
 
 ## <a id="2.VisualStudioCodeのインストール"></a>２. Visual Studio Codeのインストール
 既にインストールされている場合は不要ですが、一度起動してしばらく待ち、Visual Studio Codeおよび拡張機能を最新の状態にアップデートしてください。
 インストールされていない方は、[こちら](https://code.visualstudio.com/)の`Download for Windows`ボタンを押してダウンロードし、起動したインストーラの指示に従ってください。  
 [[参考：Visual Studio Code（旧版）のインストール手順 |sim_win_inst_vscode]]
 
-## <a id="3.VisualStudioCodeでWSLを利用する"></a>３. Visual Studio CodeでWSLを利用する
-Windows上にインストールしたVisual　Studio CodeからWSLを操作するために、WSL拡張機能（旧名：Remote - WSL）をインストールしてください。
-[[参考：VSCodeからWSL上のフォルダを開く |sim_win_wsl_vscode]]
+※Windows上にインストールしたVisual　Studio CodeからWSLを操作する場合、WSL拡張機能のインストールが自動的に行われます。
 
