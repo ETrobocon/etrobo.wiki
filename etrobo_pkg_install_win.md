@@ -61,3 +61,27 @@ wsl.localhostへの許可を求められた場合は、「永続的に許可す�
 「Gitが見つかりません。」は今は無視して構いません。×ボタンをクリックして閉じます。  
 <img src="images/sim_win/etrobo_env_inst18-2.png" width="300">
 <img src="images/sim_win/etrobo_env_inst18-1.png" width="300">
+
+#### 11. 最左下部のリモートボタンを押すと、上部に一覧が開きますので、「WSL」を選択します。  
+WSL拡張機能が自動的に
+インストールされ、ウィンドウが開きなおされ、WSLサーバーのインストールが行われます。
+<img src="images/sim_win/etrobo_env_inst19-2.png" width="300">
+<img src="images/sim_win/etrobo_env_inst19-1.png" width="300">
+
+#### 12. フォルダーの作成者を信頼するか確認してきたら、  
+「親フォルダーすべてのファイル」のチェックボックスをチェックして「はい、～」ボタンを押します。  
+<img src="images/sim_win/etrobo_env_inst20.png" width="300">
+
+#### 13. ウィンドウ左下に青背景で「WSL:Ubuntu」などと表示されていたら次に進みます。  
+[Ctrl]+[@]キーを押してターミナルペインを開いてください。  
+「etrobo environment: ～」と共にUbuntuのプロンプトが出ていれば、セットアップ完了です。
+<img src="images/sim_win/etrobo_env_inst21.png" width="300">  
+
+#### 14. シミュレータの動作確認  
+「make sample」を実行するとETロボコンシミュレータの動作を確認できます。  
+<img src="images/sim_win/etrobo_env_inst22-1.png" width="500">  
+Windowsセキュリティのダイアログでは
+「表示を増やす」をしてから全てにチェックを入れ、「許可」ボタンを押してください。  
+<img src="images/sim_win/etrobo_env_inst22-2.png" width="300">
+<img src="images/sim_win/etrobo_env_inst22-3.png" width="300">  
+※環境によっては「ドメインネットワーク」は表示されないこともあります。
