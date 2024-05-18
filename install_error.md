@@ -26,7 +26,7 @@ Mirosoftアカウントによるログインを行っており、%USERPROFILE%\D
 >※デスクトップの場所がWindows標準設定とは別の場所に設定されている場合、上記コマンドはエラーになります。   この時は、'%USERPROFILE%\Desktop' の部分をお使いのPCでのデスクトップの場所に書き換えてください。例えばデスクトップに何かファイルを作成し、右クリックから「プロパティ」でデスクトップの実際の場所を確認できます。
 
 #### wgetコマンドでエラーが発生する場合
-デスクトップから`Start ETrobo.cmd`を実行しても、ターミナル画面がすぐ閉じてしまいインストールが進まないことがあります。
+デスクトップから`Start ETrobo.cmd`を実行しても、ターミナル画面がすぐ閉じてしまいインストールが進まないことがあります。  
 <img src="images/install_error/win-wget-error.png" width="640">  
 `wget: unable to resolve host address ‘raw.githubusercontent.com’`となる要因はいくつか考えられます  
 1. インターネット接続の問題：ネットワークに接続されていない、または接続が不安定である場合。
