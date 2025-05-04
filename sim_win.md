@@ -23,14 +23,14 @@ etrobo環境の[動作環境](https://github.com/ETrobocon/etrobo)をまずご�
  
    ### Ubuntuのインストール  
       1. Windowsスタートボタンを右クリックして、「ターミナル」または「Windows Powershell」の(管理者)じゃない方を選択します。  
-     <img src="images/sim_win/Ubuntu-setup2024-10.png" width="200">
+     <img src="images/sim_win/Ubuntu-setup2024-10.png" width="250">
          
       2. PowerShellに「wsl --install」と入力してエンターキーを押します。Ubuntuがダウンロードされたのちにインストールが開始されます。
-     <img src="images/sim_win/Ubuntu-setup2024-21.png" width="500">  <img src="images/sim_win/Ubuntu-setup2024-22.png" width="400">
+     <img src="images/sim_win/Ubuntu-setup2025-1.png" width="500">  <img src="images/sim_win/Ubuntu-setup2025-2.png" width="500">
          
-      3. 少し待つと「Enter new UNIX username:」と出るので、Ubuntu(WSL)用のユーザー名を入力します。
-         ※その前の説明文にもあるとおり、Windowsのユーザー名と一致している必要はありません。
-     <img src="images/sim_win/Ubuntu-setup2024-31.png" width="400">  <img src="images/sim_win/Ubuntu-setup2024-32.png" width="400">
+      3. PowerShellに「wsl」と打ち込みます。少し待つと「Enter new UNIX username:」と出るので、Ubuntu(WSL)用のユーザー名を入力します。
+         ※Windowsのユーザー名と一致している必要はありません。
+     <img src="images/sim_win/Ubuntu-setup2025-3.png" width="500">
          
       4. 「New password」と「Retype new password」には、同じ値（自由に決めたパスワード）を入力します。
          ※パスワードを入力しても画面には出ないので、打ち間違えにご注意ください。
@@ -42,9 +42,10 @@ etrobo環境の[動作環境](https://github.com/ETrobocon/etrobo)をまずご�
   
   
   
-**※2024年度の推奨環境は、WSL2 + Ubuntu22.04.3 LTSです。**  
-[[参考：2023年度までの準備手順 |sim_win_old]]  
-[[参考：2021年度までの準備手順 |sim_win_2021]]
+**※2025年度の推奨環境は、Windows 11 24H2 or 23H2(WSL2 + Ubuntu24.04 LTS)です。**  
+[[参考：2024年度までの準備手順 |sim_win_old]]  
+[[参考：2023年度までの準備手順 |sim_win_2023]]  
+[[参考：2021年度までの準備手順 |sim_win_2021]]  
 
 ## <a id="2.VisualStudioCodeのインストール"></a>２. Visual Studio Codeのインストール
 既にインストールされている場合は不要ですが、一度起動してしばらく待ち、Visual Studio Codeおよび拡張機能を最新の状態にアップデートしてください。
