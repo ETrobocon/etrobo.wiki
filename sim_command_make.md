@@ -7,19 +7,20 @@
 ETロボコンシミュレータ／HackEV（EV3実機）で実行するプログラムを操作するためのコマンド。
 
 ### [skiphrp3] 
-- シミュレータ向けのコンパイルのみを実施します。（実機用のHRP3向けビルドをスキップ）  
+- シミュレータ向けのコンパイルのみを実施します。（実機用のHRP3向けビルドをスキップ）
+- EV3モード以外では、デフォルトでこのオプションが有効になっています。  
 - sim オプションと合わせて使用します。  例） `make skiphrp3 app=sample01 sim`
 
 ### [strip]
 - ビルド後にデバッグシンボルを削除します。
 
 ### [sample]
-- sample_c4プログラムをコンパイルして、ETロボコンシミュレータ上で実行します。
+- sample_c5_spike（SPIKEモード）・sample_c4（EV3モード）プログラムをコンパイルして、ETロボコンシミュレータ上で実行します。
 - 例） `make sample`
 
 ### [import]
 - sim upと併せて使用します。
-- $ETROBO_HRP3_WORKSPACE/simdist/＜projName＞にシミュレーションの環境設定ファイルsettings.jsonファイルを出力します。
+- $ETROBO_SIM_DIST/＜projName＞にシミュレーションの環境設定ファイルsettings.jsonファイルを出力します。
 
 ### [left|right]
 - **l** or **left**　・・・　LEFTコースを選択します。
@@ -31,7 +32,7 @@ ETロボコンシミュレータ／HackEV（EV3実機）で実行するプログ
 - 例） `make manual app=sample01 sim up`
 
 ### [noset]
-- ETロボコンシミュレータ起動時に、`simdist/プロジェクト名`フォルダに格納されている`settings.json`による初期設定を行いません。
+- ETロボコンシミュレータ起動時に、`$ETROBO_SIM_DIST/＜projName＞`フォルダに格納されている`settings.json`による初期設定を行いません。
 
 ### [app=＜projName＞]
 ビルドするプロジェクトを指定します。
