@@ -27,10 +27,11 @@
 - [[インストール時のトラブルシューティング|install_error]]
 
 ## シミュレータと実機との差異による実装上の注意
+- [ETロボコンシミュレータで利用できるSPIKE-RTのAPIについて(別リポジトリに遷移します)](https://github.com/ETrobocon/raspike-athrill-v850e2m#api%E3%81%AE%E5%AF%BE%E5%BF%9C)
 - [[ETロボコンシミュレータにおけるEV3RTのAPI対応|api_ev3rt_on_athrill]]
 - [[ETロボコンシミュレータにおける実機とシミュレータの切り分け方|sim_ev3_src_change]]
 - [[ETロボコンシミュレータにおける実装時の制限事項|sim_ev3_restrictions]]
-
+https://github.com/ETrobocon/raspike-athrill-v850e2m#api%E3%81%AE%E5%AF%BE%E5%BF%9C
 ## コマンドリファレンス
 - [[etrobo環境固有のコマンド、スクリプトについて|sim_command_reference]]
 
