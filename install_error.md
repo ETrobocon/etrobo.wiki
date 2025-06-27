@@ -6,7 +6,7 @@ etrobo環境のインストール時に遭遇したトラブル事例を記載�
     - [etroboパッケージのインストールが失敗する。](#etroboパッケージのインストールが失敗する。)
 - [macOS編](#macos)
     - [etroboパッケージのインストールが継続出来なくなってしまった。](#etroboパッケージのインストールが継続出来なくなってしまった。)
-    - [sample_c4（サンプルプログラム）の実行に失敗する。](#sample_c4（サンプルプログラム）の実行に失敗する。)
+    - [サンプルプログラム（`make sample`）の実行に失敗する。](#サンプルプログラム（make_sample）の実行に失敗する。)
 - [Linux編](#linux)
     - [VisualStudioCodeにetrobo環境の設定が反映されません。](#VisualStudioCodeにetrobo環境の設定が反映されません。)
 
@@ -53,7 +53,7 @@ ____
     export BEERHALL="/Users/(UserName)/BeerHall"
     # ----------------------------- jtBeerHall end -
 
-###  <a id="sample_c4（サンプルプログラム）の実行に失敗する。"></a>sample_c4（サンプルプログラム）の実行に失敗する。
+###  <a id="サンプルプログラム（make_sample）の実行に失敗する。"></a>サンプルプログラム※（`make sample`）の実行に失敗する。
 - インストール済みの環境（Homebrew、BeerHall）が古い場合など、etrobo環境の想定と異なっている場合、`make sample`コマンドが正常に実行できないことがあります。
 以下の操作を実施し、環境の更新を試してください。
 
@@ -71,7 +71,9 @@ ____
   - デスクトップ上の `Start ETrobo.command` をダブルクリックして起動していますか？
   - 他の作業で既にVisual Studio Codeを実行していませんか？
 
-  いずれか該当する項目があれば、起動中のVisual Studio Codeを`command+Q`で終了させてからデスクトップ上のStart ETrobo.commandを実行(ダブルクリック)してください。
+  いずれか該当する項目があれば、起動中のVisual Studio Codeを`command+Q`で終了させてからデスクトップ上のStart ETrobo.commandを実行(ダブルクリック)してください。  
+
+※構築年度（動作モード）の違いにより、`make sample` で実行されるプログラムが変化します。（2025年基本的には、**sample_c5_spike** です。）  
 ____
 
 ## Linux
