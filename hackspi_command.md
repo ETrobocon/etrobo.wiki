@@ -1,5 +1,8 @@
 # `hackspi`コマンドを用いたHackSPiのセットアップと実行
+### ※2025年7月現在、`hackspi` コマンドは、RasPike-ART環境に非対応です  
+[Raspi用 SPIKE制御開発環境「RasPike-ART（ラスパイクアート）」](https://github.com/ETrobocon/RasPike-ART) に従いセットアップしてください  
 
+以下は、2024年以前の走行体（Hackspi,Hackspi Clione）に対応しています
 ## 使用するメリット
 
 - `hackspi`コマンドは、HackSPiを完全ヘッドレスで扱うためのコマンドです。
