@@ -36,7 +36,7 @@
 - [[etrobo環境固有のコマンド、スクリプトについて|sim_command_reference]]
 
    #### シミュレータ用拡張API
-   - [[競技終了通知、アドバンストクラス向けのコース情報取得方法について|sim_extended_api]]
+   - [[競技終了通知|sim_extended_api]]
 
 
 ## 参考：実装例、練習方法など
