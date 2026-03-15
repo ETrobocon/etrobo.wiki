@@ -3,7 +3,7 @@
 ## はじめに
 このページは最新のAPI仕様（2025年度大会以降）をまとめています。
 
-過去大会（2021年度など）のAPI情報は[2021年度版](sim_extended_api_2021.md)をご覧ください。
+過去大会（2021年度など）のAPI情報は[2021年度版](sim_extended_api_2021)をご覧ください。
 
 ## ETRoboc_notifyCompletedToSimulator - 競技終了通知
 ___inline static void ETRoboc_notifyCompletedToSimulator(void)___
