@@ -24,7 +24,7 @@ SPIKE PrimeをSPIKE Appでも使用する方は、まずHubOSのファームウ�
 ## 1. HubOSをバックアップする
 1. 電源ボタン長押しでHubOSが起動して、起動音の後にハートが表示されることを確認してください。
   - RasPike-ARTを導入済みなど、既にファームウェアを書き換えている場合は、
-    Pybricksのコード作成画面から「Restore Official LEGO® Firmware」を実行した後で、
+    [Pybricksのコード作成画面](https://code.pybricks.com)から「Restore Official LEGO® Firmware」を実行した後で、
     SPIKE AppでSPIKE Primeハブに接続してHubOSのアップデートを行なうと復旧できます。
 2. SPIKE PrimeハブをDFUモードでホストPCに接続します。
 3. 以下のコマンドを実行してバックアップします。
