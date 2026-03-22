@@ -33,8 +33,6 @@ spike download HubOS
 ```
   - バックアップしたファイルは `./workspace/HubOS.bin` として格納されます
 
-- RasPike-ARTのファームウェアを導入したい場合は、`make app=raspike up`してください。
-
 ## 2. SPIKE-RTアプリを作成する
 etrobo環境でのSPIKE-RTは、EV3RT準拠のディレクトリ構造を継承し、`./spike-rt/sdk/workspace/`を実体パスとする `./workspace/`ディレクトリにアプリのプロジェクトを配置します。
 あらかじめサンプルプロジェクトがいくつか配置されていますので、これらを基にして作成すると良いでしょう。ここでは、`sample00`を基にして`MyFirstApp`を作成します。
@@ -101,3 +99,4 @@ make up
 spike upload HubOS
 ```
 - このコマンドは、1.の手順でバックアップをとっていることが前提です。
+- RasPike-ARTのファームウェアを導入したい場合は、`make app=raspike up`してください。
