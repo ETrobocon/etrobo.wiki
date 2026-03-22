@@ -62,7 +62,7 @@ make
   例えば`./workspace/MyFirstApp.bin`をアップロードする場合は、`spike upload MyFirstApp`とします。
 
 ## 5. SPIKE-RTアプリのビルドと転送を同時に行う
-- 上記３・４の手順を合わせ、ビルドコマンド末尾に`up`を不可することで、ビルドしたSPIKE-RTアプリを即時にアップロードして実行することも可能です。
+- 上記３・４の手順を合わせ、ビルドコマンド末尾に`up`を付加することで、ビルドしたSPIKE-RTアプリを即時にアップロードして実行することも可能です。
 ```
 make app=MyFirstApp up
 ```
