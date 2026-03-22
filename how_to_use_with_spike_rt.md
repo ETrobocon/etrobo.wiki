@@ -92,8 +92,8 @@ make up
 - `spike usbipd detach`
   - 接続されているSPIKE Primeハブをudevからデタッチします。
 
-## 7. SPIKE Primeハブのファームウェアを元に戻す
-- ファームウェアをSPIKE Appで利用可能なように標準状態で戻すには、以下のコマンドを実行します。
+## 7. SPIKE PrimeハブのファームウェアをHubOSに戻す
+- ファームウェアをSPIKE Appで利用可能なように標準状態のHubOSへ戻すには、以下のコマンドを実行します。
 ```
 spike upload HubOS
 ```
