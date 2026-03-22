@@ -23,7 +23,8 @@ SPIKE PrimeをSPIKE Appでも使用する方は、まずHubOSのファームウ�
 
 ## 1. HubOSをバックアップする
 1. 電源ボタン長押しでHubOSが起動して、起動音の後にハートが表示されることを確認してください。
-  - 既に書き換えている場合は、Pybricksのコード作成画面から「Restore Official LEGO® Firmware」を実行した後で、
+  - RasPike-ARTを導入済みなど、既にファームウェアを書き換えている場合は、
+    Pybricksのコード作成画面から「Restore Official LEGO® Firmware」を実行した後で、
     SPIKE AppでSPIKE Primeハブに接続してHubOSのアップデートを行なうと復旧できます。
 2. SPIKE PrimeハブをDFUモードでホストPCに接続します。
 3. 以下のコマンドを実行してバックアップします。
@@ -31,6 +32,8 @@ SPIKE PrimeをSPIKE Appでも使用する方は、まずHubOSのファームウ�
 spike download HubOS
 ```
   - バックアップしたファイルは `./workspace/HubOS.bin` として格納されます
+
+- RasPike-ARTのファームウェアを導入したい場合は、`make app=raspike up`してください。
 
 ## 2. SPIKE-RTアプリを作成する
 etrobo環境でのSPIKE-RTは、EV3RT準拠のディレクトリ構造を継承し、`./spike-rt/sdk/workspace/`を実体パスとする `./workspace/`ディレクトリにアプリのプロジェクトを配置します。
