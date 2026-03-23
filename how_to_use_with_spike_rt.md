@@ -24,7 +24,7 @@ DFUモードによるSPIKE Primeハブの操作には、sudoers権限が必要�
 SPIKE-RTはPybricksのファームウェアを基に作成されており、SPIKE Appで利用するHubOSのファームウェアを上書きする必要があります。
 SPIKE PrimeをSPIKE Appでも使用する方は、まずHubOSのファームウェアをバックアップしておくとスムーズです。
 
-## 1. HubOSをバックアップする
+## 1. HubOSのバックアップとPybricks・RasPike-ARTファームウェアの準備
 1. 電源ボタン長押しでHubOSが起動して、起動音の後にハートが表示されることを確認してください。
   - RasPike-ARTを導入済みなど、既にファームウェアを書き換えている場合は、
     [Pybricksのコード作成画面](https://code.pybricks.com)から「Restore Official LEGO® Firmware」を実行した後で、
@@ -35,6 +35,13 @@ SPIKE PrimeをSPIKE Appでも使用する方は、まずHubOSのファームウ�
 spike download HubOS
 ```
   - バックアップしたファイルは `./workspace/HubOS.bin` として格納されます
+  - この際、またはspikeコマンドを最初に実行した際に、Pybricksファームが
+    `./workspace/Pybrics.bin` として格納されます
+4. 以下のコマンドを実行すると、RasPike-ARTのファームウェアをビルドし、DFUモード接続がある場合は転送します。
+```
+make raspike
+```
+  - ビルドしたファームウェアは `./workspace/RasPike-ART.bin` として格納されます
 
 ## 2. SPIKE-RTアプリを作成する
 etrobo環境でのSPIKE-RTは、EV3RT準拠のディレクトリ構造を継承し、`./spike-rt/sdk/workspace/`を実体パスとする `./workspace/`ディレクトリにアプリのプロジェクトを配置します。
@@ -96,10 +103,17 @@ make up
 - `spike usbipd detach`
   - 接続されているSPIKE Primeハブをudevからデタッチします。
 
-## 7. SPIKE PrimeハブのファームウェアをHubOSに戻す
+## 7. SPIKE PrimeハブのファームウェアをHubOS・Pybricks・RasPike-ARTにする
 - ファームウェアをSPIKE Appで利用可能なように標準状態のHubOSへ戻すには、以下のコマンドを実行します。
+  このコマンドは、1.の手順でバックアップをとっていることが前提です。
 ```
 spike upload HubOS
 ```
-- このコマンドは、1.の手順でバックアップをとっていることが前提です。
-- RasPike-ARTのファームウェアを導入したい場合は、`make app=raspike up`してください。
+- ファームウェアをPybricksで利用可能なようにするには、以下のコマンドを実行します。
+```
+spike upload Pybricks
+```
+- ファームウェアをRasPike-ARTで利用可能なようにするには、以下のコマンドを実行します。
+```
+spike upload RasPike-ART
+```
