@@ -2,12 +2,27 @@
 
 まず、VSCodeがインストールされている必要があります。
 
+***
+
 その後、`Ctrl`+`Alt`+`T`キーでターミナルを開き、以下のコマンドをコピペして実行してください。
 
+**シミュレータを利用する方はこちら：**
 ```
 wget https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; ~/startetrobo
 
 ```
+
+***
+
+SPIKE-RTのみを利用する場合は、以下のコマンドをコピー＆ペーストして実行してください。
+
+**SPIKE-RTのみを利用する方はこちら：**
+```
+wget https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; ~/startetrobo SPIKE-RT
+
+```
+
+***
 
 ターミナル上でインストールが開始されます。
 所要時間は10分程度です。
