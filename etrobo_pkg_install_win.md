@@ -6,17 +6,31 @@
 
 [etroboパッケージインストール前の動作環境構築手順](https://github.com/ETrobocon/etrobo/wiki/sim_win)で準備します。
 
+***
+
 `Windows`+`R`キーに続いて`powershell`と入力するなどしてWindows PowerShellを開き、以下のコマンドをコピー＆ペーストして実行してください。
 
 ```
+# シミュレータを利用する方はこちら
 $desktop=[Environment]::GetFolderPath('Desktop'); cd "$desktop"; Write-Output 'wsl --cd ~ bash -c "if [ ! -f ~/startetrobo ] || [ $(wc -c ~/startetrobo 2>&1 | sed -E "s/^([0-9]*).*$/\1/") -eq 0 ]; then wget --no-check-certificate https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo"' | Out-File "Start ETrobo.cmd" -Encoding ascii
 ```
+
+***
+
+ARM版Windowsなど、SPIKE-RTのみを利用する場合は、以下のコマンドをコピー＆ペーストして実行してください。
+
+```
+# SPIKE-RTのみを利用する方はこちら
+$desktop=[Environment]::GetFolderPath('Desktop'); cd "$desktop"; Write-Output 'wsl --cd ~ bash -c "if [ ! -f ~/startetrobo ] || [ $(wc -c ~/startetrobo 2>&1 | sed -E "s/^([0-9]*).*$/\1/") -eq 0 ]; then wget --no-check-certificate https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo SPIKE-RT; fi; ~/startetrobo"' | Out-File "Start ETrobo SPIKE-RT.cmd" -Encoding ascii
+```
+
+***
 
 デスクトップに`Start ETrobo.cmd`が作成されるので、それをダブルクリックすると、インストールを開始します。
 所要時間は10分程度です。(※ご利用の通信環境に左右されます。)
 
 
->※カスペルスキー等、アンチウイルスソフトによっては上記コマンドの実行に失敗します。この場合、アンチウイルスソフトを一時的に無効にしてから実行してください。
+>※セキュリティソフトによっては上記コマンドの実行に失敗します。この場合、セキュリティソフトを一時的に無効にしてから実行してください。
 
 インストール中、`[sudo] password ～ :`と入力を求めれますが、そこにはUbuntuのログインパスワードを入力してください。
 cybozuの`UserName`と`Password`を求められた際には、ETロボコン参加者の方は参加者専用ページのユーザ名とパスワードを、参加者以外の方は両方空エンターで入力してください。
