@@ -4,9 +4,10 @@
 
 ***
 
-シミュレータを利用する場合は、`Finder`の`アプリケーション`から`ユーティリティ`の中にある`ターミナル`を開き、以下のコマンドをコピー＆ペーストして実行してください。
+`Finder`の`アプリケーション`から`ユーティリティ`の中にある`ターミナル`を開き、以下のコマンドをコピー＆ペーストして実行してください。
 
 ```
+# シミュレータを利用する方はこちら
 cd Desktop; echo 'name=startetrobo_mac.command; if [ ! -f $name ]; then curl -O https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/$name; chmod +x ~/$name; fi; ~/$name' > "Start ETrobo.command"; chmod +x "Start ETrobo.command"
 
 ```
@@ -16,6 +17,7 @@ cd Desktop; echo 'name=startetrobo_mac.command; if [ ! -f $name ]; then curl -O 
 SPIKE-RTのみを利用する場合は、以下のコマンドをコピー＆ペーストして実行してください。
 
 ```
+# SPIKE-RTのみを利用する方はこちら
 cd Desktop; echo 'name=startetrobo_mac.command; if [ ! -f $name ]; then curl -O https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/$name; chmod +x ~/$name; fi; ~/$name SPIKE-RT' > "Start ETrobo SPIKE-RT.command"; chmod +x "Start ETrobo SPIKE-RT.command"
 
 ```
