@@ -21,12 +21,12 @@ ARM版Windowsなど、SPIKE-RTのみを利用する場合は、以下のコマ�
 
 ```
 # SPIKE-RTのみを利用する方はこちら
-$desktop=[Environment]::GetFolderPath('Desktop'); cd "$desktop"; Write-Output 'wsl --cd ~ bash -c "if [ ! -f ~/startetrobo ] || [ $(wc -c ~/startetrobo 2>&1 | sed -E "s/^([0-9]*).*$/\1/") -eq 0 ]; then wget --no-check-certificate https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo SPIKE-RT; fi; ~/startetrobo"' | Out-File "Start ETrobo SPIKE-RT.cmd" -Encoding ascii
+$desktop=[Environment]::GetFolderPath('Desktop'); cd "$desktop"; Write-Output 'wsl --cd ~ bash -c "if [ ! -f ~/startetrobo ] || [ $(wc -c ~/startetrobo 2>&1 | sed -E "s/^([0-9]*).*$/\1/") -eq 0 ]; then wget --no-check-certificate https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo SPIKE-RT"' | Out-File "Start ETrobo SPIKE-RT.cmd" -Encoding ascii
 ```
 
 ***
 
-デスクトップに`Start ETrobo.cmd`が作成されるので、それをダブルクリックすると、インストールを開始します。
+デスクトップに`Start ETrobo.cmd`または`Start ETrobo SPIKE-RT.cmd`が作成されるので、それをダブルクリックすると、インストールを開始します。
 所要時間は10分程度です。(※ご利用の通信環境に左右されます。)
 
 
@@ -37,7 +37,7 @@ cybozuの`UserName`と`Password`を求められた際には、ETロボコン参�
 
 インストールが完了すると、自動的にetrobo環境を備えたVSCodeが起動します。
 
-インストール後は、同じく`Start ETrobo.cmd`をダブルクリックすることによってetrobo環境を起動できます。
+インストール後は、同じく`Start ETrobo.cmd`または`Start ETrobo SPIKE-RT.cmd`をダブルクリックすることによってetrobo環境を起動できます。
 
 
 ### 操作手順（イメージ図有り）
