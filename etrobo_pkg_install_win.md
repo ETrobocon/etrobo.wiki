@@ -10,8 +10,8 @@
 
 `Windows`+`R`キーに続いて`powershell`と入力するなどしてWindows PowerShellを開き、以下のコマンドをコピー＆ペーストして実行してください。
 
+**シミュレータを利用する方はこちら：**
 ```
-# シミュレータを利用する方はこちら
 $desktop=[Environment]::GetFolderPath('Desktop'); cd "$desktop"; Write-Output 'wsl --cd ~ bash -c "if [ ! -f ~/startetrobo ] || [ $(wc -c ~/startetrobo 2>&1 | sed -E "s/^([0-9]*).*$/\1/") -eq 0 ]; then wget --no-check-certificate https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo"' | Out-File "Start ETrobo.cmd" -Encoding ascii
 ```
 
@@ -19,8 +19,8 @@ $desktop=[Environment]::GetFolderPath('Desktop'); cd "$desktop"; Write-Output 'w
 
 ARM版Windowsなど、SPIKE-RTのみを利用する場合は、以下のコマンドをコピー＆ペーストして実行してください。
 
+**SPIKE-RTのみを利用する方はこちら：**
 ```
-# SPIKE-RTのみを利用する方はこちら
 $desktop=[Environment]::GetFolderPath('Desktop'); cd "$desktop"; Write-Output 'wsl --cd ~ bash -c "if [ ! -f ~/startetrobo ] || [ $(wc -c ~/startetrobo 2>&1 | sed -E "s/^([0-9]*).*$/\1/") -eq 0 ]; then wget --no-check-certificate https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetrobo -O ~/startetrobo; chmod +x ~/startetrobo; fi; ~/startetrobo SPIKE-RT"' | Out-File "Start ETrobo SPIKE-RT.cmd" -Encoding ascii
 ```
 
