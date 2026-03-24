@@ -14,7 +14,7 @@ wget https://raw.githubusercontent.com/ETrobocon/etrobo/master/scripts/startetro
 
 ***
 
-SPIKE-RTのみを利用する場合は、以下のコマンドをコピー＆ペーストして実行してください。
+ARM64プラットフォームのChromebookやRaspberyPiなど、SPIKE-RTのみを利用する場合は、以下のコマンドをコピー＆ペーストして実行してください。
 
 **SPIKE-RTのみを利用する方はこちら：**
 ```
