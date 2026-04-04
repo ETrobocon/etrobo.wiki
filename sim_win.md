@@ -42,7 +42,7 @@ etrobo環境の[動作環境](https://github.com/ETrobocon/etrobo)をまずご�
   
   
   
-**※2025年度の推奨環境は、Windows 11 24H2 or 23H2(WSL2 + Ubuntu24.04 LTS)です。**  
+**※2026年度の推奨環境は、Windows 11 version 25H2、またはOSビルド26100.2605（December 2024 Update）以降のversion 24H2、WSL2 + Ubuntu24.04 LTSです。**  
 [[参考：2024年度までの準備手順 |sim_win_old]]  
 [[参考：2023年度までの準備手順 |sim_win_2023]]  
 [[参考：2021年度までの準備手順 |sim_win_2021]]  
