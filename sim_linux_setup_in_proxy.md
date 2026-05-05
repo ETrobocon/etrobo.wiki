@@ -1,4 +1,8 @@
 # Proxy環境下でのセットアップ　（Linux版:Ubuntu 18.04 LTS)
+
+> **注意:** 社内ネットワークなどでアクセス先に制限がある場合は、以下のドメインをネットワーク管理者に伝え、ホワイトリスト登録を依頼してください。
+> - https://github.com/ETrobocon/etrobo/blob/master/proxy-whitelist-domains.txt
+
 ## 1.システムの設定－ネットワークでプロキシの設定を行う。
 ![](images/sim_linux/network_proxy_settings.png)
 環境変数(http_proxy, https_proxy, HTTP_PROXY, HTTPS_PROXY)がセットされます。

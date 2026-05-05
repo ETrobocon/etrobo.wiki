@@ -1,4 +1,8 @@
 # Proxy環境下でのセットアップ　（macOS版:Catalina 10.15.6)
+
+> **注意:** 社内ネットワークなどでアクセス先に制限がある場合は、以下のドメインをネットワーク管理者に伝え、ホワイトリスト登録を依頼してください。
+> - https://github.com/ETrobocon/etrobo/blob/master/proxy-whitelist-domains.txt
+
 ## 1.~/.zprofile ファイルにProxy 用の設定を行う。
 ### [~/.zprofile]
 ~/.zprofile に以下を記述する。__注1)__

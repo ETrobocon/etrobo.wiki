@@ -14,6 +14,8 @@
     - [[Proxy環境下でのセットアップ|sim_linux_setup_in_proxy]]
 - ChromeOS/ChromiumOS
 
+> アクセス先（プロキシ環境など）の制限がある場合は、[[ホワイトリスト登録について|sim_proxy_whitelist]] をご確認ください。
+
 > ### インストール手順
 - [[Windows|etrobo_pkg_install_win]]
 - [[macOS|etrobo_pkg_install_mac]]

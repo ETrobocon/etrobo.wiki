@@ -7,6 +7,9 @@
 Windows(WSL) は Start ETrobo.cmd 内で wsl コマンドを直接起動しているため、  
 プロキシ用環境変数が反映されません。そのため wget, git は個別にプロキシの設定が必要です。
 
+> **注意:** 社内ネットワークなどでアクセス先に制限がある場合は、以下のドメインをネットワーク管理者に伝え、ホワイトリスト登録を依頼してください。
+> - https://github.com/ETrobocon/etrobo/blob/master/proxy-whitelist-domains.txt
+
 ## 1.Ubuntu(WSL) の apt, git, wget, gem コマンド及び ~/.profile ファイルにProxy 用の設定を行う。
 ### [apt]
 /etc/apt/apt.conf に以下を記述する。
