@@ -48,9 +48,9 @@
 
 -
    #### etrobo環境の使い方
-   - [[難所練習方法について|sim_tips_practice]]
-   - [[実機向けビルドと転送方法について(EV3RT)|how_to_use_with_mindstorms_ev3]]
    - [[実機向けビルドと転送方法について(SPIKE-RT)|how_to_use_with_spike_rt]]
+   - [[実機向けビルドと転送方法について(EV3RT)|how_to_use_with_mindstorms_ev3]]
+   - [[難所練習方法について|sim_tips_practice]]
 
 -
    #### GitHubとの連携

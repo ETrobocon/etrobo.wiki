@@ -25,7 +25,7 @@
 ## 実装例
 差異によるソースコードの切り分けの実装例は以下の通りです。  
 ### 1.シミュレーターと実機とのパラメータや個体差の切り分け方について
-
+シミュレータと実機（HackSPi）
 ```
  22 #ifndef MAKE_RASPIKE
  23   const int8_t pwm = 30;
@@ -34,25 +34,41 @@
  26 #endif
 ```
 > 解説  
-シミュレータの場合、RASPIKE環境でのmakeかを判別フラグ（```MAKE_RASPIKE```）が定義されないため、  
+シミュレータの場合、RasPike環境(RasPike-ART環境含む)でのmakeかを判別するフラグ（```MAKE_RASPIKE```）が定義されないため、  
 22行目にて、条件が成立し23行目の `const int8_t pwm = 30;` が有効になる。  
-なお、RasPike-ART環境においては、24~25行目により、`const int8_t pwm = 60;` が有効になります。  
+なお、RasPike-ART環境においては、24~25行目により、`const int8_t pwm = 60;` が有効になります。    
+
+シミュレータと実機（Re-HackS）の場合は、判別フラグを次のように書き換えてください。
+```
+ 22 #ifndef SPIKERT
+ 23   const int8_t pwm = 30;
+ 24 #else
+ 25   const int8_t pwm = 60;
+ 26 #endif
+```
+> 解説  
+シミュレータ（etrobo環境SPIKEモード）の場合、etrobo環境(SPIKE-RTモード)でのmakeかを判別するフラグ（```SPIKERT```）が定義されないため、  
+22行目にて、条件が成立し23行目の `const int8_t pwm = 30;` が有効になる。  
+etrobo環境(SPIKE-RTモード)においては、24~25行目により、`const int8_t pwm = 60;` が有効になります。  
+
 
 ***
-シミュレータ／実機では、ビルドコマンドが異なります。  
+実機（アプライド、ベーシック）／シミュレータ（エントリー）では、ビルドコマンドが異なります。  
 _**【ビルド方法】**_
-| 区分      | コマンド |
-|:--------:|--------|
-| シミュレータ| ```make app=sample00 sim up```  | 
-| 実機(RasPike-ART)| ```make img=sample00``` | 
+| 環境      | コマンド | 実行 |
+|:---------|:--------|:--------|
+| 実機(RasPike-ART)| ```make img=sample00``` | ```make start``` で実行 | 
+| 実機(SPIKE-RTモード)| ```make app=sample00``` | ```make upload``` で実機へ転送し,実行 | 
+| シミュレータ(SPIKEモード)| ```make app=sample00 sim up```  | ビルド後、実行される | 
+
 
 ***
 
 ### 2.シミュレータと実機とのAPI（ログ出力等）の切り分け方について
 完全な実機のシミュレーションではないため、使用するAPIによって実機との差異がありますが、  
 printfによるログ出力は共通で使えます。
-| 区分      | API |出力先| 
-|:--------:|--------|--------|
+| 環境      | API |出力先| 
+|:---------|--------|--------|
 | シミュレーター| ```printf```  | シミュレーションを起動したコンソール上に出力| 
 | 実機(RaSPike-ART)| ```printf``` | 実機（RaspberryPi）上のコンソールに出力| 
 
@@ -60,6 +76,14 @@ printfによるログ出力は共通で使えます。
 `printf`を使用すると実機とシミュレーションで共通のログ出力が可能です。  
 > また、APIの差異については、以下を確認してください。
 - [ETロボコンシミュレータで利用できるSPIKE-RTのAPIについて(別リポジトリに遷移します)](https://github.com/ETrobocon/raspike-athrill-v850e2m#api%E3%81%AE%E5%AF%BE%E5%BF%9C)  
+
+※実機(SPIKE-RTモード)では、シミュレータや実機(RasPike-ART)と異なり、出力するコンソールが無いため、  
+Bluetooth通信によるログ出力を実装する必要があります。  
+#### 参考
+[Pybricks BLE Monitor](https://github.com/mhikichi-nkhs-gmail/pybricks-ble-monitor.git)  
+[Web Bluetooth エコーサーバ](https://github.com/shimojima/spike-rt/tree/etrobo/sdk/workspace/web_bluetooth)  
+
+
 
 ***
 
